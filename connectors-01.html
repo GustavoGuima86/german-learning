@@ -162,71 +162,123 @@
       </div>
     </section>
 
-    <section class="card">
-      <h2>✅ Quick Check — Test Yourself</h2>
-      <p class="subtitle">Pick the correct sentence for each item. Click <strong>Check</strong> for instant feedback.</p>
-      <form id="qc1" onsubmit="return false;">
-        <div class="q-block" id="qblock-qc1_1">
-          <div><strong>Q1.</strong> Choose the correct word order after <em>weil</em>:</div>
-          <label class="option-label"><input type="radio" data-qinput name="qc1_1" value="a"><span>a) Ich lerne, weil ich die Pruefung bestehen will.</span></label>
-          <label class="option-label"><input type="radio" data-qinput name="qc1_1" value="b"><span>b) Ich lerne, weil ich will die Pruefung bestehen.</span></label>
-          <div class="feedback-line" id="fb-qc1_1"></div>
-        </div>
-        <div class="q-block" id="qblock-qc1_2">
-          <div><strong>Q2.</strong> Choose the correct spelling + word order:</div>
-          <label class="option-label"><input type="radio" data-qinput name="qc1_2" value="a"><span>a) Deshalbt bleibe ich zu Hause.</span></label>
-          <label class="option-label"><input type="radio" data-qinput name="qc1_2" value="b"><span>b) Deshalb bleibe ich zu Hause.</span></label>
-          <div class="feedback-line" id="fb-qc1_2"></div>
-        </div>
-        <div class="q-block" id="qblock-qc1_3">
-          <div><strong>Q3.</strong> Question or statement? "_____ können wir abfahren?"</div>
-          <label class="option-label"><input type="radio" data-qinput name="qc1_3" value="a"><span>a) Wenn</span></label>
-          <label class="option-label"><input type="radio" data-qinput name="qc1_3" value="b"><span>b) Wann</span></label>
-          <div class="feedback-line" id="fb-qc1_3"></div>
-        </div>
-      </form>
-      <div class="btn-row" style="margin-top:12px;">
-        <button type="button" class="btn btn-primary" id="qc1-check">Check Answers</button>
-        <button type="button" class="btn btn-outline" id="qc1-reset">Reset</button>
-      </div>
+    <section class="card test-section">
+      <h2>✅ Practice Exercises — Core Connectors (14 Questions)</h2>
+      <p class="subtitle">Auto-graded: answer all items, then click <strong>Check Answers</strong> for instant feedback and explanations.</p>
+      <div id="exercises-root"></div>
     </section>
-
-    <script>
-      (function(){
-        const keyMap = { 'qc1_1':'a', 'qc1_2':'b', 'qc1_3':'b' };
-        const explanations = {
-          'qc1_1': 'After "weil", the verb goes to the END: "ich die Pruefung bestehen will".',
-          'qc1_2': "It's 'deshalb' (no 't'), and the verb comes right after: 'Deshalb bleibe ich...'.",
-          'qc1_3': "'Wann?' is a question word (When?). 'wenn' means if/whenever and is a statement."
-        };
-        const btn = document.getElementById('qc1-check');
-        const reset = document.getElementById('qc1-reset');
-        btn.addEventListener('click', () => {
-          Object.entries(keyMap).forEach(([name, correct]) => {
-            const block = document.getElementById('qblock-'+name);
-            const fb = document.getElementById('fb-'+name);
-            const sel = document.querySelector('[name="'+name+'"]:checked');
-            const val = sel ? sel.value : '';
-            const right = val === correct;
-            block.classList.remove('correct','wrong');
-            block.classList.add(right?'correct':'wrong');
-            fb.innerHTML = right ? '&#10003; Correct! ' + explanations[name]
-              : '&#10007; Wrong. Correct answer is "' + correct + '". ' + explanations[name];
-            fb.style.color = right ? 'var(--green)' : 'var(--accent)';
-          });
-        });
-        reset.addEventListener('click', () => {
-          document.querySelectorAll('#qc1 input[data-qinput]').forEach(i=>i.checked=false);
-          Object.keys(keyMap).forEach(name=>{
-            const block=document.getElementById('qblock-'+name);
-            const fb=document.getElementById('fb-'+name);
-            block.classList.remove('correct','wrong'); fb.innerHTML='';
-          });
-        });
-      })();
-    </script>
   </main>
 
   <script src="assets/app.js"></script>
+  <script src="assets/exercises.js"></script>
+  <script>
+    window.renderExercises({
+      id: "c1",
+      rootId: "exercises-root",
+      questions: [
+        {
+          type: "mcq",
+          prompt: "Ich lerne viel, ___ ich die Prüfung bestehen will.",
+          options: ["weil", "deshalb", "obwohl"],
+          answer: 0,
+          explanation: "weil = because; verb to the end: …bestehen will."
+        },
+        {
+          type: "mcq",
+          prompt: "Ich lerne, weil ich die Prüfung ___.",
+          options: ["will bestehen", "bestehen will"],
+          answer: 1,
+          explanation: "After weil the conjugated verb goes to the END: …bestehen will."
+        },
+        {
+          type: "mcq",
+          prompt: "___ es regnet, gehe ich spazieren.",
+          options: ["Weil", "Obwohl", "Deshalb"],
+          answer: 1,
+          explanation: "Obwohl = although; verb at the end of the clause."
+        },
+        {
+          type: "gap",
+          prompt: "Er kommt nicht, ___ er krank ist.",
+          accepted: ["weil"],
+          display: "weil",
+          explanation: "weil = because; verb to the end: …krank ist."
+        },
+        {
+          type: "gap",
+          prompt: "Ich weiß nicht, ___ er morgen kommt.",
+          accepted: ["ob"],
+          display: "ob",
+          explanation: "ob = whether; verb to the end."
+        },
+        {
+          type: "mcq",
+          prompt: "Es regnet. ___ bleibe ich zu Hause.",
+          options: ["Deshalb", "Weil", "Obwohl"],
+          answer: 0,
+          explanation: "deshalb = therefore; verb comes right after it: Deshalb bleibe ich…"
+        },
+        {
+          type: "gap",
+          prompt: "Die Mieten sind teuer, ___ ziehen wir nach Brandenburg.",
+          accepted: ["deshalb"],
+          display: "deshalb",
+          explanation: "deshalb = therefore; verb right after it (…ziehen wir)."
+        },
+        {
+          type: "mcq",
+          prompt: "___ können wir die Fahrräder zurückgeben?",
+          options: ["Wann", "Wenn", "Ob"],
+          answer: 0,
+          explanation: "Wann? = question word (When?)."
+        },
+        {
+          type: "gap",
+          prompt: "___ es Sommer ist, fahre ich Fahrrad.",
+          accepted: ["wenn"],
+          display: "Wenn",
+          explanation: "wenn = when/whenever in a statement; verb to the end."
+        },
+        {
+          type: "mcq",
+          prompt: "Choose the correct sentence:",
+          options: [
+            "Ich lerne, weil ich will die Prüfung bestehen.",
+            "Ich lerne, weil ich die Prüfung bestehen will."
+          ],
+          answer: 1,
+          explanation: "weil is subordinating → verb to the END."
+        },
+        {
+          type: "gap",
+          prompt: "Ich lerne viel, ___ ich die Prüfung bestehe. (so that)",
+          accepted: ["damit"],
+          display: "damit",
+          explanation: "damit = so that; verb to the end: …bestehe."
+        },
+        {
+          type: "gap",
+          prompt: "___ ich Zeit habe, helfe ich dir.",
+          accepted: ["wenn"],
+          display: "Wenn",
+          explanation: "wenn = if/whenever; verb to the end: …Zeit habe."
+        },
+        {
+          type: "mcq",
+          prompt: "Es ist teuer. ___ kaufe ich es.",
+          options: ["Trotzdem", "Weil", "Obwohl"],
+          answer: 0,
+          explanation: "trotzdem = nevertheless; verb in Position 2 right after it."
+        },
+        {
+          type: "gap",
+          prompt: "Ich sage, ___ ich morgen komme.",
+          accepted: ["dass"],
+          display: "dass",
+          explanation: "dass = that; verb to the end: …komme."
+        }
+      ]
+    });
+  </script>
 </body>
 </html>

@@ -169,71 +169,129 @@
       </div>
     </section>
 
-    <section class="card">
-      <h2>✅ Quick Check — Test Yourself</h2>
-      <p class="subtitle">Pick the correct sentence. Click <strong>Check</strong> for instant feedback.</p>
-      <form id="qc3" onsubmit="return false;">
-        <div class="q-block" id="qblock-qc3_1">
-          <div><strong>Q1.</strong> "in order to learn German" = <em>um … zu</em>. Where does <em>lernen</em> go?</div>
-          <label class="option-label"><input type="radio" data-qinput name="qc3_1" value="a"><span>a) Ich fahre nach Berlin, um Deutsch zu lernen.</span></label>
-          <label class="option-label"><input type="radio" data-qinput name="qc3_1" value="b"><span>b) Ich fahre nach Berlin, um zu lernen Deutsch.</span></label>
-          <div class="feedback-line" id="fb-qc3_1"></div>
-        </div>
-        <div class="q-block" id="qblock-qc3_2">
-          <div><strong>Q2.</strong> Answer "Sie haben keine Zeit?" positively:</div>
-          <label class="option-label"><input type="radio" data-qinput name="qc3_2" value="a"><span>a) Nein, ich habe Zeit.</span></label>
-          <label class="option-label"><input type="radio" data-qinput name="qc3_2" value="b"><span>b) Doch, ich habe Zeit!</span></label>
-          <div class="feedback-line" id="fb-qc3_2"></div>
-        </div>
-        <div class="q-block" id="qblock-qc3_3">
-          <div><strong>Q3.</strong> Correct profession phrase:</div>
-          <label class="option-label"><input type="radio" data-qinput name="qc3_3" value="a"><span>a) Ich arbeite als Cloud-Berater.</span></label>
-          <label class="option-label"><input type="radio" data-qinput name="qc3_3" value="b"><span>b) Ich arbeite wie ein Cloud-Berater.</span></label>
-          <div class="feedback-line" id="fb-qc3_3"></div>
-        </div>
-      </form>
-      <div class="btn-row" style="margin-top:12px;">
-        <button type="button" class="btn btn-primary" id="qc3-check">Check Answers</button>
-        <button type="button" class="btn btn-outline" id="qc3-reset">Reset</button>
-      </div>
+    <section class="card test-section">
+      <h2>✅ Practice Exercises — Special Cases (14 Questions)</h2>
+      <p class="subtitle">Auto-graded: answer all items, then click <strong>Check Answers</strong> for instant feedback and explanations.</p>
+      <div id="exercises-root"></div>
     </section>
-
-    <script>
-      (function(){
-        const keyMap = { 'qc3_1':'a', 'qc3_2':'b', 'qc3_3':'a' };
-        const explanations = {
-          'qc3_1': "zu + infinitive goes at the END: 'um Deutsch zu lernen'.",
-          'qc3_2': "'Doch' answers a negative question positively: 'Doch, ich habe Zeit!'",
-          'qc3_3': "Use 'als + [Job]' — no 'ein/eine', no 'wie ein'."
-        };
-        const btn = document.getElementById('qc3-check');
-        const reset = document.getElementById('qc3-reset');
-        btn.addEventListener('click', () => {
-          Object.entries(keyMap).forEach(([name, correct]) => {
-            const block = document.getElementById('qblock-'+name);
-            const fb = document.getElementById('fb-'+name);
-            const sel = document.querySelector('[name="'+name+'"]:checked');
-            const val = sel ? sel.value : '';
-            const right = val === correct;
-            block.classList.remove('correct','wrong');
-            block.classList.add(right?'correct':'wrong');
-            fb.innerHTML = right ? '&#10003; Correct! ' + explanations[name]
-              : '&#10007; Wrong. Correct answer is "' + correct + '". ' + explanations[name];
-            fb.style.color = right ? 'var(--green)' : 'var(--accent)';
-          });
-        });
-        reset.addEventListener('click', () => {
-          document.querySelectorAll('#qc3 input[data-qinput]').forEach(i=>i.checked=false);
-          Object.keys(keyMap).forEach(name=>{
-            const block=document.getElementById('qblock-'+name);
-            const fb=document.getElementById('fb-'+name);
-            block.classList.remove('correct','wrong'); fb.innerHTML='';
-          });
-        });
-      })();
-    </script>
   </main>
 
   <script src="assets/app.js"></script>
+  <script src="assets/exercises.js"></script>
+  <script>
+    window.renderExercises({
+      id: "c3",
+      rootId: "exercises-root",
+      questions: [
+        {
+          type: "mcq",
+          prompt: "Ich fahre nach Berlin, um Deutsch ___.",
+          options: ["zu lernen", "lernen zu"],
+          answer: 0,
+          explanation: "um … zu + infinitive at the END: um Deutsch zu lernen."
+        },
+        {
+          type: "gap",
+          prompt: "Ich lerne viel, ___ die Prüfung zu bestehen.",
+          accepted: ["um"],
+          display: "um",
+          explanation: "um … zu = in order to."
+        },
+        {
+          type: "mcq",
+          prompt: "Negative purpose: 'Ich gehe nicht raus, ___ mich zu erkälten.'",
+          options: ["um nicht", "nicht um"],
+          answer: 0,
+          explanation: "Negative form: um … nicht zu + infinitive."
+        },
+        {
+          type: "mcq",
+          prompt: "Answer 'Sie haben keine Zeit?' positively:",
+          options: ["Doch, ich habe Zeit!", "Nein, ich habe Zeit!"],
+          answer: 0,
+          explanation: "'Doch' contradicts a negative question positively."
+        },
+        {
+          type: "gap",
+          prompt: "Ich rufe dich morgen ___. (anrufen — separable prefix)",
+          accepted: ["an"],
+          display: "an",
+          explanation: "anrufen: ich rufe … an (prefix at the end)."
+        },
+        {
+          type: "mcq",
+          prompt: "Choose the correct separated verb sentence:",
+          options: ["Ich rufe dich morgen an.", "Ich anrufe dich morgen."],
+          answer: 0,
+          explanation: "Separable prefix goes to the END: Ich rufe dich morgen an."
+        },
+        {
+          type: "gap",
+          prompt: "Ich ___ dich morgen an. (anrufen — ich form)",
+          accepted: ["rufe"],
+          display: "rufe",
+          explanation: "anrufen: ich rufe an."
+        },
+        {
+          type: "mcq",
+          prompt: "Correct profession phrase:",
+          options: [
+            "Ich arbeite als Cloud-Berater.",
+            "Ich arbeite wie ein Cloud-Berater."
+          ],
+          answer: 0,
+          explanation: "Use 'als + Beruf' — no ein/eine, no wie ein."
+        },
+        {
+          type: "mcq",
+          prompt: "Which sentence capitalizes nouns correctly?",
+          options: ["der Hund / die Stadt", "der hund / die stadt"],
+          answer: 0,
+          explanation: "All nouns are capitalized: der Hund, die Stadt."
+        },
+        {
+          type: "mcq",
+          prompt: "In a 'weil' clause, what happens to a separable verb?",
+          options: [
+            "It stays together at the end: …weil ich dich anrufe.",
+            "It splits: …weil ich rufe dich an."
+          ],
+          answer: 0,
+          explanation: "In a subordinate clause the separable verb stays together at the end."
+        },
+        {
+          type: "mcq",
+          prompt: "Which modal particle contradicts a 'no'?",
+          options: ["doch", "eben", "wohl"],
+          answer: 0,
+          explanation: "doch = yes, after all (contradicting a negative)."
+        },
+        {
+          type: "gap",
+          prompt: "Ich stehe um 7 Uhr ___. (aufstehen — separable prefix)",
+          accepted: ["auf"],
+          display: "auf",
+          explanation: "aufstehen: ich stehe … auf."
+        },
+        {
+          type: "mcq",
+          prompt: "What does 'wohl' mean in 'Er ist wohl müde'?",
+          options: ["probably", "definitely"],
+          answer: 0,
+          explanation: "wohl = probably / I assume."
+        },
+        {
+          type: "mcq",
+          prompt: "Choose the correct sentence: 'I study so that I pass the exam.'",
+          options: [
+            "Ich lerne, damit ich die Prüfung bestehe.",
+            "Ich lerne, um ich die Prüfung bestehe."
+          ],
+          answer: 0,
+          explanation: "damit = so that + full clause with verb at the end."
+        }
+      ]
+    });
+  </script>
 </body>
 </html>

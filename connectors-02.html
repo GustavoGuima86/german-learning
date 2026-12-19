@@ -159,71 +159,137 @@
       </div>
     </section>
 
-    <section class="card">
-      <h2>✅ Quick Check — Test Yourself</h2>
-      <p class="subtitle">Pick the correct sentence. Click <strong>Check</strong> for instant feedback.</p>
-      <form id="qc2" onsubmit="return false;">
-        <div class="q-block" id="qblock-qc2_1">
-          <div><strong>Q1.</strong> "Ich warte auf das Paket." → Replace with a da-compound:</div>
-          <label class="option-label"><input type="radio" data-qinput name="qc2_1" value="a"><span>a) Ich warte darauf.</span></label>
-          <label class="option-label"><input type="radio" data-qinput name="qc2_1" value="b"><span>b) Ich warte davor.</span></label>
-          <div class="feedback-line" id="fb-qc2_1"></div>
-        </div>
-        <div class="q-block" id="qblock-qc2_2">
-          <div><strong>Q2.</strong> <em>damit</em> = "so that" — where does the verb go?</div>
-          <label class="option-label"><input type="radio" data-qinput name="qc2_2" value="a"><span>a) Position 2</span></label>
-          <label class="option-label"><input type="radio" data-qinput name="qc2_2" value="b"><span>b) To the END</span></label>
-          <div class="feedback-line" id="fb-qc2_2"></div>
-        </div>
-        <div class="q-block" id="qblock-qc2_3">
-          <div><strong>Q3.</strong> Question: "What are you waiting for?"</div>
-          <label class="option-label"><input type="radio" data-qinput name="qc2_3" value="a"><span>a) Worauf wartest du?</span></label>
-          <label class="option-label"><input type="radio" data-qinput name="qc2_3" value="b"><span>b) Womit wartest du?</span></label>
-          <div class="feedback-line" id="fb-qc2_3"></div>
-        </div>
-      </form>
-      <div class="btn-row" style="margin-top:12px;">
-        <button type="button" class="btn btn-primary" id="qc2-check">Check Answers</button>
-        <button type="button" class="btn btn-outline" id="qc2-reset">Reset</button>
-      </div>
+    <section class="card test-section">
+      <h2>✅ Practice Exercises — da-/wo-Compounds &amp; <em>damit</em> (16 Questions)</h2>
+      <p class="subtitle">Auto-graded: answer all items, then click <strong>Check Answers</strong> for instant feedback and explanations.</p>
+      <div id="exercises-root"></div>
     </section>
-
-    <script>
-      (function(){
-        const keyMap = { 'qc2_1':'a', 'qc2_2':'b', 'qc2_3':'a' };
-        const explanations = {
-          'qc2_1': "'auf + das' becomes 'darauf' (preposition ends in a vowel, so 'dar-').",
-          'qc2_2': "When 'damit' means 'so that', it is subordinating — the verb goes to the END.",
-          'qc2_3': "'warten auf' → question uses the wo-compound 'worauf'."
-        };
-        const btn = document.getElementById('qc2-check');
-        const reset = document.getElementById('qc2-reset');
-        btn.addEventListener('click', () => {
-          Object.entries(keyMap).forEach(([name, correct]) => {
-            const block = document.getElementById('qblock-'+name);
-            const fb = document.getElementById('fb-'+name);
-            const sel = document.querySelector('[name="'+name+'"]:checked');
-            const val = sel ? sel.value : '';
-            const right = val === correct;
-            block.classList.remove('correct','wrong');
-            block.classList.add(right?'correct':'wrong');
-            fb.innerHTML = right ? '&#10003; Correct! ' + explanations[name]
-              : '&#10007; Wrong. Correct answer is "' + correct + '". ' + explanations[name];
-            fb.style.color = right ? 'var(--green)' : 'var(--accent)';
-          });
-        });
-        reset.addEventListener('click', () => {
-          document.querySelectorAll('#qc2 input[data-qinput]').forEach(i=>i.checked=false);
-          Object.keys(keyMap).forEach(name=>{
-            const block=document.getElementById('qblock-'+name);
-            const fb=document.getElementById('fb-'+name);
-            block.classList.remove('correct','wrong'); fb.innerHTML='';
-          });
-        });
-      })();
-    </script>
   </main>
 
   <script src="assets/app.js"></script>
+  <script src="assets/exercises.js"></script>
+  <script>
+    window.renderExercises({
+      id: "c2",
+      rootId: "exercises-root",
+      questions: [
+        {
+          type: "gap",
+          prompt: "Ich warte ___. (Replace 'auf das Paket' with a da-compound.)",
+          accepted: ["darauf"],
+          display: "darauf",
+          explanation: "auf + das = darauf."
+        },
+        {
+          type: "gap",
+          prompt: "Ich denke ___. (Replace 'an das' with a da-compound.)",
+          accepted: ["daran"],
+          display: "daran",
+          explanation: "an + das = daran."
+        },
+        {
+          type: "gap",
+          prompt: "Er erzählt ___. (Replace 'von dem Film' with a da-compound.)",
+          accepted: ["davon"],
+          display: "davon",
+          explanation: "von + das = davon."
+        },
+        {
+          type: "gap",
+          prompt: "Wir sprechen ___. (Replace 'über das Problem' with a da-compound.)",
+          accepted: ["darüber", "daruber"],
+          display: "darüber",
+          explanation: "über + das = darüber (preposition ends in -r)."
+        },
+        {
+          type: "gap",
+          prompt: "___ wartest du? (What are you waiting for?)",
+          accepted: ["worauf"],
+          display: "Worauf",
+          explanation: "warten auf → question uses the wo-compound worauf."
+        },
+        {
+          type: "gap",
+          prompt: "___ sprecht ihr? (What are you talking about?)",
+          accepted: ["worüber", "woruber"],
+          display: "Worüber",
+          explanation: "sprechen über → worüber."
+        },
+        {
+          type: "gap",
+          prompt: "___ schreibst du? (What do you write with?)",
+          accepted: ["womit"],
+          display: "Womit",
+          explanation: "schreiben mit → womit."
+        },
+        {
+          type: "gap",
+          prompt: "___ ist das? (What is that for?)",
+          accepted: ["wofür", "wofur"],
+          display: "Wofür",
+          explanation: "für + was → wofür."
+        },
+        {
+          type: "mcq",
+          prompt: "When 'damit' means 'so that', where does the conjugated verb go?",
+          options: ["Position 2", "To the END"],
+          answer: 1,
+          explanation: "damit as a conjunction is subordinating → verb to the END."
+        },
+        {
+          type: "mcq",
+          prompt: "Ich habe keinen Stift. ___ kann ich nicht schreiben.",
+          options: ["Damit", "Dafür", "Darauf"],
+          answer: 0,
+          explanation: "damit = with that (adverb); verb stays in Position 2."
+        },
+        {
+          type: "gap",
+          prompt: "Ich spreche langsam, ___ Sie mich verstehen.",
+          accepted: ["damit"],
+          display: "damit",
+          explanation: "damit = so that; verb to the end: …verstehen."
+        },
+        {
+          type: "mcq",
+          prompt: "Person vs. thing: 'Ich warte auf meinen Bruder.' →",
+          options: ["Ich warte auf ihn.", "Ich warte darauf."],
+          answer: 0,
+          explanation: "For people use a personal pronoun + preposition, not a da-compound."
+        },
+        {
+          type: "gap",
+          prompt: "Die Tasse steht ___. (Replace 'vor dem Tisch' with a da-compound.)",
+          accepted: ["davor"],
+          display: "davor",
+          explanation: "vor + das → davor."
+        },
+        {
+          type: "mcq",
+          prompt: "Which is the wo-compound for 'mit + was'?",
+          options: ["womit", "worauf", "wofür"],
+          answer: 0,
+          explanation: "mit + was = womit."
+        },
+        {
+          type: "gap",
+          prompt: "Das Buch liegt unter dem Tisch. Es liegt ___. (Replace with a da-compound.)",
+          accepted: ["darunter"],
+          display: "darunter",
+          explanation: "unter + das = darunter."
+        },
+        {
+          type: "mcq",
+          prompt: "Choose the correct sentence:",
+          options: [
+            "Ich lerne, damit ich die Prüfung bestehe.",
+            "Ich lerne, damit ich bestehe die Prüfung."
+          ],
+          answer: 0,
+          explanation: "damit = so that → verb to the END: …die Prüfung bestehe."
+        }
+      ]
+    });
+  </script>
 </body>
 </html>
