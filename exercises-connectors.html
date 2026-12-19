@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connectors Exercises — Auto-Graded | Berliner Sprachtest 20h</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">🇩🇪 Berliner Sprachtest 20h Pass Kit</a>
+      <a class="brand" href="connectors.html">🔗 Connectors Hub</a>
+      <nav class="nav-links">
+        <a class="nav-btn" href="connectors-01.html">Page 1</a>
+        <a class="nav-btn" href="connectors-02.html">Page 2</a>
+        <a class="nav-btn" href="connectors-03.html">Page 3</a>
+        <a class="nav-btn" href="strategies.html">Strategies</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="badge-row">
+        <span class="badge badge-blue">Auto-Graded Exercises</span>
+        <span class="badge badge-amber">Connectors &amp; da-/wo-Compounds</span>
+        <span class="badge badge-green">20 Questions</span>
+      </div>
+      <h1>Connectors — Practice Test</h1>
+      <p class="subtitle">Answer all 20 questions, then click <strong>Check Answers</strong>. The page grades itself instantly and shows the correct answer plus a short explanation for anything you miss.</p>
+    </section>
+
+    <section class="card test-section">
+      <h2>✍️ Exercise Set — Connectors</h2>
+      <div id="exercises-root"></div>
+    </section>
+
+    <section class="card callout callout-tip">
+      <strong>Need a refresher first?</strong> <a href="connectors-01.html">Core Connectors</a> · <a href="connectors-02.html">da-/wo-Compounds &amp; damit</a> · <a href="connectors-03.html">Other Special Cases</a>
+    </section>
+  </main>
+
+  <script src="assets/app.js"></script>
+  <script src="assets/exercises.js"></script>
+  <script>
+    window.renderExercises({
+      id: "conn",
+      rootId: "exercises-root",
+      questions: [
+        {
+          type: "mcq",
+          prompt: "Ich lerne viel, ___ ich die Prüfung bestehen will.",
+          options: ["weil", "deshalb", "obwohl"],
+          answer: 0,
+          explanation: "weil = because and pushes the verb to the end: …bestehen will."
+        },
+        {
+          type: "mcq",
+          prompt: "___ es regnet, gehe ich spazieren.",
+          options: ["Weil", "Obwohl", "Deshalb"],
+          answer: 1,
+          explanation: "Obwohl = although. Verb at end of the obwohl-clause."
+        },
+        {
+          type: "mcq",
+          prompt: "Es regnet. ___ bleibe ich zu Hause.",
+          options: ["Deshalb", "Weil", "Obwohl"],
+          answer: 0,
+          explanation: "deshalb = therefore; verb comes right after it: Deshalb bleibe ich…"
+        },
+        {
+          type: "mcq",
+          prompt: "___ können wir die Fahrräder zurückgeben?",
+          options: ["Wann", "Wenn", "Ob"],
+          answer: 0,
+          explanation: "Wann? = question word (When?). wenn = if/whenever in a statement."
+        },
+        {
+          type: "gap",
+          prompt: "___ es Sommer ist, fahre ich Fahrrad.",
+          accepted: ["wenn"],
+          display: "Wenn",
+          explanation: "wenn = when/whenever, verb at the end: …Sommer ist."
+        },
+        {
+          type: "gap",
+          prompt: "Er kommt nicht zur Arbeit, ___ er krank ist.",
+          accepted: ["weil"],
+          display: "weil",
+          explanation: "weil = because; verb to the end: …krank ist."
+        },
+        {
+          type: "gap",
+          prompt: "Ich weiß nicht, ___ er morgen kommt.",
+          accepted: ["ob"],
+          display: "ob",
+          explanation: "ob = whether; verb to the end."
+        },
+        {
+          type: "gap",
+          prompt: "Ich spreche langsam, ___ Sie mich verstehen.",
+          accepted: ["damit"],
+          display: "damit",
+          explanation: "damit = so that; verb to the end: …verstehen."
+        },
+        {
+          type: "mcq",
+          prompt: "When 'damit' means 'so that', the conjugated verb goes to the…",
+          options: ["END of the clause", "Position 2, right after damit"],
+          answer: 0,
+          explanation: "damit as a conjunction = subordinating → verb to the END."
+        },
+        {
+          type: "gap",
+          prompt: "Ich warte ___. (Replace 'auf das Paket' with a da-compound.)",
+          accepted: ["darauf"],
+          display: "darauf",
+          explanation: "auf + das = darauf."
+        },
+        {
+          type: "gap",
+          prompt: "___ wartest du? (What are you waiting for?)",
+          accepted: ["worauf"],
+          display: "Worauf",
+          explanation: "warten auf → question uses the wo-compound worauf."
+        },
+        {
+          type: "gap",
+          prompt: "Ich fahre nach Berlin, ___ Deutsch zu lernen.",
+          accepted: ["um"],
+          display: "um",
+          explanation: "um … zu = in order to; zu + infinitive at the end."
+        },
+        {
+          type: "gap",
+          prompt: "___ ich Zeit habe, helfe ich dir.",
+          accepted: ["wenn"],
+          display: "Wenn",
+          explanation: "wenn = if/whenever; verb at end: …Zeit habe."
+        },
+        {
+          type: "mcq",
+          prompt: "Ich rufe dich an, ___ ich zu Hause bin.",
+          options: ["wann", "wenn"],
+          answer: 1,
+          explanation: "Statement (if/whenever) → wenn, not the question word wann."
+        },
+        {
+          type: "mcq",
+          prompt: "Er ist müde, ___ er arbeitet weiter.",
+          options: ["obwohl", "deshalb", "weil"],
+          answer: 0,
+          explanation: "obwohl = although; verb to end (…weiter)."
+        },
+        {
+          type: "gap",
+          prompt: "Ich denke ___. (Replace 'an das' with a da-compound.)",
+          accepted: ["daran"],
+          display: "daran",
+          explanation: "an + das = daran."
+        },
+        {
+          type: "gap",
+          prompt: "Die Mieten sind teuer, ___ ziehen wir nach Brandenburg.",
+          accepted: ["deshalb"],
+          display: "deshalb",
+          explanation: "deshalb = therefore; verb right after it (…ziehen wir)."
+        },
+        {
+          type: "gap",
+          prompt: "Ich habe keinen Stift. ___ kann ich nicht schreiben.",
+          accepted: ["damit"],
+          display: "Damit",
+          explanation: "damit = with that (adverb); verb stays in Position 2."
+        },
+        {
+          type: "gap",
+          prompt: "___ sprecht ihr? (about what → über + was)",
+          accepted: ["worüber"],
+          display: "Worüber",
+          explanation: "über + was = worüber."
+        },
+        {
+          type: "mcq",
+          prompt: "Choose the correct sentence:",
+          options: [
+            "Ich lerne, weil ich will die Prüfung bestehen.",
+            "Ich lerne, weil ich die Prüfung bestehen will."
+          ],
+          answer: 1,
+          explanation: "After weil the conjugated verb goes to the END: …bestehen will."
+        }
+      ]
+    });
+  </script>
+</body>
+</html>

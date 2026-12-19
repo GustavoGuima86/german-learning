@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verb Tenses Exercises — Auto-Graded | Berliner Sprachtest 20h</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">🇩🇪 Berliner Sprachtest 20h Pass Kit</a>
+      <nav class="nav-links">
+        <a class="nav-btn" href="connectors-01.html">Connectors</a>
+        <a class="nav-btn" href="strategies.html">Strategies</a>
+        <a class="nav-btn" href="exercises-connectors.html">Connector Quiz</a>
+        <a class="nav-btn" href="exercises-mixed.html">Mixed Quiz</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="badge-row">
+        <span class="badge badge-blue">Auto-Graded Exercises</span>
+        <span class="badge badge-amber">Verbs &amp; Tenses</span>
+        <span class="badge badge-green">22 Questions</span>
+      </div>
+      <h1>Verb Tenses — Practice Test</h1>
+      <p class="subtitle">Present tense endings, irregular verbs, modals, Perfekt, Futur, imperative and separable verbs. Answer all, then click <strong>Check Answers</strong> for instant grading.</p>
+    </section>
+
+    <section class="card test-section">
+      <h2>✍️ Exercise Set — Verbs &amp; Tenses</h2>
+      <div id="exercises-root"></div>
+    </section>
+
+    <section class="card callout callout-tip">
+      <strong>Quick rule reminder:</strong> ich → <strong>-e</strong> · er/sie/es/man → <strong>-t</strong> · wir/Sie → <strong>-en</strong>. Perfekt = haben/sein + Partizip II. Futur = werden + infinitive.
+    </section>
+  </main>
+
+  <script src="assets/app.js"></script>
+  <script src="assets/exercises.js"></script>
+  <script>
+    window.renderExercises({
+      id: "verbs",
+      rootId: "exercises-root",
+      questions: [
+        {
+          type: "gap",
+          prompt: "Ich ___ in Berlin. (wohnen — present tense, ich form)",
+          accepted: ["wohne"],
+          display: "wohne",
+          explanation: "ich takes -e: ich wohne."
+        },
+        {
+          type: "gap",
+          prompt: "Er ___ als Lehrer. (arbeiten — present tense, er form)",
+          accepted: ["arbeitet"],
+          display: "arbeitet",
+          explanation: "er/sie/es/man takes -t: er arbeitet."
+        },
+        {
+          type: "gap",
+          prompt: "Wir ___ Deutsch. (lernen — present tense, wir form)",
+          accepted: ["lernen"],
+          display: "lernen",
+          explanation: "wir takes -en: wir lernen."
+        },
+        {
+          type: "gap",
+          prompt: "Man ___ hier nicht rauchen. (dürfen — man form)",
+          accepted: ["darf"],
+          display: "darf",
+          explanation: "man is singular → darf (not dürfen)."
+        },
+        {
+          type: "gap",
+          prompt: "Ich ___ müde. (sein — present tense)",
+          accepted: ["bin"],
+          display: "bin",
+          explanation: "sein is irregular: ich bin, du bist, er ist."
+        },
+        {
+          type: "gap",
+          prompt: "Du ___ Zeit. (haben — present tense)",
+          accepted: ["hast"],
+          display: "hast",
+          explanation: "haben: ich habe, du hast, er hat."
+        },
+        {
+          type: "gap",
+          prompt: "Sie (plural) ___ gut Deutsch. (können — plural form)",
+          accepted: ["können", "konnen"],
+          display: "können",
+          explanation: "sie (plural) takes -en: sie können."
+        },
+        {
+          type: "gap",
+          prompt: "Er ___ das machen. (müssen — er form)",
+          accepted: ["muss", "müssen"],
+          display: "muss",
+          explanation: "er muss (singular)."
+        },
+        {
+          type: "gap",
+          prompt: "Ich habe den ganzen Tag ___. (arbeiten — Perfekt)",
+          accepted: ["gearbeitet"],
+          display: "gearbeitet",
+          explanation: "Perfekt: haben + Partizip II → habe gearbeitet."
+        },
+        {
+          type: "gap",
+          prompt: "Ich bin nach Berlin ___. (fahren — Perfekt)",
+          accepted: ["gefahren"],
+          display: "gefahren",
+          explanation: "Bewegung mit sein: ich bin … gefahren."
+        },
+        {
+          type: "gap",
+          prompt: "Ich habe einen Apfel ___. (essen — Perfekt)",
+          accepted: ["gegessen"],
+          display: "gegessen",
+          explanation: "essen → hat … gegessen."
+        },
+        {
+          type: "gap",
+          prompt: "Er hat das Buch ___. (lesen — Perfekt)",
+          accepted: ["gelesen"],
+          display: "gelesen",
+          explanation: "lesen → hat … gelesen."
+        },
+        {
+          type: "gap",
+          prompt: "Ich ___ morgen nach Berlin fahren. (werden — Futur I)",
+          accepted: ["werde"],
+          display: "werde",
+          explanation: "Futur I: werden + infinitive at the end → werde … fahren."
+        },
+        {
+          type: "gap",
+          prompt: "___ Sie bitte! (kommen — imperative, formal Sie)",
+          accepted: ["kommen"],
+          display: "Kommen",
+          explanation: "Formal imperative: Kommen Sie!"
+        },
+        {
+          type: "gap",
+          prompt: "Ich ___ dich morgen an. (anrufen — present tense)",
+          accepted: ["rufe"],
+          display: "rufe",
+          explanation: "Separable verb: ich rufe … an (prefix goes to the end)."
+        },
+        {
+          type: "mcq",
+          prompt: "Choose the correct sentence:",
+          options: [
+            "Ich kann gut kochen.",
+            "Ich können gut kochen.",
+            "Ich kannen gut kochen."
+          ],
+          answer: 0,
+          explanation: "können: ich kann, du kannst, er kann."
+        },
+        {
+          type: "mcq",
+          prompt: "Perfekt of 'Ich lerne Deutsch':",
+          options: [
+            "Ich habe Deutsch gelernt.",
+            "Ich bin Deutsch gelernt.",
+            "Ich habe Deutsch lernen."
+          ],
+          answer: 0,
+          explanation: "lernen is transitive (no movement) → haben + gelernt."
+        },
+        {
+          type: "mcq",
+          prompt: "Choose the correct Perfekt:",
+          options: [
+            "Wir haben nach Hause gegangen.",
+            "Wir sind nach Hause gegangen.",
+            "Wir waren nach Hause gegangen."
+          ],
+          answer: 1,
+          explanation: "gehen is movement → sein: Wir sind … gegangen."
+        },
+        {
+          type: "gap",
+          prompt: "Er ___ (sein) gestern zu Hause.",
+          accepted: ["war"],
+          display: "war",
+          explanation: "Präteritum of sein: ich war, er war."
+        },
+        {
+          type: "gap",
+          prompt: "Sie (formal) ___ (haben) ein Problem?",
+          accepted: ["haben"],
+          display: "haben",
+          explanation: "Sie haben (formal plural)."
+        },
+        {
+          type: "gap",
+          prompt: "Ich ___ (wollen) das nicht.",
+          accepted: ["will"],
+          display: "will",
+          explanation: "wollen: ich will, du willst, er will."
+        },
+        {
+          type: "mcq",
+          prompt: "In a 'weil' clause, where does the conjugated verb go?",
+          options: [
+            "To the END of the clause",
+            "To Position 2, right after weil"
+          ],
+          answer: 0,
+          explanation: "weil is subordinating → verb to the END: …weil ich Deutsch lerne."
+        }
+      ]
+    });
+  </script>
+</body>
+</html>

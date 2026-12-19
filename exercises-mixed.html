@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mixed Exercises — Auto-Graded | Berliner Sprachtest 20h</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">🇩🇪 Berliner Sprachtest 20h Pass Kit</a>
+      <nav class="nav-links">
+        <a class="nav-btn" href="connectors-01.html">Connectors</a>
+        <a class="nav-btn" href="strategies.html">Strategies</a>
+        <a class="nav-btn" href="exercises-connectors.html">Connector Quiz</a>
+        <a class="nav-btn" href="exercises-verbs.html">Verb Quiz</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="badge-row">
+        <span class="badge badge-blue">Auto-Graded Exercises</span>
+        <span class="badge badge-amber">Mixed B1 Special Cases</span>
+        <span class="badge badge-green">22 Questions</span>
+      </div>
+      <h1>Mixed Exercises — Practice Test</h1>
+      <p class="subtitle">Capitalization, prepositions, question words, word order, and the high-penalty fixes from your reinforcement log. Answer all, then click <strong>Check Answers</strong>.</p>
+    </section>
+
+    <section class="card test-section">
+      <h2>✍️ Exercise Set — Mixed B1 Special Cases</h2>
+      <div id="exercises-root"></div>
+    </section>
+
+    <section class="card callout callout-tip">
+      <strong>High-penalty reminders:</strong> Capitalize ALL nouns · formal <em>Sie</em> capitalized · <em>als + Beruf</em> (no ein) · no English words · umlauts matter (ä, ö, ü).
+    </section>
+  </main>
+
+  <script src="assets/app.js"></script>
+  <script src="assets/exercises.js"></script>
+  <script>
+    window.renderExercises({
+      id: "mixed",
+      rootId: "exercises-root",
+      questions: [
+        {
+          type: "mcq",
+          prompt: "Choose the correctly capitalized sentence:",
+          options: [
+            "Ich wohne seit 2022 in Berlin.",
+            "Ich wohne seit 2022 in berlin.",
+            "ich wohne seit 2022 in Berlin."
+          ],
+          answer: 0,
+          explanation: "Sentence-initial word and the noun Berlin are capitalized."
+        },
+        {
+          type: "mcq",
+          prompt: "Choose the correctly capitalized sentence:",
+          options: [
+            "Auf dem Foto sehe ich ein Gebäude.",
+            "Auf dem foto sehe ich ein gebäude.",
+            "Auf dem Foto sehe ich ein gebäude."
+          ],
+          answer: 0,
+          explanation: "All nouns are capitalized: Foto, Gebäude."
+        },
+        {
+          type: "mcq",
+          prompt: "Choose the correctly capitalized formal email opening:",
+          options: [
+            "Sehr geehrte Damen und Herren,",
+            "Sehr geehrte Damen und herren,",
+            "sehr geehrte damen und Herren,"
+          ],
+          answer: 0,
+          explanation: "Damen und Herren are nouns → capitalized."
+        },
+        {
+          type: "gap",
+          prompt: "Ich warte ___ den Bus. (auf / für / an)",
+          accepted: ["auf"],
+          display: "auf",
+          explanation: "warten auf + accusative → Ich warte auf den Bus."
+        },
+        {
+          type: "gap",
+          prompt: "Ich interessiere mich ___ Sport. (für / auf / an)",
+          accepted: ["für", "fur"],
+          display: "für",
+          explanation: "sich interessieren für + accusative."
+        },
+        {
+          type: "gap",
+          prompt: "Ich fahre ___ dem Fahrrad zur Arbeit. (mit / für / bei)",
+          accepted: ["mit"],
+          display: "mit",
+          explanation: "mit dem Fahrrad (Dativ)."
+        },
+        {
+          type: "gap",
+          prompt: "Ich arbeite ___ Cloud-Berater. (als / wie / für)",
+          accepted: ["als"],
+          display: "als",
+          explanation: "Profession formula: als + Beruf, no ein/eine."
+        },
+        {
+          type: "mcq",
+          prompt: "Correct sentence:",
+          options: [
+            "Ich arbeite als Cloud-Berater.",
+            "Ich arbeite wie ein Cloud-Berater.",
+            "Ich arbeite als ein Cloud-Berater."
+          ],
+          answer: 0,
+          explanation: "als + Beruf — no wie, no ein."
+        },
+        {
+          type: "gap",
+          prompt: "Wie viel ___ das für drei Tage? (kosten — er/es form)",
+          accepted: ["kostet"],
+          display: "kostet",
+          explanation: "es kostet (verb -t ending)."
+        },
+        {
+          type: "gap",
+          prompt: "___ können wir die Fahrräder zurückgeben? (question: When?)",
+          accepted: ["wann"],
+          display: "Wann",
+          explanation: "Wann? = question word. wenn = if/whenever."
+        },
+        {
+          type: "mcq",
+          prompt: "Which sentence is correct?",
+          options: [
+            "Wenn es regnet, bleiben wir zu Hause.",
+            "Wenn es regnet, wir bleiben zu Hause."
+          ],
+          answer: 0,
+          explanation: "After wenn the verb goes to the end: …regnet; then the main clause verb follows the comma."
+        },
+        {
+          type: "mcq",
+          prompt: "Which sentence uses 'deshalb' correctly?",
+          options: [
+            "Es regnet, deshalb bleibe ich zu Hause.",
+            "Es regnet, deshalb ich bleibe zu Hause.",
+            "Es regnet, deshalbt bleibe ich zu Hause."
+          ],
+          answer: 0,
+          explanation: "deshalb (no 't') → verb immediately after it: deshalb bleibe ich…"
+        },
+        {
+          type: "mcq",
+          prompt: "Correct answer to a negative question ('Sie haben keine Zeit?'):",
+          options: ["Doch, ich habe Zeit!", "Nein, ich habe Zeit!"],
+          answer: 0,
+          explanation: "Doch contradicts a negative question positively."
+        },
+        {
+          type: "gap",
+          prompt: "Er ___ (sein) gestern krank.",
+          accepted: ["war"],
+          display: "war",
+          explanation: "Präteritum of sein: er war."
+        },
+        {
+          type: "gap",
+          prompt: "Ich ___ (haben) keine Zeit.",
+          accepted: ["habe"],
+          display: "habe",
+          explanation: "haben: ich habe."
+        },
+        {
+          type: "mcq",
+          prompt: "What does 'gesamten' (all/entire) usually signal in Lesen Teil 2?",
+          options: [
+            "The statement is likely FALSCH (extreme word).",
+            "The statement is always RICHTIG."
+          ],
+          answer: 0,
+          explanation: "Extreme words (gesamt, alle, immer, überall) → lean FALSCH."
+        },
+        {
+          type: "gap",
+          prompt: "___ Sie bitte einen Moment? (warten — formal question)",
+          accepted: ["warten"],
+          display: "Warten",
+          explanation: "Formal question: Warten Sie…?"
+        },
+        {
+          type: "gap",
+          prompt: "Ich ___ (mögen) Berlin sehr. (ich form)",
+          accepted: ["mag"],
+          display: "mag",
+          explanation: "mögen: ich mag, du magst, er mag."
+        },
+        {
+          type: "gap",
+          prompt: "___ ich Zeit habe, helfe ich dir. (if/whenever)",
+          accepted: ["wenn"],
+          display: "Wenn",
+          explanation: "wenn = if/whenever; verb to end: …Zeit habe."
+        },
+        {
+          type: "gap",
+          prompt: "Der Hund ___ (bellen) laut. (er form)",
+          accepted: ["bellt"],
+          display: "bellt",
+          explanation: "er bellt (-t ending)."
+        },
+        {
+          type: "mcq",
+          prompt: "Which is correct for the closing of a formal email?",
+          options: [
+            "Mit freundlichen Grüßen,",
+            "Mit freundliche grüßen,",
+            "mit freundlichen grüßen"
+          ],
+          answer: 0,
+          explanation: "Mit freundlichen Grüßen — adjective ending and capitalized noun."
+        },
+        {
+          type: "gap",
+          prompt: "Das ___ (sein) meine Familie.",
+          accepted: ["ist"],
+          display: "ist",
+          explanation: "sein: es ist → Das ist meine Familie."
+        }
+      ]
+    });
+  </script>
+</body>
+</html>
