@@ -24,10 +24,10 @@
       <div class="badge-row">
         <span class="badge badge-blue">Auto-Graded Exercises</span>
         <span class="badge badge-amber">Verbs &amp; Tenses</span>
-        <span class="badge badge-green">22 Questions</span>
+        <span class="badge badge-green">40 Questions</span>
       </div>
       <h1>Verb Tenses — Practice Test</h1>
-      <p class="subtitle">Present tense endings, irregular verbs, modals, Perfekt, Futur, imperative and separable verbs. Answer all, then click <strong>Check Answers</strong> for instant grading.</p>
+      <p class="subtitle">Present tense endings, irregular verbs, modals, Perfekt, Futur, imperative and separable verbs. Answer all 40, then click <strong>Check Answers</strong> for instant grading with explanations.</p>
     </section>
 
     <section class="card test-section">
@@ -52,169 +52,342 @@
           prompt: "Ich ___ in Berlin. (wohnen — present tense, ich form)",
           accepted: ["wohne"],
           display: "wohne",
-          explanation: "ich takes -e: ich wohne."
+          explanation: "ich takes -e: ich wohne.",
+          wrongHint: "If you wrote 'wohnen', that is the ich/wir/Sie form — ich needs -e."
         },
         {
           type: "gap",
           prompt: "Er ___ als Lehrer. (arbeiten — present tense, er form)",
           accepted: ["arbeitet"],
           display: "arbeitet",
-          explanation: "er/sie/es/man takes -t: er arbeitet."
+          explanation: "er/sie/es/man takes -t: er arbeitet.",
+          wrongHint: "If you wrote 'arbeite', that is the ich form."
         },
         {
           type: "gap",
           prompt: "Wir ___ Deutsch. (lernen — present tense, wir form)",
           accepted: ["lernen"],
           display: "lernen",
-          explanation: "wir takes -en: wir lernen."
+          explanation: "wir takes -en: wir lernen.",
+          wrongHint: "If you wrote 'lernt', that is the er/sie/man form."
         },
         {
           type: "gap",
           prompt: "Man ___ hier nicht rauchen. (dürfen — man form)",
           accepted: ["darf"],
           display: "darf",
-          explanation: "man is singular → darf (not dürfen)."
+          explanation: "man is singular → darf (not dürfen).",
+          wrongHint: "man is singular like er/sie/es → no -en ending."
         },
         {
           type: "gap",
           prompt: "Ich ___ müde. (sein — present tense)",
           accepted: ["bin"],
           display: "bin",
-          explanation: "sein is irregular: ich bin, du bist, er ist."
+          explanation: "sein is irregular: ich bin, du bist, er ist.",
+          wrongHint: "If you wrote 'ist', that's er/sie/es — ich takes 'bin'."
         },
         {
           type: "gap",
           prompt: "Du ___ Zeit. (haben — present tense)",
           accepted: ["hast"],
           display: "hast",
-          explanation: "haben: ich habe, du hast, er hat."
+          explanation: "haben: ich habe, du hast, er hat.",
+          wrongHint: "If you wrote 'habst' or 'habe', remember du hast."
         },
         {
           type: "gap",
           prompt: "Sie (plural) ___ gut Deutsch. (können — plural form)",
           accepted: ["können", "konnen"],
           display: "können",
-          explanation: "sie (plural) takes -en: sie können."
+          explanation: "sie (plural) takes -en: sie können.",
+          wrongHint: "If you wrote 'kann', that's the ich/er form."
         },
         {
           type: "gap",
           prompt: "Er ___ das machen. (müssen — er form)",
           accepted: ["muss", "müssen"],
           display: "muss",
-          explanation: "er muss (singular)."
+          explanation: "er muss (singular).",
+          wrongHint: "If you wrote 'müssen', that's the wir/Sie form."
         },
         {
           type: "gap",
           prompt: "Ich habe den ganzen Tag ___. (arbeiten — Perfekt)",
           accepted: ["gearbeitet"],
           display: "gearbeitet",
-          explanation: "Perfekt: haben + Partizip II → habe gearbeitet."
+          explanation: "Perfekt: haben + Partizip II → habe gearbeitet.",
+          wrongHint: "Remember the -et ending for verbs like arbeiten → gearbeitet."
         },
         {
           type: "gap",
           prompt: "Ich bin nach Berlin ___. (fahren — Perfekt)",
           accepted: ["gefahren"],
           display: "gefahren",
-          explanation: "Bewegung mit sein: ich bin … gefahren."
+          explanation: "Bewegung mit sein: ich bin … gefahren.",
+          wrongHint: "fahren → gefahren (irregular participle)."
         },
         {
           type: "gap",
           prompt: "Ich habe einen Apfel ___. (essen — Perfekt)",
           accepted: ["gegessen"],
           display: "gegessen",
-          explanation: "essen → hat … gegessen."
+          explanation: "essen → hat … gegessen.",
+          wrongHint: "essen is irregular: ge- + essen → gegessen."
         },
         {
           type: "gap",
           prompt: "Er hat das Buch ___. (lesen — Perfekt)",
           accepted: ["gelesen"],
           display: "gelesen",
-          explanation: "lesen → hat … gelesen."
+          explanation: "lesen → hat … gelesen.",
+          wrongHint: "lesen → gelesen (not 'gelesen' with -t)."
         },
         {
           type: "gap",
           prompt: "Ich ___ morgen nach Berlin fahren. (werden — Futur I)",
           accepted: ["werde"],
           display: "werde",
-          explanation: "Futur I: werden + infinitive at the end → werde … fahren."
+          explanation: "Futur I: werden + infinitive at the end → werde … fahren.",
+          wrongHint: "If you wrote 'wird', that's er/sie/es — ich werde."
         },
         {
           type: "gap",
           prompt: "___ Sie bitte! (kommen — imperative, formal Sie)",
           accepted: ["kommen"],
           display: "Kommen",
-          explanation: "Formal imperative: Kommen Sie!"
+          explanation: "Formal imperative: Kommen Sie!",
+          wrongHint: "Formal Sie keeps the -en ending: Kommen Sie!"
         },
         {
           type: "gap",
           prompt: "Ich ___ dich morgen an. (anrufen — present tense)",
           accepted: ["rufe"],
           display: "rufe",
-          explanation: "Separable verb: ich rufe … an (prefix goes to the end)."
+          explanation: "Separable verb: ich rufe … an (prefix goes to the end).",
+          wrongHint: "If you wrote 'anrufe', the prefix must go to the end: ich rufe … an."
         },
         {
           type: "mcq",
           prompt: "Choose the correct sentence:",
-          options: [
-            "Ich kann gut kochen.",
-            "Ich können gut kochen.",
-            "Ich kannen gut kochen."
-          ],
+          options: ["Ich kann gut kochen.", "Ich können gut kochen.", "Ich kannen gut kochen."],
           answer: 0,
-          explanation: "können: ich kann, du kannst, er kann."
+          explanation: "können: ich kann, du kannst, er kann.",
+          optionFeedback: [
+            "",
+            "können is the wir/Sie form — ich takes 'kann'.",
+            "'kannen' is not a German word."
+          ]
         },
         {
           type: "mcq",
           prompt: "Perfekt of 'Ich lerne Deutsch':",
-          options: [
-            "Ich habe Deutsch gelernt.",
-            "Ich bin Deutsch gelernt.",
-            "Ich habe Deutsch lernen."
-          ],
+          options: ["Ich habe Deutsch gelernt.", "Ich bin Deutsch gelernt.", "Ich habe Deutsch lernen."],
           answer: 0,
-          explanation: "lernen is transitive (no movement) → haben + gelernt."
+          explanation: "lernen is transitive (no movement) → haben + gelernt.",
+          optionFeedback: [
+            "",
+            "lernen takes 'haben', not 'sein' (sein is for movement/change).",
+            "Perfekt needs the Partizip II 'gelernt', not the infinitive."
+          ]
         },
         {
           type: "mcq",
           prompt: "Choose the correct Perfekt:",
-          options: [
-            "Wir haben nach Hause gegangen.",
-            "Wir sind nach Hause gegangen.",
-            "Wir waren nach Hause gegangen."
-          ],
+          options: ["Wir haben nach Hause gegangen.", "Wir sind nach Hause gegangen.", "Wir waren nach Hause gegangen."],
           answer: 1,
-          explanation: "gehen is movement → sein: Wir sind … gegangen."
+          explanation: "gehen is movement → sein: Wir sind … gegangen.",
+          optionFeedback: [
+            "gehen (movement) uses 'sein' as the auxiliary verb.",
+            "",
+            "'waren' is Präteritum of sein — Perfekt needs 'sind … gegangen'."
+          ]
         },
         {
           type: "gap",
           prompt: "Er ___ (sein) gestern zu Hause.",
           accepted: ["war"],
           display: "war",
-          explanation: "Präteritum of sein: ich war, er war."
+          explanation: "Präteritum of sein: ich war, er war.",
+          wrongHint: "If you wrote 'ist', that's present tense — use Präteritum 'war'."
         },
         {
           type: "gap",
           prompt: "Sie (formal) ___ (haben) ein Problem?",
           accepted: ["haben"],
           display: "haben",
-          explanation: "Sie haben (formal plural)."
+          explanation: "Sie haben (formal plural).",
+          wrongHint: "Formal Sie takes -en: haben."
         },
         {
           type: "gap",
           prompt: "Ich ___ (wollen) das nicht.",
           accepted: ["will"],
           display: "will",
-          explanation: "wollen: ich will, du willst, er will."
+          explanation: "wollen: ich will, du willst, er will.",
+          wrongHint: "If you wrote 'wolle', the correct ich form is 'will'."
         },
         {
           type: "mcq",
           prompt: "In a 'weil' clause, where does the conjugated verb go?",
-          options: [
-            "To the END of the clause",
-            "To Position 2, right after weil"
-          ],
+          options: ["To the END of the clause", "To Position 2, right after weil"],
           answer: 0,
-          explanation: "weil is subordinating → verb to the END: …weil ich Deutsch lerne."
+          explanation: "weil is subordinating → verb to the END: …weil ich Deutsch lerne.",
+          optionFeedback: [
+            "",
+            "Position 2 is the main-clause rule; after weil the verb goes to the end."
+          ]
+        },
+        {
+          type: "gap",
+          prompt: "Du ___ (sein) mein Freund.",
+          accepted: ["bist"],
+          display: "bist",
+          explanation: "sein: du bist.",
+          wrongHint: "ich bin, du bist, er ist."
+        },
+        {
+          type: "gap",
+          prompt: "Er ___ (haben) ein Auto.",
+          accepted: ["hat"],
+          display: "hat",
+          explanation: "haben: er hat.",
+          wrongHint: "ich habe, du hast, er hat."
+        },
+        {
+          type: "gap",
+          prompt: "Ihr ___ (sein) müde.",
+          accepted: ["seid"],
+          display: "seid",
+          explanation: "sein: ihr seid.",
+          wrongHint: "ihr seid (not 'sind' — that's wir/sie)."
+        },
+        {
+          type: "gap",
+          prompt: "Sie (she) ___ Hausaufgaben. (machen — present)",
+          accepted: ["macht"],
+          display: "macht",
+          explanation: "sie (she) takes -t: sie macht.",
+          wrongHint: "she → -t ending: macht."
+        },
+        {
+          type: "gap",
+          prompt: "Ich ___ einkaufen. (gehen — present)",
+          accepted: ["gehe"],
+          display: "gehe",
+          explanation: "gehen: ich gehe.",
+          wrongHint: "ich → -e: gehe."
+        },
+        {
+          type: "gap",
+          prompt: "Wir ___ nach Hamburg. (fahren — present)",
+          accepted: ["fahren"],
+          display: "fahren",
+          explanation: "wir fahren.",
+          wrongHint: "wir → -en: fahren."
+        },
+        {
+          type: "gap",
+          prompt: "Er ___ Deutsch. (sprechen — er form, stem change!)",
+          accepted: ["spricht"],
+          display: "spricht",
+          explanation: "sprechen is irregular: er spricht (e → i).",
+          wrongHint: "sprechen changes the stem: du sprichst, er spricht."
+        },
+        {
+          type: "gap",
+          prompt: "Du ___ ein Buch. (lesen — du form, stem change!)",
+          accepted: ["liest"],
+          display: "liest",
+          explanation: "lesen: du liest (e → ie).",
+          wrongHint: "lesen changes the stem: du liest."
+        },
+        {
+          type: "gap",
+          prompt: "Ich ___ einen Apfel. (essen — ich form)",
+          accepted: ["esse"],
+          display: "esse",
+          explanation: "essen: ich esse.",
+          wrongHint: "ich → -e: esse."
+        },
+        {
+          type: "gap",
+          prompt: "Er ___ den Bus. (nehmen — er form, stem change!)",
+          accepted: ["nimmt"],
+          display: "nimmt",
+          explanation: "nehmen is irregular: er nimmt.",
+          wrongHint: "nehmen changes the stem: du nimmst, er nimmt."
+        },
+        {
+          type: "gap",
+          prompt: "Ich habe das ___. (machen — Perfekt)",
+          accepted: ["gemacht"],
+          display: "gemacht",
+          explanation: "machen → hat … gemacht.",
+          wrongHint: "ge- + macht → gemacht."
+        },
+        {
+          type: "gap",
+          prompt: "Wir haben Deutsch ___. (sprechen — Perfekt)",
+          accepted: ["gesprochen"],
+          display: "gesprochen",
+          explanation: "sprechen → hat … gesprochen.",
+          wrongHint: "sprechen → gesprochen."
+        },
+        {
+          type: "gap",
+          prompt: "Sie sind nach Hause ___. (gehen — Perfekt)",
+          accepted: ["gegangen"],
+          display: "gegangen",
+          explanation: "gehen → ist … gegangen.",
+          wrongHint: "gehen → gegangen."
+        },
+        {
+          type: "gap",
+          prompt: "Ich ___ Arzt. (werden — present)",
+          accepted: ["werde"],
+          display: "werde",
+          explanation: "werden: ich werde.",
+          wrongHint: "ich → -e: werde."
+        },
+        {
+          type: "gap",
+          prompt: "Du ___ mehr schlafen. (müssen — du form)",
+          accepted: ["musst"],
+          display: "musst",
+          explanation: "müssen: du musst.",
+          wrongHint: "du musst (not 'müsst' — that's ihr)."
+        },
+        {
+          type: "gap",
+          prompt: "Er ___ hier nicht rauchen. (dürfen — er form)",
+          accepted: ["darf"],
+          display: "darf",
+          explanation: "dürfen: er darf.",
+          wrongHint: "er darf (singular)."
+        },
+        {
+          type: "mcq",
+          prompt: "Imperative for 'du' of 'kommen':",
+          options: ["Komm!", "Kommen!", "Kommt!"],
+          answer: 0,
+          explanation: "du-imperative: stem without -en → Komm!",
+          optionFeedback: [
+            "",
+            "Kommen! is the formal Sie imperative.",
+            "Kommt! is the ihr imperative."
+          ]
+        },
+        {
+          type: "mcq",
+          prompt: "Which sentence is correct?",
+          options: ["Ich stehe um 7 Uhr auf.", "Ich aufstehe um 7 Uhr."],
+          answer: 0,
+          explanation: "Separable verb: prefix 'auf' goes to the end.",
+          optionFeedback: [
+            "",
+            "The prefix 'auf' must move to the end: Ich stehe … auf."
+          ]
         }
       ]
     });

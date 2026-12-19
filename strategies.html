@@ -14,6 +14,7 @@
       <nav class="nav-links">
         <a class="nav-btn" href="index.html">All 20 Hours + 10 Exams</a>
         <a class="nav-btn" href="connectors.html">Connectors →</a>
+        <a class="nav-btn" href="vocabulary.html">📚 Vocabulary</a>
       </nav>
     </div>
   </header>
@@ -176,7 +177,8 @@ Mit freundlichen Grüßen
             "Hallo Frau oder Mann,"
           ],
           answer: 0,
-          explanation: "Formal greeting: Sehr geehrte Damen und Herren, (Herren capitalized)."
+          explanation: "Formal greeting: Sehr geehrte Damen und Herren, (Herren capitalized).",
+          optionFeedback: ["", "'Herren' ist ein Nomen → großgeschrieben.", "'Hallo Frau oder Mann' ist unhöflich und nicht formell."]
         },
         {
           type: "mcq",
@@ -187,21 +189,24 @@ Mit freundlichen Grüßen
             "Tschüss!"
           ],
           answer: 0,
-          explanation: "Mit freundlichen Grüßen — adjective ending -en and capitalized noun Grüßen."
+          explanation: "Mit freundlichen Grüßen — adjective ending -en and capitalized noun Grüßen.",
+          optionFeedback: ["", "'freundlichen' ist die richtige Endung und 'Grüßen' wird großgeschrieben.", "'Tschüss!' ist zu informell für die formelle E-Mail."]
         },
         {
           type: "gap",
           prompt: "Ich schreibe Ihnen, ___ ich mich für den Kurs interessiere.",
           accepted: ["weil"],
           display: "weil",
-          explanation: "weil = because; verb to the end: …interessiere."
+          explanation: "weil = because; verb to the end: …interessiere.",
+          wrongHint: "deshalb bräuchte das Verb in Position 2."
         },
         {
           type: "gap",
           prompt: "Ein Kollege hat mir den Verein ___. (empfehlen — Perfekt)",
           accepted: ["empfohlen"],
           display: "empfohlen",
-          explanation: "empfehlen → hat … empfohlen."
+          explanation: "empfehlen → hat … empfohlen.",
+          wrongHint: "Das Partizip II von 'empfehlen' ist 'empfohlen'."
         },
         {
           type: "mcq",
@@ -212,21 +217,24 @@ Mit freundlichen Grüßen
             "The closing"
           ],
           answer: 0,
-          explanation: "All four bullets must be covered: why + recommendation, experience, questions, trial/meeting."
+          explanation: "All four bullets must be covered: why + recommendation, experience, questions, trial/meeting.",
+          optionFeedback: ["", "Die Anrede 'Sehr geehrte…' ist vorhanden.", "Der Schluss 'Mit freundlichen Grüßen' ist vorhanden."]
         },
         {
           type: "gap",
           prompt: "Was sind die Trainingszeiten und wie viel ___ die Mitgliedschaft? (kosten)",
           accepted: ["kostet"],
           display: "kostet",
-          explanation: "die Mitgliedschaft (singular) → kostet."
+          explanation: "die Mitgliedschaft (singular) → kostet.",
+          wrongHint: "die Mitgliedschaft (Singular) → kostet."
         },
         {
           type: "mcq",
           prompt: "Teil 4: How many content bullets must the email cover?",
           options: ["All four bullets + Anrede & Gruß", "Only two bullets"],
           answer: 0,
-          explanation: "Check all 4 bullets + Sehr geehrte… + Mit freundlichen Grüßen."
+          explanation: "Check all 4 bullets + Sehr geehrte… + Mit freundlichen Grüßen.",
+          optionFeedback: ["", "Zwei Bullets reichen nicht — alle vier müssen abgedeckt sein."]
         },
         {
           type: "mcq",
@@ -236,14 +244,16 @@ Mit freundlichen Grüßen
             "Write all 20 min, no check"
           ],
           answer: 0,
-          explanation: "Plan, write, then use the last minutes to check endings, capitals and umlauts."
+          explanation: "Plan, write, then use the last minutes to check endings, capitals and umlauts.",
+          optionFeedback: ["", "Ohne Kontrolle bleiben leicht Endungs-, Großschreib- und Umlautfehler."]
         },
         {
           type: "gap",
           prompt: "Teil 5: Ich ___ in Berlin seit 2022. (wohnen — ich form)",
           accepted: ["wohne"],
           display: "wohne",
-          explanation: "ich wohne (verb -e ending)."
+          explanation: "ich wohne (verb -e ending).",
+          wrongHint: "ich → -e: wohne."
         },
         {
           type: "mcq",
@@ -253,28 +263,32 @@ Mit freundlichen Grüßen
             "Ich arbeite wie ein Cloud-Berater."
           ],
           answer: 0,
-          explanation: "als + Beruf — no wie, no ein."
+          explanation: "als + Beruf — no wie, no ein.",
+          optionFeedback: ["", "'wie ein' wäre ein Vergleich — 'als + Beruf' ohne Artikel."]
         },
         {
           type: "gap",
           prompt: "Teil 5: In meiner Freizeit fahre ich gerne ___. (bicycle)",
           accepted: ["Fahrrad", "fahrrad"],
           display: "Fahrrad",
-          explanation: "Fahrrad is a noun → always capitalized."
+          explanation: "Fahrrad is a noun → always capitalized.",
+          wrongHint: "Fahrrad ist ein Nomen → großschreiben."
         },
         {
           type: "gap",
           prompt: "Teil 6: ___ dem Foto sehe ich eine Familie.",
           accepted: ["Auf"],
           display: "Auf",
-          explanation: "Auf dem Foto sehe ich… — the standard Step 1 phrase."
+          explanation: "Auf dem Foto sehe ich… — the standard Step 1 phrase.",
+          wrongHint: "Die Standardphrase lautet 'Auf dem Foto sehe ich…'."
         },
         {
           type: "gap",
           prompt: "Teil 6: Meiner Meinung ___ ist das praktisch.",
           accepted: ["nach"],
           display: "nach",
-          explanation: "Meiner Meinung nach = in my opinion."
+          explanation: "Meiner Meinung nach = in my opinion.",
+          wrongHint: "Die feste Wendung ist 'Meiner Meinung nach'."
         },
         {
           type: "mcq",
@@ -285,7 +299,8 @@ Mit freundlichen Grüßen
             "Wann bist du geboren?"
           ],
           answer: 0,
-          explanation: "Step 1: say what is on the photo — Auf dem Foto sehe ich…"
+          explanation: "Step 1: say what is on the photo — Auf dem Foto sehe ich…",
+          optionFeedback: ["", "'Ich heiße…' gehört zu Teil 5 (Vorstellung), nicht zu Teil 6.", "Die Frage nach dem Geburtsort ist Teil 5."]
         },
         {
           type: "mcq",
@@ -295,14 +310,16 @@ Mit freundlichen Grüßen
             "Only ≥ 18/30 total, no section minimums"
           ],
           answer: 0,
-          explanation: "You need 18/30 overall plus 7.5 in each of Written and Oral."
+          explanation: "You need 18/30 overall plus 7.5 in each of Written and Oral.",
+          optionFeedback: ["", "Es gibt zusätzlich die Mindestpunktzahl 7,5 in beiden Teilen (schriftlich und mündlich)."]
         },
         {
           type: "gap",
           prompt: "Teil 4: Ich würde mich über ein persönliches ___ freuen. (meeting/getting to know)",
           accepted: ["Kennenlernen"],
           display: "Kennenlernen",
-          explanation: "das Kennenlernen — capitalized as a noun."
+          explanation: "das Kennenlernen — capitalized as a noun.",
+          wrongHint: "Nomen → groß: Kennenlernen."
         }
       ]
     });

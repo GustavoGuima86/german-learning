@@ -25,10 +25,10 @@
       <div class="badge-row">
         <span class="badge badge-blue">Auto-Graded Exercises</span>
         <span class="badge badge-amber">Connectors &amp; da-/wo-Compounds</span>
-        <span class="badge badge-green">20 Questions</span>
+        <span class="badge badge-green">36 Questions</span>
       </div>
       <h1>Connectors — Practice Test</h1>
-      <p class="subtitle">Answer all 20 questions, then click <strong>Check Answers</strong>. The page grades itself instantly and shows the correct answer plus a short explanation for anything you miss.</p>
+      <p class="subtitle">Answer all 36 questions, then click <strong>Check Answers</strong>. The page grades itself instantly, tells you why a wrong choice was wrong, and shows the correct form.</p>
     </section>
 
     <section class="card test-section">
@@ -53,133 +53,178 @@
           prompt: "Ich lerne viel, ___ ich die Prüfung bestehen will.",
           options: ["weil", "deshalb", "obwohl"],
           answer: 0,
-          explanation: "weil = because and pushes the verb to the end: …bestehen will."
+          explanation: "weil = because and pushes the verb to the end: …bestehen will.",
+          optionFeedback: [
+            "",
+            "deshalb needs the verb right after it in Position 2 — but here the verb 'will' is at the end.",
+            "obwohl means 'although', but the sentence gives a reason."
+          ]
         },
         {
           type: "mcq",
           prompt: "___ es regnet, gehe ich spazieren.",
           options: ["Weil", "Obwohl", "Deshalb"],
           answer: 1,
-          explanation: "Obwohl = although. Verb at end of the obwohl-clause."
+          explanation: "Obwohl = although. Verb at end of the obwohl-clause.",
+          optionFeedback: [
+            "Weil would mean 'because' — but going for a walk in the rain is a contrast, not a cause.",
+            "",
+            "Deshalb = therefore. It is an adverb in Position 2, not a clause opener like here."
+          ]
         },
         {
           type: "mcq",
           prompt: "Es regnet. ___ bleibe ich zu Hause.",
           options: ["Deshalb", "Weil", "Obwohl"],
           answer: 0,
-          explanation: "deshalb = therefore; verb comes right after it: Deshalb bleibe ich…"
+          explanation: "deshalb = therefore; verb comes right after it: Deshalb bleibe ich…",
+          optionFeedback: [
+            "",
+            "Weil introduces a subordinate clause and needs the verb at the end, not a main clause.",
+            "Obwohl = although; the sentence gives a result, not a contrast."
+          ]
         },
         {
           type: "mcq",
           prompt: "___ können wir die Fahrräder zurückgeben?",
           options: ["Wann", "Wenn", "Ob"],
           answer: 0,
-          explanation: "Wann? = question word (When?). wenn = if/whenever in a statement."
+          explanation: "Wann? = question word (When?). wenn = if/whenever in a statement.",
+          optionFeedback: [
+            "",
+            "wenn = if/whenever — it cannot start a direct question about time.",
+            "ob = whether, not 'when'."
+          ]
         },
         {
           type: "gap",
           prompt: "___ es Sommer ist, fahre ich Fahrrad.",
           accepted: ["wenn"],
           display: "Wenn",
-          explanation: "wenn = when/whenever, verb at the end: …Sommer ist."
+          explanation: "wenn = when/whenever, verb at the end: …Sommer ist.",
+          wrongHint: "If you wrote 'Wann', remember: Wann is only for questions."
         },
         {
           type: "gap",
           prompt: "Er kommt nicht zur Arbeit, ___ er krank ist.",
           accepted: ["weil"],
           display: "weil",
-          explanation: "weil = because; verb to the end: …krank ist."
+          explanation: "weil = because; verb to the end: …krank ist.",
+          wrongHint: "deshalb would need the verb in Position 2 (…deshalb bleibt er zu Hause)."
         },
         {
           type: "gap",
           prompt: "Ich weiß nicht, ___ er morgen kommt.",
           accepted: ["ob"],
           display: "ob",
-          explanation: "ob = whether; verb to the end."
+          explanation: "ob = whether; verb to the end.",
+          wrongHint: "wenn = if/whenever; 'ob' is used for indirect yes/no questions."
         },
         {
           type: "gap",
           prompt: "Ich spreche langsam, ___ Sie mich verstehen.",
           accepted: ["damit"],
           display: "damit",
-          explanation: "damit = so that; verb to the end: …verstehen."
+          explanation: "damit = so that; verb to the end: …verstehen.",
+          wrongHint: "weil would give a reason, not a purpose."
         },
         {
           type: "mcq",
           prompt: "When 'damit' means 'so that', the conjugated verb goes to the…",
           options: ["END of the clause", "Position 2, right after damit"],
           answer: 0,
-          explanation: "damit as a conjunction = subordinating → verb to the END."
+          explanation: "damit as a conjunction = subordinating → verb to the END.",
+          optionFeedback: [
+            "",
+            "Position 2 is for 'damit' as an adverb (= with that), not as 'so that'."
+          ]
         },
         {
           type: "gap",
           prompt: "Ich warte ___. (Replace 'auf das Paket' with a da-compound.)",
           accepted: ["darauf"],
           display: "darauf",
-          explanation: "auf + das = darauf."
+          explanation: "auf + das = darauf.",
+          wrongHint: "davor would be 'in front of it' (vor + das)."
         },
         {
           type: "gap",
           prompt: "___ wartest du? (What are you waiting for?)",
           accepted: ["worauf"],
           display: "Worauf",
-          explanation: "warten auf → question uses the wo-compound worauf."
+          explanation: "warten auf → question uses the wo-compound worauf.",
+          wrongHint: "womit = 'with what', not 'for what'."
         },
         {
           type: "gap",
           prompt: "Ich fahre nach Berlin, ___ Deutsch zu lernen.",
           accepted: ["um"],
           display: "um",
-          explanation: "um … zu = in order to; zu + infinitive at the end."
+          explanation: "um … zu = in order to; zu + infinitive at the end.",
+          wrongHint: "damit needs a full clause with a conjugated verb."
         },
         {
           type: "gap",
           prompt: "___ ich Zeit habe, helfe ich dir.",
           accepted: ["wenn"],
           display: "Wenn",
-          explanation: "wenn = if/whenever; verb at end: …Zeit habe."
+          explanation: "wenn = if/whenever; verb at end: …Zeit habe.",
+          wrongHint: "If you wrote 'Wann', that is only for questions."
         },
         {
           type: "mcq",
           prompt: "Ich rufe dich an, ___ ich zu Hause bin.",
           options: ["wann", "wenn"],
           answer: 1,
-          explanation: "Statement (if/whenever) → wenn, not the question word wann."
+          explanation: "Statement (if/whenever) → wenn, not the question word wann.",
+          optionFeedback: [
+            "wann is the question word 'when?' and only appears in direct questions.",
+            ""
+          ]
         },
         {
           type: "mcq",
           prompt: "Er ist müde, ___ er arbeitet weiter.",
           options: ["obwohl", "deshalb", "weil"],
           answer: 0,
-          explanation: "obwohl = although; verb to end (…weiter)."
+          explanation: "obwohl = although; verb to end (…weiter).",
+          optionFeedback: [
+            "",
+            "deshalb would need the verb still in Position 2 and is an adverb, not a conjunction here.",
+            "weil needs the verb at the very end: '…weil er weiterarbeitet'."
+          ]
         },
         {
           type: "gap",
           prompt: "Ich denke ___. (Replace 'an das' with a da-compound.)",
           accepted: ["daran"],
           display: "daran",
-          explanation: "an + das = daran."
+          explanation: "an + das = daran.",
+          wrongHint: "davon = 'of it', not 'of/at thinking about something'."
         },
         {
           type: "gap",
           prompt: "Die Mieten sind teuer, ___ ziehen wir nach Brandenburg.",
           accepted: ["deshalb"],
           display: "deshalb",
-          explanation: "deshalb = therefore; verb right after it (…ziehen wir)."
+          explanation: "deshalb = therefore; verb right after it (…ziehen wir).",
+          wrongHint: "weil would need the verb at the end (…weil die Mieten teuer sind)."
         },
         {
           type: "gap",
           prompt: "Ich habe keinen Stift. ___ kann ich nicht schreiben.",
           accepted: ["damit"],
           display: "Damit",
-          explanation: "damit = with that (adverb); verb stays in Position 2."
+          explanation: "damit = with that (adverb); verb stays in Position 2.",
+          wrongHint: "dafür = 'for that', not 'with that'."
         },
         {
           type: "gap",
           prompt: "___ sprecht ihr? (about what → über + was)",
-          accepted: ["worüber"],
+          accepted: ["worüber", "woruber"],
           display: "Worüber",
-          explanation: "über + was = worüber."
+          explanation: "über + was = worüber.",
+          wrongHint: "worauf = 'on what', not 'about what'."
         },
         {
           type: "mcq",
@@ -189,7 +234,161 @@
             "Ich lerne, weil ich die Prüfung bestehen will."
           ],
           answer: 1,
-          explanation: "After weil the conjugated verb goes to the END: …bestehen will."
+          explanation: "After weil the conjugated verb goes to the END: …bestehen will.",
+          optionFeedback: [
+            "The conjugated verb 'will' must go to the END of the weil-clause, not before 'die Prüfung'.",
+            ""
+          ]
+        },
+        {
+          type: "mcq",
+          prompt: "___ ich müde bin, arbeite ich weiter.",
+          options: ["Obwohl", "Weil", "Deshalb"],
+          answer: 0,
+          explanation: "Obwohl = although; verb at the end (…müde bin).",
+          optionFeedback: [
+            "",
+            "Weil means 'because' — working on despite being tired is a contrast.",
+            "Deshalb = therefore and needs the verb right after it, not at the end."
+          ]
+        },
+        {
+          type: "gap",
+          prompt: "Ich habe keine Zeit, ___ ich helfe dir trotzdem.",
+          accepted: ["aber"],
+          display: "aber",
+          explanation: "aber = but; verb in Position 2 (…ich helfe dir).",
+          wrongHint: "obwohl needs the verb at the end: '…obwohl ich keine Zeit habe'."
+        },
+        {
+          type: "gap",
+          prompt: "Sie bleibt zu Hause, ___ sie krank ist.",
+          accepted: ["weil"],
+          display: "weil",
+          explanation: "weil = because; verb to the end: …krank ist.",
+          wrongHint: "deshalb would put the verb right after it: '…deshalb bleibt sie zu Hause'."
+        },
+        {
+          type: "mcq",
+          prompt: "Das ist teuer, ___ kaufe ich es nicht.",
+          options: ["deshalb", "weil", "obwohl"],
+          answer: 0,
+          explanation: "deshalb = therefore; verb in Position 2 right after it.",
+          optionFeedback: [
+            "",
+            "weil needs a subordinate clause with the verb at the end.",
+            "obwohl = although; the sentence gives a result, not a contrast."
+          ]
+        },
+        {
+          type: "gap",
+          prompt: "Ich lerne Deutsch, ___ ich in Berlin arbeiten kann.",
+          accepted: ["damit"],
+          display: "damit",
+          explanation: "damit = so that; verb to the end (…kann).",
+          wrongHint: "um … zu needs 'um … zu arbeiten'."
+        },
+        {
+          type: "mcq",
+          prompt: "Which word means 'although'?",
+          options: ["obwohl", "deshalb", "weil"],
+          answer: 0,
+          explanation: "obwohl = although.",
+          optionFeedback: [
+            "",
+            "deshalb = therefore.",
+            "weil = because."
+          ]
+        },
+        {
+          type: "mcq",
+          prompt: "Which word means 'therefore'?",
+          options: ["deshalb", "obwohl", "wenn"],
+          answer: 0,
+          explanation: "deshalb = therefore (verb right after it, no 't' at the end).",
+          optionFeedback: [
+            "",
+            "obwohl = although.",
+            "wenn = if/whenever."
+          ]
+        },
+        {
+          type: "gap",
+          prompt: "___ das Wetter schön ist, gehen wir raus.",
+          accepted: ["wenn"],
+          display: "Wenn",
+          explanation: "wenn = if/whenever; verb at end (…schön ist).",
+          wrongHint: "Wann is only a question word."
+        },
+        {
+          type: "gap",
+          prompt: "Ich weiß nicht, ___ das richtig ist.",
+          accepted: ["ob"],
+          display: "ob",
+          explanation: "ob = whether; verb at end.",
+          wrongHint: "dass = that; use ob for an uncertain yes/no question."
+        },
+        {
+          type: "gap",
+          prompt: "Er sagt, ___ er morgen kommt.",
+          accepted: ["dass"],
+          display: "dass",
+          explanation: "dass = that; verb at end (…kommt).",
+          wrongHint: "ob = whether; here it is a statement, not a question."
+        },
+        {
+          type: "gap",
+          prompt: "Die Wohnung ist teuer, ___ ziehen wir nicht um.",
+          accepted: ["deshalb"],
+          display: "deshalb",
+          explanation: "deshalb = therefore; verb right after it (…ziehen wir).",
+          wrongHint: "weil needs the verb at the end: '…weil die Wohnung teuer ist'."
+        },
+        {
+          type: "mcq",
+          prompt: "Choose the correct word order: 'Ich lerne, weil ich ___.'",
+          options: ["Zeit habe", "habe Zeit"],
+          answer: 0,
+          explanation: "After weil the conjugated verb goes to the END: …Zeit habe.",
+          optionFeedback: [
+            "",
+            "The verb 'habe' must move to the end after weil — not stay before 'Zeit'."
+          ]
+        },
+        {
+          type: "gap",
+          prompt: "Ich bin interessiert ___. (Replace 'an dem Projekt' with a da-compound.)",
+          accepted: ["daran"],
+          display: "daran",
+          explanation: "an + das = daran.",
+          wrongHint: "dafür = 'for that'."
+        },
+        {
+          type: "gap",
+          prompt: "___ schreibst du? (mit + was)",
+          accepted: ["womit"],
+          display: "Womit",
+          explanation: "mit + was = womit.",
+          wrongHint: "womit is 'with what' — a different preposition."
+        },
+        {
+          type: "gap",
+          prompt: "Ich freue mich ___. (Replace 'auf den Urlaub' with a da-compound.)",
+          accepted: ["darauf"],
+          display: "darauf",
+          explanation: "auf + das = darauf.",
+          wrongHint: "darüber would be 'about it'."
+        },
+        {
+          type: "mcq",
+          prompt: "Which structure uses a full clause with the conjugated verb at the end?",
+          options: ["damit", "um … zu"],
+          answer: 0,
+          explanation: "damit + clause with conjugated verb at the end; um … zu + infinitive.",
+          optionFeedback: [
+            "",
+            "um … zu uses an infinitive with zu, not a conjugated verb."
+          ]
         }
       ]
     });

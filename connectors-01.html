@@ -14,6 +14,7 @@
       <nav class="nav-links">
         <a class="nav-btn" href="connectors.html">← Back to Hub</a>
         <a class="nav-btn" href="connectors-02.html">Page 2 →</a>
+        <a class="nav-btn" href="vocabulary.html">📚 Vocabulary</a>
       </nav>
     </div>
   </header>
@@ -181,63 +182,72 @@
           prompt: "Ich lerne viel, ___ ich die Prüfung bestehen will.",
           options: ["weil", "deshalb", "obwohl"],
           answer: 0,
-          explanation: "weil = because; verb to the end: …bestehen will."
+          explanation: "weil = because; verb to the end: …bestehen will.",
+          optionFeedback: ["", "deshalb ist ein Adverb: das Verb müsste direkt danach stehen (Deshalb lerne ich…). Hier steht 'will' aber am Ende.", "obwohl = although — der Satz nennt einen Grund, keinen Gegensatz."]
         },
         {
           type: "mcq",
           prompt: "Ich lerne, weil ich die Prüfung ___.",
           options: ["will bestehen", "bestehen will"],
           answer: 1,
-          explanation: "After weil the conjugated verb goes to the END: …bestehen will."
+          explanation: "After weil the conjugated verb goes to the END: …bestehen will.",
+          optionFeedback: ["Nach 'weil' muss das konjugierte Verb am ENDE stehen: …bestehen will.", ""]
         },
         {
           type: "mcq",
           prompt: "___ es regnet, gehe ich spazieren.",
           options: ["Weil", "Obwohl", "Deshalb"],
           answer: 1,
-          explanation: "Obwohl = although; verb at the end of the clause."
+          explanation: "Obwohl = although; verb at the end of the clause.",
+          optionFeedback: ["'Weil' wäre 'because' — spazieren gehen im Regen ist aber ein Gegensatz, keine Ursache.", "", "Deshalb ist ein Adverb in Position 2 und leitet keinen Nebensatz mit Verb am Ende ein."]
         },
         {
           type: "gap",
           prompt: "Er kommt nicht, ___ er krank ist.",
           accepted: ["weil"],
           display: "weil",
-          explanation: "weil = because; verb to the end: …krank ist."
+          explanation: "weil = because; verb to the end: …krank ist.",
+          wrongHint: "deshalb bräuchte das Verb in Position 2 (…deshalb bleibt er zu Hause)."
         },
         {
           type: "gap",
           prompt: "Ich weiß nicht, ___ er morgen kommt.",
           accepted: ["ob"],
           display: "ob",
-          explanation: "ob = whether; verb to the end."
+          explanation: "ob = whether; verb to the end.",
+          wrongHint: "wenn = if/whenever; 'ob' steht bei indirekten Ja/Nein-Fragen."
         },
         {
           type: "mcq",
           prompt: "Es regnet. ___ bleibe ich zu Hause.",
           options: ["Deshalb", "Weil", "Obwohl"],
           answer: 0,
-          explanation: "deshalb = therefore; verb comes right after it: Deshalb bleibe ich…"
+          explanation: "deshalb = therefore; verb comes right after it: Deshalb bleibe ich…",
+          optionFeedback: ["", "Weil leitet einen Nebensatz ein und braucht das Verb am Ende — hier folgt aber ein Hauptsatz.", "Obwohl = although; der Satz nennt eine Folge, keinen Gegensatz."]
         },
         {
           type: "gap",
           prompt: "Die Mieten sind teuer, ___ ziehen wir nach Brandenburg.",
           accepted: ["deshalb"],
           display: "deshalb",
-          explanation: "deshalb = therefore; verb right after it (…ziehen wir)."
+          explanation: "deshalb = therefore; verb right after it (…ziehen wir).",
+          wrongHint: "weil bräuchte das Verb am Ende (…weil die Mieten teuer sind)."
         },
         {
           type: "mcq",
           prompt: "___ können wir die Fahrräder zurückgeben?",
           options: ["Wann", "Wenn", "Ob"],
           answer: 0,
-          explanation: "Wann? = question word (When?)."
+          explanation: "Wann? = question word (When?).",
+          optionFeedback: ["", "wenn = if/whenever — es kann keine direkte Frage nach der Zeit einleiten.", "ob = whether, nicht 'when'."]
         },
         {
           type: "gap",
           prompt: "___ es Sommer ist, fahre ich Fahrrad.",
           accepted: ["wenn"],
           display: "Wenn",
-          explanation: "wenn = when/whenever in a statement; verb to the end."
+          explanation: "wenn = when/whenever in a statement; verb to the end.",
+          wrongHint: "Wenn du 'Wann' geschrieben hast: 'Wann' steht nur in Fragen."
         },
         {
           type: "mcq",
@@ -247,35 +257,40 @@
             "Ich lerne, weil ich die Prüfung bestehen will."
           ],
           answer: 1,
-          explanation: "weil is subordinating → verb to the END."
+          explanation: "weil is subordinating → verb to the END.",
+          optionFeedback: ["Das konjugierte Verb 'will' muss am ENDE des weil-Satzes stehen, nicht vor 'die Prüfung'.", ""]
         },
         {
           type: "gap",
           prompt: "Ich lerne viel, ___ ich die Prüfung bestehe. (so that)",
           accepted: ["damit"],
           display: "damit",
-          explanation: "damit = so that; verb to the end: …bestehe."
+          explanation: "damit = so that; verb to the end: …bestehe.",
+          wrongHint: "weil würde einen Grund nennen, nicht einen Zweck."
         },
         {
           type: "gap",
           prompt: "___ ich Zeit habe, helfe ich dir.",
           accepted: ["wenn"],
           display: "Wenn",
-          explanation: "wenn = if/whenever; verb to the end: …Zeit habe."
+          explanation: "wenn = if/whenever; verb to the end: …Zeit habe.",
+          wrongHint: "Wenn du 'Wann' geschrieben hast: das ist nur ein Fragewort."
         },
         {
           type: "mcq",
           prompt: "Es ist teuer. ___ kaufe ich es.",
           options: ["Trotzdem", "Weil", "Obwohl"],
           answer: 0,
-          explanation: "trotzdem = nevertheless; verb in Position 2 right after it."
+          explanation: "trotzdem = nevertheless; verb in Position 2 right after it.",
+          optionFeedback: ["", "Weil braucht einen Nebensatz mit Verb am Ende.", "Obwohl = although; hier ist es eine Folge (trotzdem = nevertheless)."]
         },
         {
           type: "gap",
           prompt: "Ich sage, ___ ich morgen komme.",
           accepted: ["dass"],
           display: "dass",
-          explanation: "dass = that; verb to the end: …komme."
+          explanation: "dass = that; verb to the end: …komme.",
+          wrongHint: "ob = whether; hier ist es eine Aussage, keine Frage."
         }
       ]
     });

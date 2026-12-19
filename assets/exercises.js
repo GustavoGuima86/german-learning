@@ -17,8 +17,10 @@
   /**
    * Renders an auto-graded exercise set into config.rootId.
    * Question shape:
-   *   { type: "mcq", prompt, options: [...], answer: <index>, explanation }
-   *   { type: "gap", prompt, accepted: ["form1","form2"], display: "correct form", explanation }
+   *   { type: "mcq", prompt, options: [...], answer: <index>, explanation,
+   *     optionFeedback: ["", "why option 2 is wrong", ...] }
+   *   { type: "gap", prompt, accepted: ["form1","form2"], display: "correct form",
+   *     wrongHint: "why a wrong answer is wrong", explanation }
    */
   window.renderExercises = function (config) {
     const root = document.getElementById(config.rootId || "exercises-root");
@@ -36,8 +38,15 @@
       if (q.hint) html += '<p class="subtitle" style="font-size:0.85rem;margin:0 0 6px;">' + q.hint + "</p>";
 
       if (q.type === "mcq") {
-        q.options.forEach(function (opt, oi) {
-          html += '<label class="option-label"><input type="radio" data-exinput name="' + id + '" value="' + oi + '"><span>' + opt + "</span></label>";
+        // Shuffle display order, but keep the original index as the value so
+        // answer checking and per-option feedback stay mapped correctly.
+        const order = q.options.map(function (_, oi) { return oi; });
+        for (let a = order.length - 1; a > 0; a--) {
+          const b = Math.floor(Math.random() * (a + 1));
+          const tmp = order[a]; order[a] = order[b]; order[b] = tmp;
+        }
+        order.forEach(function (oi) {
+          html += '<label class="option-label"><input type="radio" data-exinput name="' + id + '" value="' + oi + '"><span>' + q.options[oi] + "</span></label>";
         });
       } else {
         html += '<input type="text" data-exinput name="' + id + '" placeholder="' + escapeHtml(q.placeholder || "Type your answer…") + '" autocomplete="off" spellcheck="false">';
@@ -63,11 +72,13 @@
         const fb = document.getElementById("fb-" + id);
         let isRight = false;
         let userDisplay = "";
+        let chosenIdx = -1;
 
         if (q.type === "mcq") {
           const sel = document.querySelector('input[name="' + id + '"]:checked');
           const val = sel ? sel.value : "";
           userDisplay = val === "" ? "" : q.options[Number(val)];
+          chosenIdx = val === "" ? -1 : Number(val);
           isRight = val === String(q.answer);
         } else {
           const input = document.querySelector('input[name="' + id + '"]');
@@ -85,15 +96,24 @@
           fb.innerHTML = "&#10003; Correct! " + (q.explanation || "");
           fb.style.color = "var(--green)";
         } else {
+          let reason = "";
+          if (q.type === "mcq") {
+            if (Array.isArray(q.optionFeedback) && chosenIdx >= 0 && q.optionFeedback[chosenIdx]) {
+              reason = "<br>Why your choice is wrong: " + q.optionFeedback[chosenIdx];
+            }
+          } else if (q.wrongHint) {
+            reason = "<br>Hint: " + q.wrongHint;
+          }
           const correctDisplay =
             q.type === "mcq"
               ? q.options[Number(q.answer)]
               : q.display || (q.accepted && q.accepted[0]) || "";
           fb.innerHTML =
             "&#10007; " +
-            (userDisplay ? 'You wrote: "' + escapeHtml(userDisplay) + '" → ' : "") +
+            (userDisplay ? 'Your answer: "' + escapeHtml(userDisplay) + '" → ' : "") +
             "Correct: <strong>" + escapeHtml(correctDisplay) + "</strong>. " +
-            (q.explanation || "");
+            (q.explanation || "") +
+            reason;
           fb.style.color = "var(--accent)";
         }
       });

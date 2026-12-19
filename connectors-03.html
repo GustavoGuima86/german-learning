@@ -14,6 +14,7 @@
       <nav class="nav-links">
         <a class="nav-btn" href="connectors-02.html">← Page 2</a>
         <a class="nav-btn" href="connectors.html">Hub</a>
+        <a class="nav-btn" href="vocabulary.html">📚 Vocabulary</a>
       </nav>
     </div>
   </header>
@@ -188,49 +189,56 @@
           prompt: "Ich fahre nach Berlin, um Deutsch ___.",
           options: ["zu lernen", "lernen zu"],
           answer: 0,
-          explanation: "um … zu + infinitive at the END: um Deutsch zu lernen."
+          explanation: "um … zu + infinitive at the END: um Deutsch zu lernen.",
+          optionFeedback: ["", "'zu' steht direkt vor dem Infinitiv am Ende: um Deutsch zu lernen."]
         },
         {
           type: "gap",
           prompt: "Ich lerne viel, ___ die Prüfung zu bestehen.",
           accepted: ["um"],
           display: "um",
-          explanation: "um … zu = in order to."
+          explanation: "um … zu = in order to.",
+          wrongHint: "damit bräuchte einen ganzen Nebensatz mit konjugiertem Verb."
         },
         {
           type: "mcq",
           prompt: "Negative purpose: 'Ich gehe nicht raus, ___ mich zu erkälten.'",
           options: ["um nicht", "nicht um"],
           answer: 0,
-          explanation: "Negative form: um … nicht zu + infinitive."
+          explanation: "Negative form: um … nicht zu + infinitive.",
+          optionFeedback: ["", "Die Verneinung steht nach 'um' und vor 'zu': um … nicht zu + Infinitiv."]
         },
         {
           type: "mcq",
           prompt: "Answer 'Sie haben keine Zeit?' positively:",
           options: ["Doch, ich habe Zeit!", "Nein, ich habe Zeit!"],
           answer: 0,
-          explanation: "'Doch' contradicts a negative question positively."
+          explanation: "'Doch' contradicts a negative question positively.",
+          optionFeedback: ["", "'Nein, ich habe Zeit' widerspricht sich selbst — 'Doch' widerspricht einer negativen Frage positiv."]
         },
         {
           type: "gap",
           prompt: "Ich rufe dich morgen ___. (anrufen — separable prefix)",
           accepted: ["an"],
           display: "an",
-          explanation: "anrufen: ich rufe … an (prefix at the end)."
+          explanation: "anrufen: ich rufe … an (prefix at the end).",
+          wrongHint: "Der trennbare Präfix 'an' steht am Ende: ich rufe … an."
         },
         {
           type: "mcq",
           prompt: "Choose the correct separated verb sentence:",
           options: ["Ich rufe dich morgen an.", "Ich anrufe dich morgen."],
           answer: 0,
-          explanation: "Separable prefix goes to the END: Ich rufe dich morgen an."
+          explanation: "Separable prefix goes to the END: Ich rufe dich morgen an.",
+          optionFeedback: ["", "Der trennbare Präfix geht ans ENDE: Ich rufe dich morgen an."]
         },
         {
           type: "gap",
           prompt: "Ich ___ dich morgen an. (anrufen — ich form)",
           accepted: ["rufe"],
           display: "rufe",
-          explanation: "anrufen: ich rufe an."
+          explanation: "anrufen: ich rufe an.",
+          wrongHint: "anrufen: ich rufe … an."
         },
         {
           type: "mcq",
@@ -240,14 +248,16 @@
             "Ich arbeite wie ein Cloud-Berater."
           ],
           answer: 0,
-          explanation: "Use 'als + Beruf' — no ein/eine, no wie ein."
+          explanation: "Use 'als + Beruf' — no ein/eine, no wie ein.",
+          optionFeedback: ["", "'wie ein' ist ein Vergleich — für den Berufsnamen nutzt man 'als + Beruf' ohne Artikel."]
         },
         {
           type: "mcq",
           prompt: "Which sentence capitalizes nouns correctly?",
           options: ["der Hund / die Stadt", "der hund / die stadt"],
           answer: 0,
-          explanation: "All nouns are capitalized: der Hund, die Stadt."
+          explanation: "All nouns are capitalized: der Hund, die Stadt.",
+          optionFeedback: ["", "Alle Nomen werden großgeschrieben: der Hund, die Stadt."]
         },
         {
           type: "mcq",
@@ -257,28 +267,32 @@
             "It splits: …weil ich rufe dich an."
           ],
           answer: 0,
-          explanation: "In a subordinate clause the separable verb stays together at the end."
+          explanation: "In a subordinate clause the separable verb stays together at the end.",
+          optionFeedback: ["", "Im Nebensatz bleibt das trennbare Verb am Ende zusammen: …weil ich dich anrufe."]
         },
         {
           type: "mcq",
           prompt: "Which modal particle contradicts a 'no'?",
           options: ["doch", "eben", "wohl"],
           answer: 0,
-          explanation: "doch = yes, after all (contradicting a negative)."
+          explanation: "doch = yes, after all (contradicting a negative).",
+          optionFeedback: ["", "eben = 'just/simply' (Resignation), widerspricht nicht.", "wohl = 'probably', widerspricht nicht."]
         },
         {
           type: "gap",
           prompt: "Ich stehe um 7 Uhr ___. (aufstehen — separable prefix)",
           accepted: ["auf"],
           display: "auf",
-          explanation: "aufstehen: ich stehe … auf."
+          explanation: "aufstehen: ich stehe … auf.",
+          wrongHint: "aufstehen: ich stehe … auf."
         },
         {
           type: "mcq",
           prompt: "What does 'wohl' mean in 'Er ist wohl müde'?",
           options: ["probably", "definitely"],
           answer: 0,
-          explanation: "wohl = probably / I assume."
+          explanation: "wohl = probably / I assume.",
+          optionFeedback: ["", "'wohl' bedeutet 'probably' (Vermutung), nicht 'definitely'."]
         },
         {
           type: "mcq",
@@ -288,7 +302,8 @@
             "Ich lerne, um ich die Prüfung bestehe."
           ],
           answer: 0,
-          explanation: "damit = so that + full clause with verb at the end."
+          explanation: "damit = so that + full clause with verb at the end.",
+          optionFeedback: ["", "'um' kann kein konjugiertes Verb einleiten — dafür nimmt man 'damit' + Verb am Ende."]
         }
       ]
     });

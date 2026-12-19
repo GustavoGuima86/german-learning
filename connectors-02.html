@@ -15,6 +15,7 @@
         <a class="nav-btn" href="connectors-01.html">← Page 1</a>
         <a class="nav-btn" href="connectors.html">Hub</a>
         <a class="nav-btn" href="connectors-03.html">Page 3 →</a>
+        <a class="nav-btn" href="vocabulary.html">📚 Vocabulary</a>
       </nav>
     </div>
   </header>
@@ -178,105 +179,120 @@
           prompt: "Ich warte ___. (Replace 'auf das Paket' with a da-compound.)",
           accepted: ["darauf"],
           display: "darauf",
-          explanation: "auf + das = darauf."
+          explanation: "auf + das = darauf.",
+          wrongHint: "davor wäre 'in front of it' (vor + das)."
         },
         {
           type: "gap",
           prompt: "Ich denke ___. (Replace 'an das' with a da-compound.)",
           accepted: ["daran"],
           display: "daran",
-          explanation: "an + das = daran."
+          explanation: "an + das = daran.",
+          wrongHint: "davon = 'of it', nicht 'an etwas denken'."
         },
         {
           type: "gap",
           prompt: "Er erzählt ___. (Replace 'von dem Film' with a da-compound.)",
           accepted: ["davon"],
           display: "davon",
-          explanation: "von + das = davon."
+          explanation: "von + das = davon.",
+          wrongHint: "darüber = 'about it' (über + das)."
         },
         {
           type: "gap",
           prompt: "Wir sprechen ___. (Replace 'über das Problem' with a da-compound.)",
           accepted: ["darüber", "daruber"],
           display: "darüber",
-          explanation: "über + das = darüber (preposition ends in -r)."
+          explanation: "über + das = darüber (preposition ends in -r).",
+          wrongHint: "Achte auf den Umlaut: über → darüber."
         },
         {
           type: "gap",
           prompt: "___ wartest du? (What are you waiting for?)",
           accepted: ["worauf"],
           display: "Worauf",
-          explanation: "warten auf → question uses the wo-compound worauf."
+          explanation: "warten auf → question uses the wo-compound worauf.",
+          wrongHint: "womit = 'with what', nicht 'for what'."
         },
         {
           type: "gap",
           prompt: "___ sprecht ihr? (What are you talking about?)",
           accepted: ["worüber", "woruber"],
           display: "Worüber",
-          explanation: "sprechen über → worüber."
+          explanation: "sprechen über → worüber.",
+          wrongHint: "worauf = 'on what', nicht 'about what'."
         },
         {
           type: "gap",
           prompt: "___ schreibst du? (What do you write with?)",
           accepted: ["womit"],
           display: "Womit",
-          explanation: "schreiben mit → womit."
+          explanation: "schreiben mit → womit.",
+          wrongHint: "wofür = 'what for'."
         },
         {
           type: "gap",
           prompt: "___ ist das? (What is that for?)",
           accepted: ["wofür", "wofur"],
           display: "Wofür",
-          explanation: "für + was → wofür."
+          explanation: "für + was → wofür.",
+          wrongHint: "Achte auf den Umlaut: für → wofür."
         },
         {
           type: "mcq",
           prompt: "When 'damit' means 'so that', where does the conjugated verb go?",
           options: ["Position 2", "To the END"],
           answer: 1,
-          explanation: "damit as a conjunction is subordinating → verb to the END."
+          explanation: "damit as a conjunction is subordinating → verb to the END.",
+          optionFeedback: ["Position 2 gilt nur für 'damit' als Adverb (= with that), nicht als 'so that'.", ""]
         },
         {
           type: "mcq",
           prompt: "Ich habe keinen Stift. ___ kann ich nicht schreiben.",
           options: ["Damit", "Dafür", "Darauf"],
           answer: 0,
-          explanation: "damit = with that (adverb); verb stays in Position 2."
+          explanation: "damit = with that (adverb); verb stays in Position 2.",
+          optionFeedback: ["", "dafür = 'for that', nicht 'with that'.", "darauf = 'on it'."]
         },
         {
           type: "gap",
           prompt: "Ich spreche langsam, ___ Sie mich verstehen.",
           accepted: ["damit"],
           display: "damit",
-          explanation: "damit = so that; verb to the end: …verstehen."
+          explanation: "damit = so that; verb to the end: …verstehen.",
+          wrongHint: "um … zu bräuchte 'um … zu verstehen' (Infinitiv)."
         },
         {
           type: "mcq",
           prompt: "Person vs. thing: 'Ich warte auf meinen Bruder.' →",
           options: ["Ich warte auf ihn.", "Ich warte darauf."],
           answer: 0,
-          explanation: "For people use a personal pronoun + preposition, not a da-compound."
+          explanation: "For people use a personal pronoun + preposition, not a da-compound.",
+          optionFeedback: ["", "Bei Personen nimmt man ein Personalpronomen + Präposition, kein da-Kompositum."]
         },
         {
           type: "gap",
           prompt: "Die Tasse steht ___. (Replace 'vor dem Tisch' with a da-compound.)",
           accepted: ["davor"],
           display: "davor",
-          explanation: "vor + das → davor."
+          explanation: "vor + das → davor.",
+          wrongHint: "darunter wäre 'under it' (unter + das)."
         },
         {
           type: "mcq",
           prompt: "Which is the wo-compound for 'mit + was'?",
           options: ["womit", "worauf", "wofür"],
           answer: 0,
-          explanation: "mit + was = womit."
+          explanation: "mit + was = womit.",
+          optionFeedback: ["", "worauf = 'on what'.", "wofür = 'what for'."]
         },
         {
           type: "gap",
           prompt: "Das Buch liegt unter dem Tisch. Es liegt ___. (Replace with a da-compound.)",
           accepted: ["darunter"],
           display: "darunter",
-          explanation: "unter + das = darunter."
+          explanation: "unter + das = darunter.",
+          wrongHint: "davor wäre 'in front of it' (vor + das)."
         },
         {
           type: "mcq",
@@ -286,7 +302,8 @@
             "Ich lerne, damit ich bestehe die Prüfung."
           ],
           answer: 0,
-          explanation: "damit = so that → verb to the END: …die Prüfung bestehe."
+          explanation: "damit = so that → verb to the END: …die Prüfung bestehe.",
+          optionFeedback: ["", "Bei 'damit' (= so that) geht das Verb ans ENDE: …die Prüfung bestehe."]
         }
       ]
     });

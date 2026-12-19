@@ -13,9 +13,10 @@ Open the link on your phone, add it to your home screen, and use it like an app.
 - `index.html` — hub with the 20-hour course + 10 full mock exams
 - `hour-01.html` … `hour-20.html` — 1-hour lessons (cheat sheet, audio phrases, flashcards, final test)
 - `exam-01.html` … `exam-10.html` — 65-minute, 30-point mock exams
-- `connectors.html` + `connectors-01..03.html` — connectors & B1 special cases
-- `strategies.html` — Teil 4 writing, Teil 5 intro, Teil 6 photo strategies
-- `exercises-connectors.html`, `exercises-verbs.html`, `exercises-mixed.html` — auto-graded quiz sets
+- `connectors.html` + `connectors-01..03.html` — connectors & B1 special cases (reference + 44 auto-graded exercises)
+- `vocabulary.html` + `vocabulary-01..03.html` — must-know test vocabulary (tables, flashcards + 66 auto-graded exercises)
+- `strategies.html` — Teil 4 writing, Teil 5 intro, Teil 6 photo strategies (+ 16 exercises)
+- `exercises-connectors.html` (36 Q), `exercises-verbs.html` (40 Q), `exercises-mixed.html` (36 Q) — auto-graded quiz sets with wrong-answer explanations
 - `assets/` — shared styles, progress tracking, speech synthesis, exercise engine
 - `reinforcement_log.txt`, `user_answers_history.md` — progress & error tracking
 

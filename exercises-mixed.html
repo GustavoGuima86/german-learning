@@ -24,10 +24,10 @@
       <div class="badge-row">
         <span class="badge badge-blue">Auto-Graded Exercises</span>
         <span class="badge badge-amber">Mixed B1 Special Cases</span>
-        <span class="badge badge-green">22 Questions</span>
+        <span class="badge badge-green">36 Questions</span>
       </div>
       <h1>Mixed Exercises — Practice Test</h1>
-      <p class="subtitle">Capitalization, prepositions, question words, word order, and the high-penalty fixes from your reinforcement log. Answer all, then click <strong>Check Answers</strong>.</p>
+      <p class="subtitle">Capitalization, prepositions, question words, word order, and the high-penalty fixes from your reinforcement log. Answer all 36, then click <strong>Check Answers</strong>.</p>
     </section>
 
     <section class="card test-section">
@@ -50,186 +50,336 @@
         {
           type: "mcq",
           prompt: "Choose the correctly capitalized sentence:",
-          options: [
-            "Ich wohne seit 2022 in Berlin.",
-            "Ich wohne seit 2022 in berlin.",
-            "ich wohne seit 2022 in Berlin."
-          ],
+          options: ["Ich wohne seit 2022 in Berlin.", "Ich wohne seit 2022 in berlin.", "ich wohne seit 2022 in Berlin."],
           answer: 0,
-          explanation: "Sentence-initial word and the noun Berlin are capitalized."
+          explanation: "Sentence-initial word and the noun Berlin are capitalized.",
+          optionFeedback: [
+            "",
+            "Berlin is a noun (city) → must be capitalized.",
+            "The first word of a sentence is always capitalized."
+          ]
         },
         {
           type: "mcq",
           prompt: "Choose the correctly capitalized sentence:",
-          options: [
-            "Auf dem Foto sehe ich ein Gebäude.",
-            "Auf dem foto sehe ich ein gebäude.",
-            "Auf dem Foto sehe ich ein gebäude."
-          ],
+          options: ["Auf dem Foto sehe ich ein Gebäude.", "Auf dem foto sehe ich ein gebäude.", "Auf dem Foto sehe ich ein gebäude."],
           answer: 0,
-          explanation: "All nouns are capitalized: Foto, Gebäude."
+          explanation: "All nouns are capitalized: Foto, Gebäude.",
+          optionFeedback: [
+            "",
+            "Foto and Gebäude are nouns → both capitalized.",
+            "Gebäude is a noun → capitalize it."
+          ]
         },
         {
           type: "mcq",
           prompt: "Choose the correctly capitalized formal email opening:",
-          options: [
-            "Sehr geehrte Damen und Herren,",
-            "Sehr geehrte Damen und herren,",
-            "sehr geehrte damen und Herren,"
-          ],
+          options: ["Sehr geehrte Damen und Herren,", "Sehr geehrte Damen und herren,", "sehr geehrte damen und Herren,"],
           answer: 0,
-          explanation: "Damen und Herren are nouns → capitalized."
+          explanation: "Damen und Herren are nouns → capitalized.",
+          optionFeedback: [
+            "",
+            "Herren is a noun → capitalize it.",
+            "The opening phrase is sentence-initial → Sehr capitalized."
+          ]
         },
         {
           type: "gap",
           prompt: "Ich warte ___ den Bus. (auf / für / an)",
           accepted: ["auf"],
           display: "auf",
-          explanation: "warten auf + accusative → Ich warte auf den Bus."
+          explanation: "warten auf + accusative → Ich warte auf den Bus.",
+          wrongHint: "für would be English 'for' — the German verb is 'warten auf'."
         },
         {
           type: "gap",
           prompt: "Ich interessiere mich ___ Sport. (für / auf / an)",
           accepted: ["für", "fur"],
           display: "für",
-          explanation: "sich interessieren für + accusative."
+          explanation: "sich interessieren für + accusative.",
+          wrongHint: "English 'interested in' misleads — German uses 'für'."
         },
         {
           type: "gap",
           prompt: "Ich fahre ___ dem Fahrrad zur Arbeit. (mit / für / bei)",
           accepted: ["mit"],
           display: "mit",
-          explanation: "mit dem Fahrrad (Dativ)."
+          explanation: "mit dem Fahrrad (Dativ).",
+          wrongHint: "German uses 'mit' for transport, not English 'with/by'."
         },
         {
           type: "gap",
           prompt: "Ich arbeite ___ Cloud-Berater. (als / wie / für)",
           accepted: ["als"],
           display: "als",
-          explanation: "Profession formula: als + Beruf, no ein/eine."
+          explanation: "Profession formula: als + Beruf, no ein/eine.",
+          wrongHint: "Use 'als' + job — never 'wie aus ein'."
         },
         {
           type: "mcq",
           prompt: "Correct sentence:",
-          options: [
-            "Ich arbeite als Cloud-Berater.",
-            "Ich arbeite wie ein Cloud-Berater.",
-            "Ich arbeite als ein Cloud-Berater."
-          ],
+          options: ["Ich arbeite als Cloud-Berater.", "Ich arbeite wie ein Cloud-Berater.", "Ich arbeite als ein Cloud-Berater."],
           answer: 0,
-          explanation: "als + Beruf — no wie, no ein."
+          explanation: "als + Beruf — no wie, no ein.",
+          optionFeedback: [
+            "",
+            "'wie ein' compares two jobs, it doesn't name your profession.",
+            "Do not add 'ein' after 'als' before a profession."
+          ]
         },
         {
           type: "gap",
           prompt: "Wie viel ___ das für drei Tage? (kosten — er/es form)",
           accepted: ["kostet"],
           display: "kostet",
-          explanation: "es kostet (verb -t ending)."
+          explanation: "es kostet (verb -t ending).",
+          wrongHint: "es takes -t: kostet (not 'kosten')."
         },
         {
           type: "gap",
           prompt: "___ können wir die Fahrräder zurückgeben? (question: When?)",
           accepted: ["wann"],
           display: "Wann",
-          explanation: "Wann? = question word. wenn = if/whenever."
+          explanation: "Wann? = question word. wenn = if/whenever.",
+          wrongHint: "If you wrote 'Wenn', remember: a direct question needs 'Wann'."
         },
         {
           type: "mcq",
           prompt: "Which sentence is correct?",
-          options: [
-            "Wenn es regnet, bleiben wir zu Hause.",
-            "Wenn es regnet, wir bleiben zu Hause."
-          ],
+          options: ["Wenn es regnet, bleiben wir zu Hause.", "Wenn es regnet, wir bleiben zu Hause."],
           answer: 0,
-          explanation: "After wenn the verb goes to the end: …regnet; then the main clause verb follows the comma."
+          explanation: "After wenn the verb goes to the end: …regnet; then the main clause verb follows the comma.",
+          optionFeedback: [
+            "",
+            "After the wenn-clause the main clause needs the verb in Position 2: 'bleiben wir' (verb first)."
+          ]
         },
         {
           type: "mcq",
           prompt: "Which sentence uses 'deshalb' correctly?",
-          options: [
-            "Es regnet, deshalb bleibe ich zu Hause.",
-            "Es regnet, deshalb ich bleibe zu Hause.",
-            "Es regnet, deshalbt bleibe ich zu Hause."
-          ],
+          options: ["Es regnet, deshalb bleibe ich zu Hause.", "Es regnet, deshalb ich bleibe zu Hause.", "Es regnet, deshalbt bleibe ich zu Hause."],
           answer: 0,
-          explanation: "deshalb (no 't') → verb immediately after it: deshalb bleibe ich…"
+          explanation: "deshalb (no 't') → verb immediately after it: deshalb bleibe ich…",
+          optionFeedback: [
+            "",
+            "deshalb is an adverb → the verb comes right after it (Position 2).",
+            "'deshalbt' is a spelling mistake — no 't' at the end."
+          ]
         },
         {
           type: "mcq",
           prompt: "Correct answer to a negative question ('Sie haben keine Zeit?'):",
           options: ["Doch, ich habe Zeit!", "Nein, ich habe Zeit!"],
           answer: 0,
-          explanation: "Doch contradicts a negative question positively."
+          explanation: "Doch contradicts a negative question positively.",
+          optionFeedback: [
+            "",
+            "'Nein, ich habe Zeit' contradicts itself; use 'Doch'."
+          ]
         },
         {
           type: "gap",
           prompt: "Er ___ (sein) gestern krank.",
           accepted: ["war"],
           display: "war",
-          explanation: "Präteritum of sein: er war."
+          explanation: "Präteritum of sein: er war.",
+          wrongHint: "If you wrote 'ist', that's present tense — use Präteritum 'war'."
         },
         {
           type: "gap",
           prompt: "Ich ___ (haben) keine Zeit.",
           accepted: ["habe"],
           display: "habe",
-          explanation: "haben: ich habe."
+          explanation: "haben: ich habe.",
+          wrongHint: "ich → -e: habe."
         },
         {
           type: "mcq",
           prompt: "What does 'gesamten' (all/entire) usually signal in Lesen Teil 2?",
-          options: [
-            "The statement is likely FALSCH (extreme word).",
-            "The statement is always RICHTIG."
-          ],
+          options: ["The statement is likely FALSCH (extreme word).", "The statement is always RICHTIG."],
           answer: 0,
-          explanation: "Extreme words (gesamt, alle, immer, überall) → lean FALSCH."
+          explanation: "Extreme words (gesamt, alle, immer, überall) → lean FALSCH.",
+          optionFeedback: [
+            "",
+            "Extreme words rarely match the text exactly — they are usually traps."
+          ]
         },
         {
           type: "gap",
           prompt: "___ Sie bitte einen Moment? (warten — formal question)",
           accepted: ["warten"],
           display: "Warten",
-          explanation: "Formal question: Warten Sie…?"
+          explanation: "Formal question: Warten Sie…?",
+          wrongHint: "With formal Sie the verb keeps its -en ending: Warten Sie…?"
         },
         {
           type: "gap",
           prompt: "Ich ___ (mögen) Berlin sehr. (ich form)",
           accepted: ["mag"],
           display: "mag",
-          explanation: "mögen: ich mag, du magst, er mag."
+          explanation: "mögen: ich mag, du magst, er mag.",
+          wrongHint: "mögen is irregular: ich mag."
         },
         {
           type: "gap",
           prompt: "___ ich Zeit habe, helfe ich dir. (if/whenever)",
           accepted: ["wenn"],
           display: "Wenn",
-          explanation: "wenn = if/whenever; verb to end: …Zeit habe."
+          explanation: "wenn = if/whenever; verb to end: …Zeit habe.",
+          wrongHint: "Wann is only a question word."
         },
         {
           type: "gap",
           prompt: "Der Hund ___ (bellen) laut. (er form)",
           accepted: ["bellt"],
           display: "bellt",
-          explanation: "er bellt (-t ending)."
+          explanation: "er bellt (-t ending).",
+          wrongHint: "er → -t: bellt."
         },
         {
           type: "mcq",
           prompt: "Which is correct for the closing of a formal email?",
-          options: [
-            "Mit freundlichen Grüßen,",
-            "Mit freundliche grüßen,",
-            "mit freundlichen grüßen"
-          ],
+          options: ["Mit freundlichen Grüßen,", "Mit freundliche grüßen,", "mit freundlichen grüßen"],
           answer: 0,
-          explanation: "Mit freundlichen Grüßen — adjective ending and capitalized noun."
+          explanation: "Mit freundlichen Grüßen — adjective ending and capitalized noun.",
+          optionFeedback: [
+            "",
+            "The adjective needs -en (freundlichen) and Grüßen is a noun → capitalized.",
+            "Sentence start and the noun Grüßen must both be capitalized."
+          ]
         },
         {
           type: "gap",
           prompt: "Das ___ (sein) meine Familie.",
           accepted: ["ist"],
           display: "ist",
-          explanation: "sein: es ist → Das ist meine Familie."
+          explanation: "sein: es ist → Das ist meine Familie.",
+          wrongHint: "sein: das ist."
+        },
+        {
+          type: "mcq",
+          prompt: "Correct plural capitalization:",
+          options: ["die Häuser, die Wohnungen", "die häuser, die wohnungen"],
+          answer: 0,
+          explanation: "All nouns are capitalized, also in the plural: Häuser, Wohnungen.",
+          optionFeedback: [
+            "",
+            "Nouns stay capitalized in the plural too: Häuser, Wohnungen."
+          ]
+        },
+        {
+          type: "gap",
+          prompt: "Sehr geehrte Damen und ___, ",
+          accepted: ["Herren"],
+          display: "Herren",
+          explanation: "Herren is a noun → capitalized.",
+          wrongHint: "Nouns are always capitalized: Herren."
+        },
+        {
+          type: "gap",
+          prompt: "Mit freundlichen ___,",
+          accepted: ["Grüßen", "grüßen"],
+          display: "Grüßen",
+          explanation: "Mit freundlichen Grüßen — Grüßen is a noun.",
+          wrongHint: "Grüßen is a noun → capitalize it."
+        },
+        {
+          type: "gap",
+          prompt: "Vielen ___ im Voraus.",
+          accepted: ["Dank"],
+          display: "Dank",
+          explanation: "Vielen Dank im Voraus = Thank you in advance.",
+          wrongHint: "Dank is a noun here and is capitalized."
+        },
+        {
+          type: "gap",
+          prompt: "Ich würde mich ___ ein Probetraining freuen.",
+          accepted: ["über", "uber"],
+          display: "über",
+          explanation: "sich freuen über + accusative (about something).",
+          wrongHint: "sich freuen auf is for future events; 'über' works for a trial session now."
+        },
+        {
+          type: "mcq",
+          prompt: "Which is correct?",
+          options: ["Ich fahre mit dem Bus.", "Ich fahre mit der Bus."],
+          answer: 0,
+          explanation: "der Bus → Dativ: mit dem Bus.",
+          optionFeedback: [
+            "",
+            "der Bus is masculine → Dativ 'dem Bus', not 'der Bus'."
+          ]
+        },
+        {
+          type: "gap",
+          prompt: "Ich habe Angst ___ Hunden. (vor / für / von)",
+          accepted: ["vor"],
+          display: "vor",
+          explanation: "Angst haben vor + Dativ = to be afraid of.",
+          wrongHint: "English 'afraid of' uses 'vor' in German."
+        },
+        {
+          type: "gap",
+          prompt: "Die Kinder spielen ___ der Straße. (auf / in / an)",
+          accepted: ["auf"],
+          display: "auf",
+          explanation: "auf der Straße = on the street.",
+          wrongHint: "Use 'auf' for playing on a street/square."
+        },
+        {
+          type: "gap",
+          prompt: "___ alt bist du? (question word)",
+          accepted: ["Wie"],
+          display: "Wie",
+          explanation: "Wie alt = how old.",
+          wrongHint: "German uses 'Wie alt', not 'Was alt'."
+        },
+        {
+          type: "gap",
+          prompt: "___ wohnst du? (where)",
+          accepted: ["Wo"],
+          display: "Wo",
+          explanation: "Wo = where (location).",
+          wrongHint: "Wo = where (location); Wohin = where to."
+        },
+        {
+          type: "mcq",
+          prompt: "Which word means 'but'?",
+          options: ["aber", "oder", "denn"],
+          answer: 0,
+          explanation: "aber = but.",
+          optionFeedback: [
+            "",
+            "oder = or.",
+            "denn = because / nor (different word)."
+          ]
+        },
+        {
+          type: "gap",
+          prompt: "Ich habe ___ Zeit. (negative: kein)",
+          accepted: ["keine"],
+          display: "keine",
+          explanation: "die Zeit → keine Zeit.",
+          wrongHint: "die Zeit is feminine → keine."
+        },
+        {
+          type: "gap",
+          prompt: "Ich ___ kein Auto. (haben — ich form)",
+          accepted: ["habe"],
+          display: "habe",
+          explanation: "haben: ich habe.",
+          wrongHint: "ich → -e: habe."
+        },
+        {
+          type: "mcq",
+          prompt: "Which sentence is formal?",
+          options: ["Könnten Sie mir bitte helfen?", "Kannst du mir helfen?"],
+          answer: 0,
+          explanation: "Formal = Sie + Könnten (polite subjunctive).",
+          optionFeedback: [
+            "",
+            "'Kannst du' is informal (du) — use 'Könnten Sie' for formal."
+          ]
         }
       ]
     });
