@@ -1,0 +1,76 @@
+# User Answers History — Berliner Sprachtest 20H
+
+> Running log of all test/exercise answers submitted by the user, for tracking progress and cross-agent continuity.
+
+---
+
+## 0. Diagnostic Readiness Test (2026-12-19)
+- **A. Lesen (7.0 / 9.0):**
+  - Teil 1: `b` (Expected: `b` -> CORRECT)
+  - Teil 2: `a: richtig` (CORRECT), `b: falsch` (CORRECT), `c: Richtig` (Expected: `falsch` -> WRONG), `d: Falsch` (Expected: `richtig` -> WRONG)
+  - Teil 3: `b` (Expected: `b` -> CORRECT)
+- **B. Schreiben (~2.5 / 6.0):**
+  > Hallo frau oder mann, Ich schreiben sie wie habe ich ein par fragen uber fahrrader mieten.
+  > Hasten sie 4 fahrad zu mieten duert das naschte wochenend, wir brauchen fahrrad fur eine kleine Ausflug zu eine wand und das musten sein MTB Rad, dann wie viele das cost for 3 tag mieten und when kanns wir das fahrrad abholes and returnieren?
+  > viele grusse und eine gute woche fur sie
+- **C. Sprechen Simulation (~6.0 / 15.0):**
+  - Teil 5: `hallo, ich leben in berlin seite 2022, fast funf jahren noch, Ich mag die parken, es gibt viele grune platz in berlin`
+  - Teil 6: `es gibt eine familie, wie aus ein picknick, sie sind grucklisch, es gibt zwei kindern, sie spiele mit eine ball, die eltern essen in eine tepisch in die grass, es ist eine schone tag, die himmel ist blau`
+  - Teil 7: `sport machen ist wistig, aber wenn weniger zeit habben wir mussen denk was ist das besten fur uns. wenn winter zu hause ist immer mehr pratische, ir mussen't tragen zu viele kleidung fur das sportfitness gehen, und zue hause bleiben ist gemutlischt, aber wenn zu sportfitness gehen wir kann mit anders leute sprachen and das ist gut fur der kopf`
+
+---
+
+## 1. Hour 1 — Diagnostic Clean-Up: Verb Endings & Zero English (2026-12-19)
+- **Auto-Graded Score:** `3 / 5 (60%)`
+  - Q1: `lebe` (CORRECT)
+  - Q2: `kostet` (CORRECT)
+  - Q3: `wenn` (Expected: `Wann` -> WRONG)
+  - Q4: `konnen` (Expected: `können` -> WRONG, missing umlaut)
+  - Q5: `b` (CORRECT)
+- **Q6 (Rewrite Drill):**
+  > Ich lebe seit 2022 in berlin
+  > ich arbeite wie aus ein cloud consultieren
+  > ich mag fahrrad fahren wann sommer ist
+
+---
+
+## 2. Hour 2 — The 4 Magic B1 Connectors (2026-12-19)
+- **Auto-Graded Score:** `2 / 4 (50%)`
+  - Q1: `b` (CORRECT)
+  - Q2: `c` (Expected: `b` -> WRONG, `deshalb` word order)
+  - Q3: `obwohl` (CORRECT)
+  - Q4: `haben` (Expected: `hat` -> WRONG, `man` is singular)
+- **Photo Practice (Weltzeituhr / Alexanderplatz):**
+  > die Alexanderplatz's weltzeituhr ist ein bekwant platz in Berlin weil zu viel turisten fotos gemacht da, deshalbt da ist nicht das schönest platz in Berlin
+- **Q5 (4 Connector Sentences):**
+  > Berlin ist ein schöne stadt, weil es zu parken haben
+  > Berlin ist sehr groß, obwohl es gibt wiel u-bahn und s-bahn
+  > wenn winter in Berlin ist, kann man zu hause bleiben
+  > Ich mag Berlin, Deshalbt die miete zu teuer sind
+
+---
+
+## 3. Hour 3 — Lesen Teil 1 & 3: Ads & Headlines Strategy (2026-12-19)
+- **Auto-Graded Score:** `4 / 4 (100%)`
+  - Q1: `b` (CORRECT), Q2: `b` (CORRECT), Q3: `b` (CORRECT), Q4: `b` (CORRECT)
+- **Photo Practice (Nextbike Berlin):**
+  > Auf den foto sehe ich ein leihfarhrader, wie Berlin hast zu viel fahrradweg fahrrad sind sehr behundert, man kannen allesplatz gehen mit eine fahrad, deshalbt man kannen finden ein leihfahrrader in jeden ecke.
+
+## 4. Hour 4 — Lesen Teil 2: Beating the 5 Richtig/Falsch Traps (2026-12-19)
+- **Auto-Graded Score:** `6 / 8 (75%)`
+  - Q1: `a: richtig` (CORRECT), `b: falsch` (CORRECT), `c: richtig` (Expected: `falsch` -> WRONG), `d: falsch` (Expected: `richtig` -> WRONG)
+  - Q2: `a: falsch` (CORRECT), `b: falsch` (CORRECT), `c: richtig` (CORRECT), `d: richtig` (CORRECT)
+- **Photo Practice (Volkshochschule building):**
+  > Auf dem foto sehe ich ein gebaude, das is ein altbaum, vileicht ein mehrfamiliehaus wo viele familien leben zuzamen, wiel Berlin is a große stadt, zu viel wonungen ist gebraught for zu viel familien.
+
+## 5. Hour 5 — Schreiben Teil 4: Universal Email Template + Sprint (2026-12-19)
+- **Auto-Graded Score:** `3 / 3 (100%)`
+  - Q1: `b` (CORRECT), Q2: `b` (CORRECT), Q3: `weil` (CORRECT)
+- **Photo Practice (Volkshochschule building):**
+  > Auf dem Foto sehe ich ein altbaum, meiner meinung dass die gebaude ist ein büro oder eine Museum oder ein Schule, Weil das große fern haben, ob das ist ein schule mann kann learn new sprachen, oder eine new beruf
+- **Q4 (Teil 4 Timed Email):**
+  > Sehr geehrte Damen und herren,
+  > Ich have this email geschriben wein ich mochte mehre über das optionen für sport machen, zur beilspiel, fußball oder Basketball? Was ist die zeite for das treiniert und vie viele kostet? Haben sie einige probetraining und vileische eine personaliches Kennenlernen.
+  >
+  > Mit freudlische grüßen Gustavo Guimaraes
+- **Checklist:** (1) greeting ⚠️ ("herren" lowercase), (2) why writing ✅ / colleague recommendation ❌ MISSING, (3) sport experience ❌ MISSING, (4) training times & costs ⚠️ partial, (5) trial session/meeting ⚠️ partial, (6) closing + name ⚠️ misspelled ('freudlische')

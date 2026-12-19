@@ -1,0 +1,64 @@
+BERLINER SPRACHTEST 20H — PERSONAL REINFORCEMENT LOG
+(Updated after each lesson; will be converted into custom HTML reinforcement pages after Hour 20)
+========================================================================================
+
+[1] WANN? vs. WENN (Missed in Hour 1 Q3 & Q6)
+- Rule: "Wann?" = question word (When?). "wenn" = if / whenever in a statement (pushes verb to END).
+- Your error: "wenn können wir..." / "wann sommer ist"
+- Fix: "Wann können wir die Bücher abholen?" / "wenn es Sommer ist."
+
+[2] DESHALB — SPELLING & WORD ORDER (Missed in Hour 2 Photo, Q2, Q5.4)
+- Rule: Spelled "deshalb" (NO 't' at the end!). Conjugated verb MUST come immediately after "deshalb".
+- Your error: "deshalbt da ist..." / "Deshalbt die miete zu teuer sind"
+- Fix: "..., deshalb ist es nicht..." / "..., deshalb sind die Mieten..."
+
+[3] SINGULAR "MAN" TAKES -T (Missed in Hour 2 Q4)
+- Rule: "man" (one/people in general) is singular like er/sie/es -> man hat, man kann, man muss, man macht.
+- Your error: "Wenn man ein eigenes Auto haben..."
+- Fix: "Wenn man ein eigenes Auto hat, ..."
+
+[4] WEIL / OBWOHL PUSH VERB TO THE VERY END (Missed in Hour 2 Q5.2 & Photo)
+- Rule: After weil / obwohl / wenn / dass, the conjugated verb goes to the END before the comma/period.
+- Your error: "...obwohl es gibt viele..." / "...weil zu viel turisten fotos gemacht da"
+- Fix: "...obwohl es viele ... gibt." / "...weil dort viele Touristen Fotos machen."
+
+[5] PROFESSIONS: "ALS [BERUF]" — NO "WIE AUS", NO "EIN" (Missed in Hour 1 Q6)
+- Your error: "ich arbeite wie aus ein cloud consultieren"
+- Fix: "Ich arbeite als Cloud-Berater."
+
+[6] ENGLISH INTRUSIONS & SPELLING / UMLAUTS (Diagnostic + Hour 1 + Hour 2)
+- Replace: cost -> kostet, for -> für, when -> wann/wenn, returnieren -> zurückgeben, mussen't -> müssen nicht.
+- Umlauts matter on handwritten test: können, müssen, für, schönste, gemütlich.
+- Capitalize all nouns: Berlin, Stadt, Touristen, U-Bahn, S-Bahn, Winter, Hause, Parks.
+
+[7] LESEN TEIL 2 TRAPS (Missed in Diagnostic Teil 2c & 2d)
+- Watch extreme words: "überall, alle, immer, kostenlos" (usually FALSCH if text says "spezielle / manche").
+- Watch size/negation flips: "das Angebot ist noch zu klein" = "es gibt noch nicht genug" (RICHTIG).
+
+[8] SCHREIBEN TEIL 4 COMPLETENESS (Missed in Diagnostic Teil 4)
+- Always use "Sehr geehrte Damen und Herren," (formal) + check off ALL 4 bullets + "Mit freundlichen Grüßen".
+
+[9] HOUR 3 ADDITIONS (TEIL 6 PHOTO)
+- "man" is ALWAYS singular: "man kann" (NEVER "man kannen"), "Berlin hat" (NEVER "Berlin hast").
+- Careful with "behundert" (sounds like behindert = disabled) -> use "beliebt" (popular) or "praktisch".
+- "Auf dem Foto" (not "den foto"); "überall hinfahren" (not "allesplatz gehen"); "sehr viele" (not "zu viel" when positive).
+- Still watch "deshalb" (no 't', verb right after: "deshalb kann man...").
+
+[10] HOUR 4 — LESEN TEIL 2 EXTREME WORDS & NEGATION FLIPS (Missed Q1c & Q1d)
+- Rule: Extreme words like "gesamten" / "alle" / "alle Kosten" usually make a statement FALSCH. You marked c) "Tarik's Firma übernimmt die gesamten Kosten" as richtig → WRONG (it's falsch). Straightforward advice like "Man sollte sich früh anmelden, weil es viele Interessenten gibt" is RICHTIG — you marked d) falsch → WRONG.
+- Fix: Watch "gesamt/alle/immer/überall" → lean FALSCH; don't overthink plain recommendations.
+
+[11] HOUR 4 — TEIL 6 PHOTO: CAPITALIZATION, WEIL + VERB END, NO ENGLISH, COVER ALL BULLETS
+- Rule: Capitalize all nouns ("Foto", "Gebäude", "Stadt", "Familien", "Wohnungen"). After "weil" the conjugated verb goes to the END ("weil Berlin eine große Stadt ist"). No English ("is a" → "ist", "for" → "für"). Include VHS / Sprachkurse / lernen per the prompt.
+- Your error: "Auf dem foto... wiel Berlin is a große stadt... for zu viel familien" (no VHS/Kurs/lernen mentioned).
+- Fix: "Auf dem Foto sehe ich ein Gebäude. Es ist vielleicht ein Mehrfamilienhaus, wo viele Familien zusammen leben, weil Berlin eine große Stadt ist. Viele Wohnungen werden für zu viele Familien gebraucht. An der Volkshochschule kann man Sprachkurse belegen und lernen."
+
+[12] HOUR 5 — TEIL 4 EMAIL: MISSING REQUIRED BULLETS + ENGLISH INTRUSIONS
+- Rule: Teil 4 email must cover ALL bullets: (1) formal greeting, (2) why writing + who recommended, (3) your experience, (4) times & costs, (5) trial/meeting, (6) formal closing + name. No English words ("have", "learn", "for").
+- Your error: Q4 email missing colleague recommendation + sport experience; contains "Ich have this email geschriben", "learn new sprachen".
+- Fix: "Ein Kollege hat mir den Sportverein 'Blau-Weiß Berlin' empfohlen." / "Ich spiele seit zwei Jahren Fußball." / Replace "Ich have..." with "Ich schreibe diese E-Mail, weil..."
+
+[13] HOUR 5 — FORMAL EMAIL MECHANICS + TEIL 6 PHOTO (REPEAT)
+- Rule: Capitalize all nouns & formal "Sie" ("Herren", "Sie", "Grüßen", "Gebäude", "Schule", "Sprachen"). After "weil/ob" verb to end. "möchte" with umlaut. "Mit freundlichen Grüßen" (not "freudlische").
+- Your error: "Damen und herren", "Haben sie", "Mit freudlische grüßen", "ob das ist ein schule", "Weil das große fern haben", "mann kann learn new sprachen".
+- Fix: "Sehr geehrte Damen und Herren," / "Haben Sie..." / "Mit freundlichen Grüßen," / "ob es eine Schule ist" / "weil es dort..." / "man kann neue Sprachen lernen."
