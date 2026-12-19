@@ -1,0 +1,28 @@
+# Berliner Sprachtest 20h — Pass Course + Mock Exams
+
+Self-study static web app for the **Berliner Sprachtest für die Einbürgerung** (B1).
+
+## Live site (GitHub Pages)
+
+https://gustavoguima86.github.io/german-learning/
+
+Open the link on your phone, add it to your home screen, and use it like an app. Works fully in the mobile browser (best in Chrome on Android).
+
+## What's inside
+
+- `index.html` — hub with the 20-hour course + 10 full mock exams
+- `hour-01.html` … `hour-20.html` — 1-hour lessons (cheat sheet, audio phrases, flashcards, final test)
+- `exam-01.html` … `exam-10.html` — 65-minute, 30-point mock exams
+- `connectors.html` + `connectors-01..03.html` — connectors & B1 special cases
+- `strategies.html` — Teil 4 writing, Teil 5 intro, Teil 6 photo strategies
+- `exercises-connectors.html`, `exercises-verbs.html`, `exercises-mixed.html` — auto-graded quiz sets
+- `assets/` — shared styles, progress tracking, speech synthesis, exercise engine
+- `reinforcement_log.txt`, `user_answers_history.md` — progress & error tracking
+
+## Run locally
+
+Just open `index.html` in a browser, or serve the folder:
+
+```bash
+python3 -m http.server 8080
+```
