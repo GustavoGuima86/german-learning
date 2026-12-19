@@ -56,6 +56,33 @@
       </div>
     </section>
 
+    <section class="card" id="backup-export">
+      <h2>💾 Backup &amp; Export Answers</h2>
+      <p class="subtitle">Your progress and answers are saved only in <strong>this browser</strong> (laptop or phone, separately). Use these buttons to move progress between devices or to send everything to your coach for checking and docs updates.</p>
+      <div id="backup-summary" class="callout callout-tip" style="margin:12px 0;">Checking saved progress…</div>
+
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:6px;">
+        <button type="button" class="btn btn-primary" id="btn-export-backup">💾 Download backup (JSON)</button>
+        <button type="button" class="btn btn-green" id="btn-export-answers">📄 Download answers (.md)</button>
+        <button type="button" class="btn btn-blue" id="btn-copy-answers">📋 Copy all answers for review</button>
+        <button type="button" class="btn btn-outline" id="btn-import-backup">📥 Import backup (JSON)</button>
+        <input type="file" id="import-backup-file" accept=".json,application/json" style="display:none;">
+      </div>
+      <p id="backup-status" style="font-weight:700;min-height:1.4em;margin:6px 0 12px;"></p>
+
+      <div class="connector-grid">
+        <div class="connector-box">
+          <strong style="color:var(--blue);">💻 Laptop → 📱 Smartphone (move progress)</strong><br>
+          <span style="font-size:0.9rem;">On the laptop: click <strong>Download backup (JSON)</strong>. Send that file to your phone (e.g. email/chat/Drive), open this site on the phone, tap <strong>Import backup (JSON)</strong> and choose the file. Your completed hours, scores and answers appear on the phone.</span>
+        </div>
+        <div class="connector-box">
+          <strong style="color:var(--green);">📤 Send answers to your coach</strong><br>
+          <span style="font-size:0.9rem;">Click <strong>Copy all answers for review</strong> and paste it into the chat, or click <strong>Download answers (.md)</strong> and attach/send the file. It includes every question, your answer, the correct answer, and your written email/photo/oral responses — ready to be graded and added to the progress docs.</span>
+        </div>
+      </div>
+      <p class="subtitle" style="font-size:0.86rem;margin-top:10px;">What gets exported: all saved <strong>Hours (1–20)</strong> and <strong>Exams (1–10)</strong> answers from this browser — auto-graded items, photo tasks, writing and speaking texts, plus scores and dates. Importing <strong>merges</strong> records: for the same hour/exam the newer one wins, other local records are kept. (The special-page exercise quizzes are practice-only and are not stored.)</p>
+    </section>
+
     <section class="card">
       <h2>💡 Real-World Exam Intel (From Berlin Test-Takers &amp; VHS)</h2>
       <ul>
@@ -608,6 +635,7 @@
     </section>
   </main>
 
+  <script src="assets/progress-meta.js"></script>
   <script src="assets/app.js"></script>
   <script>
     window.initDashboard(20, 10);

@@ -17,8 +17,25 @@ Open the link on your phone, add it to your home screen, and use it like an app.
 - `vocabulary.html` + `vocabulary-01..03.html` — must-know test vocabulary (tables, flashcards + 66 auto-graded exercises)
 - `strategies.html` — Teil 4 writing, Teil 5 intro, Teil 6 photo strategies (+ 16 exercises)
 - `exercises-connectors.html` (36 Q), `exercises-verbs.html` (40 Q), `exercises-mixed.html` (36 Q) — auto-graded quiz sets with wrong-answer explanations
-- `assets/` — shared styles, progress tracking, speech synthesis, exercise engine
+- `assets/` — shared styles, progress tracking, speech synthesis, exercise engine, and generated `progress-meta.js` (makes exported answers readable)
+- `tools/build_progress_meta.py` — regenerates `assets/progress-meta.js` from the hour/exam pages
 - `reinforcement_log.txt`, `user_answers_history.md` — progress & error tracking
+
+## Backup, export & import (laptop ↔ phone, send answers to your coach)
+
+Progress is stored per browser in `localStorage` under `berliner_sprachtest_20h_v1`. The **💾 Backup & Export Answers** card on `index.html` lets you:
+
+- **Download backup (JSON)** — full snapshot of all saved hours/exams to restore on another device.
+- **Download answers (.md)** / **Copy all answers for review** — a readable Markdown report with every question, your answer, the correct answer, explanations and your written/photo/oral responses. Paste it in chat or send the file for grading and docs updates.
+- **Import backup (JSON)** — restores a backup on another device. Importing **merges** records: for the same hour/exam the newer record wins; local-only records are kept.
+
+**Move progress from laptop to phone:** laptop → Download backup (JSON) → send the file to the phone → open the site on the phone → Import backup (JSON) → pick the file.
+
+If you change any `hour-*.html` or `exam-*.html` questions, regenerate the readable-export metadata:
+
+```bash
+python3 tools/build_progress_meta.py
+```
 
 ## Run locally
 
