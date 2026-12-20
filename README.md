@@ -16,6 +16,7 @@ Open the link on your phone, add it to your home screen, and use it like an app.
 - `connectors.html` + `connectors-01..03.html` — connectors & B1 special cases (reference + 44 auto-graded exercises)
 - `vocabulary.html` + `vocabulary-01..03.html` — must-know test vocabulary (tables, flashcards + 66 auto-graded exercises)
 - `strategies.html` — Teil 4 writing, Teil 5 intro, Teil 6 photo strategies (+ 16 exercises)
+- `writing.html` — Teil 4 *Nachricht* playbook: formal (Sie) vs. informal (du), 6-block frame, phrase bank, 10 model messages, all 22 themes used in the course (+ 20 exercises)
 - `exercises-connectors.html` (36 Q), `exercises-verbs.html` (40 Q), `exercises-mixed.html` (36 Q) — auto-graded quiz sets with wrong-answer explanations
 - `assets/` — shared styles, progress tracking, speech synthesis, exercise engine, and generated `progress-meta.js` (makes exported answers readable)
 - `tools/build_progress_meta.py` — regenerates `assets/progress-meta.js` from the hour/exam pages
