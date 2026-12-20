@@ -95,3 +95,32 @@
     > Hallo, ich heiße Gustavo. Ich komme aus Brasilien und wohne seit 2022 in Berlin. Ich arbeite als Cloud-Berater. Ich spreche Portugiesisch, Englisch und ein bisschen Deutsch. Ich bin verheiratet. In meiner Freizeit fahre ich gern Fahrrad in den Parks. An Berlin gefällt mir besonders, dass es viele grüne Orte gibt. Was mir nicht so gut gefällt, ist die hohe Miete und die Bürokratie. Und wie lange leben Sie schon in Berlin?
 - **Hour 6 result:** auto-graded part passed (3/3), but the open Teil 5 script and Teil 6 photo need a rewrite before moving on.
 - **Next:** redo Q4 + the photo answer, then open `hour-07.html` (Sprechen Teil 6: The 5-Step Photo Script — BVG Bus).
+
+## 7. Hour 7 — Sprechen Teil 6: The 5-Step Photo Script (BVG Bus) (2026-12-20)
+- **Auto-Graded Score:** `2 / 3 (67%)`
+  - Q1: `auf` (CORRECT)
+  - Q2: `hautestelle` (Expected: `Haltestelle` -> WRONG)
+  - Q3: `b` (CORRECT)
+- **Photo Practice (Teil 6 — BVG Doppeldeckerbus):**
+  > Auf dem Foto sehe ich eine gelb BVG bus, es gibt zwei personen eintaigen das bus, es ist winter, und ist winter
+  > In berlin viele manchen nutze BVG es ist eine gut weg zu gehen zu arbeite, wiel aus man brauch nicht ein auto farhen und eine platz zu parken finden, deshalb viele persone das BVG nutze das is gut sein.
+  - **Score:** `3 / 6`
+  - **Steps covered:** 1 Overview ✅ (with article/adjective errors) · 2 Position ❌ (no *Im Vordergrund/Hintergrund*) · 3 Actions ⚠️ (idea there, wrong verb form) · 4 Topic ❌ (no *Das Thema des Fotos ist …*) · 5 Opinion ⚠️ (reason attempted with `wiel`, but no `Ich finde …, weil …`)
+  - **Model:**
+    > Auf dem Foto sehe ich einen gelben Doppeldeckerbus der BVG in Berlin.
+    > Im Vordergrund ist eine Haltestelle, und im Hintergrund sieht man moderne Gebäude am Potsdamer Platz.
+    > Zwei Personen steigen gerade in den Bus ein, und es ist Winter, denn die Menschen tragen warme Jacken.
+    > Das Thema des Fotos ist der öffentliche Nahverkehr in einer Großstadt.
+    > In Berlin nutzen viele Menschen die BVG, weil man kein Auto braucht und keinen Parkplatz suchen muss.
+    > Ich fahre oft mit dem Bus zur Arbeit, weil es günstig und praktisch ist.
+    > Meiner Meinung nach ist die BVG gut, obwohl es manchmal Verspätungen gibt.
+- **Q4 (Teil 6 follow-up: how do you get to work / what do you think of Berlin traffic?):**
+  > Normalerweise ich nutze BVG fast jeden tag, wenn ich zur arbeiten gehen oder zu augehen mit meiner freude, Ich finde die Berliner Verkehr sehr gut, trotzen villeiche es verpatung ist, aber nicht zu viel,
+  - **Score:** `2 / 4`
+  - **Model:**
+    > Normalerweise fahre ich mit der BVG zur Arbeit, und zum Einkaufen gehe ich zu Fuß oder mit dem Fahrrad.
+    > Ich nutze fast jeden Tag den Bus oder die U-Bahn.
+    > Ich finde den Berliner Verkehr ziemlich gut, weil man kein Auto braucht.
+    > Obwohl es manchmal Verspätungen gibt, bin ich meistens zufrieden.
+- **Hour 7 result:** not passed — auto part 2/3 (spelling), photo 3/6, follow-up 2/4. Needs rewrite of the photo + follow-up before Hour 8.
+- **Next:** rewrite the BVG photo (all 5 steps) and Q4, then open `hour-08.html`.

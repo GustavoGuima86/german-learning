@@ -76,3 +76,18 @@ BERLINER SPRACHTEST 20H — PERSONAL REINFORCEMENT LOG
 [16] HOUR 6 — TEIL 5/6 VOCABULARY & SPELLING
 - Fix these forms: Brasilien (not Brasillien), verheiratet (not verarated), der Wochenmarkt / auf dem Wochenmarkt, das Obst, das Gemüse, die Leute, der Supermarkt / die Supermärkte, billiger (double l), frisch → frisches Gemüse, "Fahrrad fahren" (not fahrradraden).
 - Capitalize: Brasilien, Berlin, Cloud-Berater, Freizeit, Parks, Foto, Wochenmarkt, Leute, Obst, Gemüse, Supermärkte.
+
+[17] HOUR 7 — "HALTSTELLE" SPELLING
+- Rule: die Haltestelle = Halt + Stelle ("holding point"). Never "hautestelle"/"Haltstelle".
+- Fix: "Die Fahrgäste warten an der Haltestelle auf den Bus."
+
+[18] HOUR 7 — TEIL 6 PHOTO: MISSING STEPS 2 & 4 + VERB POSITION
+- Rule: The 5 steps are fixed: 1 "Auf dem Foto sehe ich …" → 2 "Im Vordergrund … / Im Hintergrund …" → 3 "Die Menschen … / Es ist …" → 4 "Das Thema des Fotos ist …" → 5 "Ich finde …, weil …". Steps 4 and 5 carry the B1 points.
+- Your error: no "Im Vordergrund/Hintergrund", no "Das Thema des Fotos ist …", "eine gelb BVG bus", "es gibt zwei personen eintaigen das bus", "In berlin viele manchen nutze BVG", "es ist eine gut weg zu gehen zu arbeite", "wiel aus man brauch nicht ein auto farhen", "deshalb viele persone das BVG nutze".
+- Fix: "einen gelben BVG-Bus" · "Zwei Personen steigen in den Bus ein" (separable einsteigen) · "In Berlin nutzen viele Menschen die BVG" (verb 2nd) · "es ist ein guter Weg zur Arbeit" · "weil man kein Auto fahren muss" (kein, not "nicht ein") · "deshalb nutzen viele Leute die BVG" (deshalb = verb right after).
+- Missing endings drill: der Bus → einen gelben Bus; der Weg → ein guter Weg; der Verkehr → den Berliner Verkehr.
+
+[19] HOUR 7 — Q4 FOLLOW-UP: ADVERB FIRST = VERB SECOND + "OBWOHL" WORD ORDER
+- Rule: After Normalerweise / deshalb / trotzdem the conjugated verb comes immediately. "obwohl" sends the verb to the end. Separable verbs split: einsteigen, ausgehen, einkaufen.
+- Your error: "Normalerweise ich nutze", "wenn ich zur arbeiten gehen", "zu augehen mit meiner freunde", "die Berliner Verkehr", "trotzen villeiche es verpatung ist", "aber nicht zu viel".
+- Fix: "Normalerweise nutze ich die BVG" · "wenn ich zur Arbeit fahre" · "oder mit meiner Freundin ausgehe" (Freundin, not Freude) · "den Berliner Verkehr" · "obwohl es manchmal Verspätungen gibt" (vielleicht ≠ manchmal) · "aber nicht zu oft".

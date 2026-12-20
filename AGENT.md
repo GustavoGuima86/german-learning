@@ -29,6 +29,7 @@
   - Hour 4 (6/8 = 75% Lesen Teil 2; Photo rewrite)
   - Hour 5 (3/3 = 100% auto; Teil 4 email + Photo rewrite)
   - Hour 6 (3/3 = 100% auto; Teil 5 script + Photo rewrite required)
+  - Hour 7 (2/3 = 67% auto; BVG photo 3/6 + follow-up 2/4, rewrite required)
 
 ## 3. Recurring Mistakes to Watch & Log
 All recurring errors are tracked in `reinforcement_log.txt`:
