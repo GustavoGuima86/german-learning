@@ -124,3 +124,23 @@
     > Obwohl es manchmal Verspätungen gibt, bin ich meistens zufrieden.
 - **Hour 7 result:** not passed — auto part 2/3 (spelling), photo 3/6, follow-up 2/4. Needs rewrite of the photo + follow-up before Hour 8.
 - **Next:** rewrite the BVG photo (all 5 steps) and Q4, then open `hour-08.html`.
+
+## 8. Special Focus — writing.html Real-Exam Theme: Teil 4 „Vida“ (Modelltest 2025) (2026-12-20)
+- **Task:** Write a formal message (Sie) to the organisation „Vida“ after a neighbour told you about it. 4 bullets: Warum schreiben Sie? · Warum finden Sie diese Tätigkeit interessant? · Ihre persönlichen Erfahrungen · persönliches Kennenlernen (+ Anrede & Gruß). Max 6 points.
+- **Conditions:** written cold — **no template, no tips**, only own ideas/knowledge.
+- **Submitted text:**
+  > Sehr geehrte Damen und Herren,
+  >
+  > Ich schreiben Sie weil meine Nachbarin hat mir gesagt Ihren Organisation mit älteren arbeitet, ich interessiert sehr weil habe ich in meine Heimat meine Großeltern hilft und hier ich möchte einmal älteren Menschen helfen, damit möchte ich eine Besuch in ihrem Organisation machen.
+  >
+  > Mit freundlichen Grüßen
+  > Gustavo Guimarães
+- **Checklist:** why writing ✅ · why interesting ✅ · personal experience ⚠️ (idea there, grammar makes the agent unclear) · personal acquaintance ⚠️ (visit intended, not *kennenlernen*) · Anrede ✅ · Gruß ✅ · formal register ✅ intended (many wrong forms) · 4 separate sentences ❌ (one run-on)
+- **Estimated score:** `3.5–4 / 6` (most likely `4 / 6`, ≈67%)
+- **Model / corrected version (keeps the user's ideas):**
+  > Sehr geehrte Damen und Herren,
+  >
+  > ich schreibe Ihnen, weil meine Nachbarin mir erzählt hat, dass Ihre Organisation mit älteren Menschen arbeitet. Ich interessiere mich sehr dafür, weil ich in meiner Heimat meinen Großeltern geholfen habe. Deshalb möchte ich auch hier einmal älteren Menschen helfen. Ich würde Ihre Organisation gern persönlich kennenlernen. Könnten Sie mir bitte sagen, wann ich Sie besuchen kann?
+  >
+  > Mit freundlichen Grüßen
+  > Gustavo Guimarães
