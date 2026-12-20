@@ -26,6 +26,9 @@
   - Hour 1 (3/5 auto + Q6 rewrite)
   - Hour 2 (2/4 auto + Photo + Q5 connectors)
   - Hour 3 (4/4 = 100% Lesen Teil 1 & 3 + Photo)
+  - Hour 4 (6/8 = 75% Lesen Teil 2; Photo rewrite)
+  - Hour 5 (3/3 = 100% auto; Teil 4 email + Photo rewrite)
+  - Hour 6 (3/3 = 100% auto; Teil 5 script + Photo rewrite required)
 
 ## 3. Recurring Mistakes to Watch & Log
 All recurring errors are tracked in `reinforcement_log.txt`:
@@ -37,6 +40,8 @@ All recurring errors are tracked in `reinforcement_log.txt`:
 6. Zero English words; write umlauts (`ä, ö, ü`); capitalize all nouns.
 7. *Lesen Teil 2* traps: extreme words (*immer, alle, überall, kostenlos*) and size/negation flips.
 8. *Schreiben Teil 4*: `Sehr geehrte Damen und Herren,`, all 4 bullets checked, `Mit freundlichen Grüßen`.
+9. *Teil 5 intro*: cover all points (seit 2022, `als` + job, languages, 1 like, 1 dislike) + 1 question back to the examiner; no English.
+10. *Teil 6 photo*: 4 separate sentences, explicit `Ich bevorzuge …, weil …`; `obwohl` → verb at end vs `trotzdem` → verb in Position 2.
 
 ## 4. Project Structure
 - `index.html` — 20-hour + 10-exam hub with `localStorage` progress tracking.

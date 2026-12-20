@@ -62,3 +62,17 @@ BERLINER SPRACHTEST 20H — PERSONAL REINFORCEMENT LOG
 - Rule: Capitalize all nouns & formal "Sie" ("Herren", "Sie", "Grüßen", "Gebäude", "Schule", "Sprachen"). After "weil/ob" verb to end. "möchte" with umlaut. "Mit freundlichen Grüßen" (not "freudlische").
 - Your error: "Damen und herren", "Haben sie", "Mit freudlische grüßen", "ob das ist ein schule", "Weil das große fern haben", "mann kann learn new sprachen".
 - Fix: "Sehr geehrte Damen und Herren," / "Haben Sie..." / "Mit freundlichen Grüßen," / "ob es eine Schule ist" / "weil es dort..." / "man kann neue Sprachen lernen."
+
+[14] HOUR 6 — TEIL 5 SCRIPT: MISSING CONTENT + "ALS" + ENGLISH
+- Rule: The 60-second Teil 5 intro must contain ALL points: how long in Berlin ("seit 2022"), job with "als" (never "aus"), languages, 1 like + 1 dislike, and 1 question back to the examiner. Zero English words.
+- Your error: "Hello", "Brasillien", "ich arbeite aus Cloud-berater", "ich bin verarated", "in mine freizeit ich mag fahrradraden in parks"; missing languages, like, dislike and the question.
+- Fix: "Hallo, ich heiße Gustavo. Ich komme aus Brasilien und wohne seit 2022 in Berlin. Ich arbeite als Cloud-Berater. Ich spreche Portugiesisch, Englisch und ein bisschen Deutsch. ... Und wie lange leben Sie schon in Berlin?"
+
+[15] HOUR 6 — TEIL 6 PHOTO: RUN-ON SENTENCES + CONNECTOR WORD ORDER
+- Rule: Write 4 separate sentences. "obwohl" sends the conjugated verb to the END; "trotzdem" is an adverb (verb right after it). After "man kann" the infinitive goes to the end ("man kann ... finden"). State your preference explicitly with "Ich bevorzuge ..., weil ...".
+- Your error: "trotzdem Kalt ist", "ich sehen viele leute", "ihren kaufen obst und Gemuse", "Obwohl supermarket sind biliger", "man kann nur findet fresh gemuse und obst"; no explicit preference with "weil".
+- Fix: "Obwohl es kalt ist, sind viele Leute dort und kaufen Obst und Gemüse." / "Ich bevorzuge den Wochenmarkt, weil das Obst und Gemüse dort frischer ist."
+
+[16] HOUR 6 — TEIL 5/6 VOCABULARY & SPELLING
+- Fix these forms: Brasilien (not Brasillien), verheiratet (not verarated), der Wochenmarkt / auf dem Wochenmarkt, das Obst, das Gemüse, die Leute, der Supermarkt / die Supermärkte, billiger (double l), frisch → frisches Gemüse, "Fahrrad fahren" (not fahrradraden).
+- Capitalize: Brasilien, Berlin, Cloud-Berater, Freizeit, Parks, Foto, Wochenmarkt, Leute, Obst, Gemüse, Supermärkte.

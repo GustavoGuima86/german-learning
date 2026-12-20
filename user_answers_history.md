@@ -74,3 +74,24 @@
   >
   > Mit freudlische grüßen Gustavo Guimaraes
 - **Checklist:** (1) greeting ⚠️ ("herren" lowercase), (2) why writing ✅ / colleague recommendation ❌ MISSING, (3) sport experience ❌ MISSING, (4) training times & costs ⚠️ partial, (5) trial session/meeting ⚠️ partial, (6) closing + name ⚠️ misspelled ('freudlische')
+
+## 6. Hour 6 — Sprechen Teil 5: Your Memorized 60-Second Berlin Intro (2026-12-20)
+- **Auto-Graded Score:** `3 / 3 (100%)`
+  - Q1: `seit` (CORRECT) — fixed the earlier `seite` error
+  - Q2: `gehe` (CORRECT)
+  - Q3: `b` (CORRECT)
+- **Photo Practice (Teil 6 — Berlin weekly market):**
+  > Auf dem Foto sehe ich ein straßemarket, trotzdem Kalt ist, ich sehen viele leute, ihren kaufen obst und Gemuse, Obwohl supermarket sind biliger man kann nur findet fresh gemuse und  obst in straßemarket.
+  - **Score:** `2 / 4` — the content is there, but it is one run-on with connector/word-order errors and no explicit preference with `weil`.
+  - **Model (4 sentences):**
+    > Auf dem Foto sehe ich einen Wochenmarkt.
+    > Obwohl es kalt ist, sind viele Leute dort und kaufen Obst und Gemüse.
+    > Supermärkte sind zwar billiger, aber ich bevorzuge den Wochenmarkt, weil das Obst und Gemüse dort frischer ist.
+    > Auf dem Markt kann man außerdem regionale Produkte kaufen.
+- **Q4 (Teil 5 Script):**
+  > Hello, Ich heiße Gustavo, Ich komme aus Brasillien, ich wohne in Berlin seit 2022, ich arbeite aus Cloud-berater, ich bin verarated, in mine freizeit ich mag fahrradraden in parks
+  - **Checklist:** how long ✅ · job ⚠️ (`aus` → `als`) · languages ❌ · 1 like ❌ · 1 dislike ❌ · question to examiner ❌
+  - **Model (memorize this structure):**
+    > Hallo, ich heiße Gustavo. Ich komme aus Brasilien und wohne seit 2022 in Berlin. Ich arbeite als Cloud-Berater. Ich spreche Portugiesisch, Englisch und ein bisschen Deutsch. Ich bin verheiratet. In meiner Freizeit fahre ich gern Fahrrad in den Parks. An Berlin gefällt mir besonders, dass es viele grüne Orte gibt. Was mir nicht so gut gefällt, ist die hohe Miete und die Bürokratie. Und wie lange leben Sie schon in Berlin?
+- **Hour 6 result:** auto-graded part passed (3/3), but the open Teil 5 script and Teil 6 photo need a rewrite before moving on.
+- **Next:** redo Q4 + the photo answer, then open `hour-07.html` (Sprechen Teil 6: The 5-Step Photo Script — BVG Bus).
