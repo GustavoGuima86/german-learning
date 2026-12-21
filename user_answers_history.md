@@ -190,3 +190,13 @@
 - **Q4 (Unknown-Word Paraphrase Drill):** unchanged → `2 / 4` (same fixes as [22]).
   - Model: "Das ist ein Ding, das man auf dem Kopf trägt, wenn man Fahrrad fährt." / "Wenn es regnet, benutzt man dieses Ding, damit man nicht nass wird."
 - **Hour 8 result:** not signed off yet — close. Auto is perfect; rewrite the photo with the topic sentence + preference and split it into 6–7 sentences; rewrite Q4 without English. Then open `hour-09.html`.
+
+## 11. Hour 8 — Third Submission (2026-12-21 15:55)
+- **Auto-Graded Score:** `3 / 3 (100%)`
+- **Photo Practice (Teil 6):** unchanged from the resubmission (only `die rottes zeug`), still one run-on, English `classic`/`jacket`, no topic sentence, no bus-vs-U-Bahn preference.
+  - **Score:** `3.5 / 6` (no change)
+- **Q4 (Unknown-Word Paraphrase Drill):** improved to `3 / 4` — the target frame is now used.
+  - Remaining errors: "auf den kopf" (→ "auf dem Kopf"), "wenn fahrrad fahren" (→ "wenn man Fahrrad fährt"), "benutze man" (→ "benutzt man"), "damit nicht nass wierd" (→ "damit man nicht nass wird").
+  - **Model:** "Das ist ein Ding, das man auf dem Kopf trägt, wenn man Fahrrad fährt." / "Wenn es regnet, benutzt man dieses Ding, damit man nicht nass wird."
+- **Hour 8 result:** not signed off yet — auto ✅ and Q4 almost ✅; only the photo rewrite (topic + preference + 6–7 sentences) is missing.
+- **Next:** rewrite the photo once, then open `hour-09.html`.
