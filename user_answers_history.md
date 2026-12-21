@@ -171,3 +171,22 @@
     > 2. Das ist ein Ding, das man benutzt, wenn es regnet, damit man nicht nass wird.
 - **Hour 8 result:** not passed yet — auto 2/3 (`wiel` → `weil`), photo 3/6 (missing position, topic, preference, empty/full, sentence structure), Q4 2/4 (paraphrase idea OK, but English `that` + verb/case errors). Needs rewrite of the photo + Q4.
 - **Next:** rewrite the bus-interior photo (6–7 sentences, all targets) and Q4, then open `hour-09.html`.
+
+## 10. Hour 8 — Resubmission (2026-12-21 15:39)
+- **Auto-Graded Score:** `3 / 3 (100%)` — Q3 fixed: `weil` ✅
+- **Photo Practice (Teil 6 — resubmission):**
+  > Auf dem Foto sehe ich innen ein bus, das ist ein classic BVG buss, viel Gelb farbe, ich kann über das fahrrader in die spigel sehe, es gibt drei persone sitzen und in die mitte kann ich die rotten zeug ist bennutzen fur wenn wir habe ein brandfall, in der nahe kann ich sehe eine frau tragen eine rote blause, hinter sie ich kann sehe eine mann tragen eine schwars jacket, und links es gibt eine frau tragen schwar, die bus ist leer
+  - **Score:** `3.5 / 6`
+  - **Improved:** position words added (`in der Mitte`, `in der Nähe`, `hinter`, `links`), `leer` added, more people/details (woman in red blouse, man in black jacket, woman in black).
+  - **Still missing:** `Das Thema des Fotos ist …` ❌ · preference bus vs U-Bahn with `weil/deshalb` ❌ · still one run-on ❌ · English `classic` / `jacket` ❌ · many case/verb errors ⚠️ · repair frame still not used ⚠️
+  - **Model (7 sentences):**
+    > Auf dem Foto sieht man das Innere eines BVG-Busses.
+    > Der Bus ist innen gelb, und in der Mitte ist ein Gang.
+    > Links und rechts sind Sitze, und es sitzen nur drei Personen im Bus.
+    > In der Mitte hängt ein rotes Ding: Ich weiß das Wort nicht, aber man benutzt es, wenn es einen Brand gibt.
+    > In der Nähe sitzt eine Frau in einer roten Bluse, hinter ihr ein Mann in einer schwarzen Jacke.
+    > Der Bus ist fast leer. Das Thema des Fotos ist der öffentliche Nahverkehr in Berlin.
+    > Ich fahre lieber mit der U-Bahn als mit dem Bus, weil die U-Bahn schneller ist — deshalb nehme ich morgens die U-Bahn.
+- **Q4 (Unknown-Word Paraphrase Drill):** unchanged → `2 / 4` (same fixes as [22]).
+  - Model: "Das ist ein Ding, das man auf dem Kopf trägt, wenn man Fahrrad fährt." / "Wenn es regnet, benutzt man dieses Ding, damit man nicht nass wird."
+- **Hour 8 result:** not signed off yet — close. Auto is perfect; rewrite the photo with the topic sentence + preference and split it into 6–7 sentences; rewrite Q4 without English. Then open `hour-09.html`.
