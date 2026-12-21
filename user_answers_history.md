@@ -144,3 +144,30 @@
   >
   > Mit freundlichen Grüßen
   > Gustavo Guimarães
+
+## 9. Hour 8 — Sprechen Teil 6: Bus Interior & Unknown-Word Repair (2026-12-21)
+- **Auto-Graded Score:** `2 / 3 (67%)`
+  - Q1: `b` (CORRECT) — repair strategy: paraphrase in German
+  - Q2: `leer` (CORRECT)
+  - Q3: `wiel` (Expected: `weil` → WRONG — spelling)
+- **Photo Practice (Teil 6 — BVG Bus Interior):**
+  > Auf dem Foto sehe ich drinnen ein bus, dass ist ein classic BVG buss, viel Gelb farbe, ich kann dar fahrrader in die spigel, es gibt drei persone sitzen und die rotten zeug ist bennutzen fur wenn wir haven ein brandfall.
+  - **Score:** `3 / 6`
+  - **Checklist:** 1 overview ✅ (with article/case errors) · 2 links/rechts/in der Mitte ❌ · 3 details/actions ⚠️ (people, yellow, red thing) · 4 "Das Thema des Fotos ist …" ❌ · 5 preference bus vs U-Bahn with `weil/deshalb` ❌ · empty/full (`leer/voll`) ❌ · 6–7 separate sentences ❌ (one run-on) · repair phrase ⚠️ (idea there, no frame, English `classic`)
+  - **Model (6–7 sentences):**
+    > Auf dem Foto sieht man das Innere eines BVG-Busses.
+    > Der Bus ist innen gelb und hat viele blaue Sitze.
+    > Links und rechts sind Fenster, und in der Mitte ist ein Gang.
+    > Im Moment ist der Bus nicht voll — es sitzen nur drei Personen darin.
+    > An der Wand hängt ein rotes Ding: Ich weiß das Wort nicht, aber man benutzt es, wenn es einen Brand gibt.
+    > Ich fahre lieber mit der U-Bahn als mit dem Bus, weil die U-Bahn schneller ist.
+    > Deshalb nehme ich morgens meistens die U-Bahn.
+- **Q4 (Unknown-Word Paraphrase Drill — Helm / Regenschirm):**
+  > 1 - that zeug man benutze in kopf wenn fahrrad fahren
+  > 2 - Wenn regnet ist, wir kann benutze diese zeug so wir kann nicht nass wierd
+  - **Score:** `2 / 4`
+  - **Model:**
+    > 1. Das ist ein Ding, das man auf dem Kopf trägt, wenn man Fahrrad fährt.
+    > 2. Das ist ein Ding, das man benutzt, wenn es regnet, damit man nicht nass wird.
+- **Hour 8 result:** not passed yet — auto 2/3 (`wiel` → `weil`), photo 3/6 (missing position, topic, preference, empty/full, sentence structure), Q4 2/4 (paraphrase idea OK, but English `that` + verb/case errors). Needs rewrite of the photo + Q4.
+- **Next:** rewrite the bus-interior photo (6–7 sentences, all targets) and Q4, then open `hour-09.html`.
