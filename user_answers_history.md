@@ -200,3 +200,10 @@
   - **Model:** "Das ist ein Ding, das man auf dem Kopf trägt, wenn man Fahrrad fährt." / "Wenn es regnet, benutzt man dieses Ding, damit man nicht nass wird."
 - **Hour 8 result:** not signed off yet — auto ✅ and Q4 almost ✅; only the photo rewrite (topic + preference + 6–7 sentences) is missing.
 - **Next:** rewrite the photo once, then open `hour-09.html`.
+
+## 12. Hour 8 — Pass-Focused Re-evaluation of the Spoken Photo Answer (2026-12-21)
+- **Clarification:** the photo description (Teil 6) is **spoken**, not written; the goal is to **pass**, not to write a perfect text.
+- **Spoken Teil 6 estimate:** `~4 / 6` (range 3.5–4.5) — **pass-level**. Spoken, the examiner hears separate idea units: BVG bus interior, yellow colour, bicycles in the mirrors, three people sitting, the red object explained ("used in a fire"), woman in red blouse, man in black jacket, woman in black, bus is empty. Article/case errors and the English words *classic / jacket* cost a little; missing explicit topic sentence + explicit bus-vs-U-Bahn preference cost a little more — but communication works.
+- **Q4 repair drill:** `3 / 4` — the repair strategy works; not a separate exam task.
+- **Hour 8 result (pass-focused standard):** **passed** ✅ — auto 3/3, photo pass-level, repair trick demonstrated. Move to `hour-09.html`.
+- **Exam projection from this level:** Written ~11–12.5/15 (Lesen ~7–8/9 + Schreiben ~4/6); Oral ~10–11/15 (Teil 5 ~2.5–3/3, Teil 6 ~4/6, Teil 7 ~3.5–4/6); total ~21–23/30 → above 18/30, ≥7.5 written, ≥7.5 oral — **if** the two easy formula sentences are added ("Das Thema des Fotos ist …" and "Ich fahre lieber mit der U-Bahn, weil …") and English words are replaced on the spot ("typisch", "Jacke").
