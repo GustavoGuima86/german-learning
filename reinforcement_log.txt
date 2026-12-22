@@ -116,3 +116,13 @@ BERLINER SPRACHTEST 20H — PERSONAL REINFORCEMENT LOG
 - Rule: location = "auf dem Kopf" (Dativ, not "auf den Kopf"). Habitual subject "man" takes the 3rd person singular: "man benutzt", "man wird". After "damit" the conjugated verb goes to the END ("damit man nicht nass wird"). A "wenn" clause needs subject + conjugated verb ("wenn man Fahrrad fährt").
 - Your error: "auf den kopf", "wenn fahrrad fahren", "benutze man", "damit nicht nass wierd".
 - Fix: "Das ist ein Ding, das man auf dem Kopf trägt, wenn man Fahrrad fährt." / "Wenn es regnet, benutzt man dieses Ding, damit man nicht nass wird."
+
+[25] HOUR 9 — "WEIL" SPELLING AGAIN + "WENN" CLAUSE WORD ORDER
+- Rule: weil = w-e-i-l (third time: Hour 7 "wiel", Hour 8 "wiel", Hour 9 "wiel" — must be automatic now). In a "wenn" clause the verb goes to the END; the main clause starts with the conjugated verb: "Wenn es Winter ist, gehe ich ...". Seasons are nouns: im Sommer, im Winter.
+- Your error: "wiel es winter ist", "wenn sommer ist viele leute picnic machen da", "In sommer", "wenn winter ist Ich gehen".
+- Fix: "weil es Winter ist" · "Wenn es Sommer ist, machen viele Leute ein Picknick." · "Im Sommer ..." · "Wenn es kalt ist, gehe ich ..."
+
+[26] HOUR 9 — TIERGARTEN PHOTO + SEASONS: CASES, VOCAB, ENGLISH WORDS
+- Rule: "auf dem Foto" (Dativ), "einen großen Park" (Akkusativ mask.), "in der Mitte" (not "in the mittel"), "der Himmel ist blau", "das sieht aus wie der Tiergarten in der Nähe vom Brandenburger Tor". Learn the two Hour 9 key phrases: "Parks sind wichtig für die Gesundheit, weil man sich dort erholen kann." / "Ich gehe gern spazieren, weil Bewegung gut für die Gesundheit ist."
+- Your error: "Auf den Foto", "eine groß park", "in the mittel", "die Baüme habe keine blaten", "die Himel sind blau", "branderburg tür", "picnic", "gefällt mich", "mit meine frau", "in parks in der nehe aus meine whonung", "wainachtmarkets", "glühwein trinken".
+- Fix: "Auf dem Foto sehe ich einen großen Park." · "In der Mitte ist eine Wiese." · "Die Bäume haben keine Blätter." · "Der Himmel ist blau." · "Es sieht aus wie der Tiergarten in der Nähe vom Brandenburger Tor." · "Im Sommer gefällt mir Fahrradfahren mit meiner Frau." · "Wenn es kalt ist, gehe ich auf den Weihnachtsmarkt und trinke Glühwein."

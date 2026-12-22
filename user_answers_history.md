@@ -207,3 +207,29 @@
 - **Q4 repair drill:** `3 / 4` — the repair strategy works; not a separate exam task.
 - **Hour 8 result (pass-focused standard):** **passed** ✅ — auto 3/3, photo pass-level, repair trick demonstrated. Move to `hour-09.html`.
 - **Exam projection from this level:** Written ~11–12.5/15 (Lesen ~7–8/9 + Schreiben ~4/6); Oral ~10–11/15 (Teil 5 ~2.5–3/3, Teil 6 ~4/6, Teil 7 ~3.5–4/6); total ~21–23/30 → above 18/30, ≥7.5 written, ≥7.5 oral — **if** the two easy formula sentences are added ("Das Thema des Fotos ist …" and "Ich fahre lieber mit der U-Bahn, weil …") and English words are replaced on the spot ("typisch", "Jacke").
+
+## 13. Hour 9 — Sprechen Teil 6: Parks, Leisure & Health in Berlin (2026-12-22)
+- **Auto-Graded Score:** `3 / 3 (100%)`
+  - Q1: `wiese` (Wiese) ✅ · Q2: `erholen` ✅ · Q3: `b` ✅
+- **Photo Practice (Teil 6 — Großer Tiergarten):**
+  > Auf den Foto sehe ich, eine groß park, in der recht kann man sehen zwei man in die fahrrad, in the mittel es gibt eine Wiese, die Baüme habe keine blaten, wiel es winter ist, auch die Himel sind blau, es sehen aus die Tiergarten in der nehe auf den branderburg tür, wenn sommer ist viele leute picnic machen da.
+  - **Score (spoken, pass-focused):** `3.5 / 6`
+  - **Covered:** what you see (park, meadow, people on bikes, trees without leaves, blue sky, Tiergarten near Brandenburger Tor), `weil` + `wenn` attempted, `Wiese` + `Bäume` (misspelled).
+  - **Missing:** why parks are important (`Gesundheit`, `sich erholen/entspannen`) and a personal "what I do in parks" sentence. `wiel` spelling again; English `in the mittel` / `picnic`; many article/case errors.
+  - **Model (7 sentences):**
+    > Auf dem Foto sehe ich einen großen Park.
+    > In der Mitte gibt es eine Wiese, und rechts fahren zwei Männer Fahrrad.
+    > Die Bäume haben keine Blätter, weil es Winter ist.
+    > Der Himmel ist blau, und das sieht aus wie der Tiergarten in der Nähe vom Brandenburger Tor.
+    > Parks sind wichtig für die Gesundheit, weil man sich dort erholen kann.
+    > Wenn es Sommer ist, machen viele Leute ein Picknick auf der Wiese.
+    > Ich gehe im Sommer gern mit meiner Frau in den Park und fahre Fahrrad.
+- **Q4 (Teil 6 Follow-Up — Seasons in Berlin):**
+  > In sommer gefällt mich fahrrad fahren mit meine frau in parks in der nehe aus meine whonung, aber wenn winter ist Ich gehen zu wainachtmarkets, und glühwein trinken
+  - **Score:** `2.5 / 4`
+  - **Model:**
+    > Im Sommer gefällt mir Fahrradfahren mit meiner Frau in den Parks in der Nähe meiner Wohnung.
+    > Wenn es kalt ist, gehe ich im Winter auf den Weihnachtsmarkt und trinke dort Glühwein.
+    > Im Winter mache ich auch gern Spaziergänge, weil Bewegung gut für die Gesundheit ist.
+- **Hour 9 result (pass-focused standard):** **passed** ✅ — auto 3/3; spoken open answers communicate and cover both seasons. Move to `hour-10.html`; fix the listed forms for a safer margin.
+- **Next:** `hour-10.html`.
