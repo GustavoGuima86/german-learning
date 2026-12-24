@@ -233,3 +233,36 @@
     > Im Winter mache ich auch gern Spaziergänge, weil Bewegung gut für die Gesundheit ist.
 - **Hour 9 result (pass-focused standard):** **passed** ✅ — auto 3/3; spoken open answers communicate and cover both seasons. Move to `hour-10.html`; fix the listed forms for a safer margin.
 - **Next:** `hour-10.html`.
+
+## 14. Hour 10 — Week 2 Checkpoint: Tempelhofer Feld + Volunteer Email (2026-12-24)
+- **Auto-Graded Score:** `2 / 2 (100%)` — Q1 `b` ✅ · Q2 `weil` ✅
+- **Photo Practice (Week 2 Checkpoint — Tempelhofer Feld):**
+  > Auf dem foto sehe ich  grunen Bäumen, blau Himel and einiger wolke, vileicht das ist ein park, Hier in Berlin haben wir viele parks uns grunen platz, außedern in Berlin wir haben Tempehof Feld fruher das war eine flughafen und jetz viele leute da fahrrad fahren
+  - **Score (spoken, pass-focused):** `3 / 6`
+  - **Covered:** trees, sky, clouds, park; Tempelhofer Feld history (airport) and people cycling.
+  - **Missing:** *why free open spaces are important in Berlin*; no `weil/deshalb/obwohl` connector in the photo; English `and`; case errors (`Auf dem foto`, `grunen Bäumen`, `blau Himel`, `eine flughafen`).
+  - **Model (6–7 sentences):**
+    > Auf dem Foto sehe ich grüne Bäume, blauen Himmel und einige Wolken.
+    > Vielleicht ist das ein Park in Berlin.
+    > Auf dem Tempelhofer Feld fahren viele Leute Fahrrad oder Inlineskates.
+    > Früher war das ein Flughafen, und heute ist es ein großer Park für alle.
+    > Hier in Berlin haben wir viele Parks und Grünflächen.
+    > Freie Flächen sind wichtig, weil man sich dort erholen kann und der Eintritt frei ist.
+    > Deshalb gehen viele Familien am Wochenende dorthin.
+- **Q3 (Schreiben Teil 4 — Grün Berlin volunteer email):**
+  > Seher gerneerte frau oder herr
+  > Ich schreiben sie wie interresiert mich fur ehrenamtlich in grunen platz, In meine Heimat war ich eine baumer und Ich konte jetz mit pflanzen hilfen, wann kannen wir kennenlern und mehr uber ihnen Organisation mithelf.
+  > Ich bin brasilianische und arbaitet aus cloud-berater und 40 jahrer alt.
+  >
+  > mit freudlichte Gustavo Guimaraes
+  - **Score:** `3 / 6`
+  - **Checklist:** Anrede ❌ (`Seher gerneerte frau oder herr`) · bullet 1 why ⚠️ · bullet 2 why interesting ⚠️ · **bullet 3 when time ❌ MISSING** · bullet 4 answer/meeting ✅ · Gruß ❌ (`mit freudlichte`) · name ✅
+  - **Model:**
+    > Sehr geehrte Damen und Herren,
+    >
+    > ich schreibe Ihnen, weil ich am Wochenende ehrenamtlich im Nachbarschaftsgarten auf dem Tempelhofer Feld mithelfen möchte. In meiner Heimat habe ich schon mit Pflanzen und Bäumen gearbeitet, deshalb finde ich Gartenarbeit sehr interessant. Ich habe samstags und sonntags Zeit. Ich würde mich freuen, wenn wir uns persönlich kennenlernen könnten. Könnten Sie mir bitte mehr über Ihre Organisation mitteilen?
+    >
+    > Mit freundlichen Grüßen
+    > Gustavo Guimarães
+- **Hour 10 result:** auto 2/2 ✅, photo pass-level ✅, **email not signed off** — one rewrite needed: exact `Sehr geehrte Damen und Herren,`, add bullet 3 (weekend availability), exact `Mit freundlichen Grüßen`.
+- **Next:** rewrite the email, then open `hour-11.html`.
