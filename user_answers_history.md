@@ -342,3 +342,51 @@
     > Alles in allem würde ich in der Nähe von Berlin auf dem Land wohnen, weil wir als Familie mehr Platz und Ruhe brauchen.
 - **Hour 11 result:** **not signed off yet** — auto 2/3 (Q2 "Seite" wrong twice: "teil" → "Seit"), photo pass-level (3.5/6), Q4 improved to 2.5/4 but still missing a clear final decision and "Wie sehen Sie das?". Resubmit: Q2 `Seite` + Q4 rewritten with all 5 frame parts (8-sentence version above is ready to adapt).
 - **Still pending from Hour 10:** volunteer email rewrite (Anrede, weekend availability bullet, Gruß).
+
+## 17. Hour 12 — Sprechen Teil 7: Homeoffice & Online Courses vs. In-Person (2026-12-25 15:46)
+- **Auto-Graded Score:** `3 / 3 (100%)` — Q1 `gemütlich` ✅ · Q2 `kann` ✅ · Q3 `b` ✅
+- **Photo Practice (Teil 6 — laptop / remote work):**
+  > Auf dem Foto sehe ich ein man mit ihren laptop, ihren tragen ein grun Hemd und eine Denin, trotzden der man is in a wartezimmer ihenen sights aus arbeiten, das ist klar nicht in Haus other in eine Büro, weil ihnen arbeit und jetzt arbeit aus von Büro ist sehre eifach mit internet, das hilfe uns mit unser personalisch zeug zu machen aber Außeder nich arbeite in der nehe aus kollegen ist kopliciert wie wir kann nich eifach socializiert.
+  - **Score (spoken, pass-focused):** `2.5 / 6` — **below pass-level, rewrite needed**
+  - **Covered:** man + laptop, green shirt + jeans, sitting/working, not at home or in an office, internet makes work easy, personal things, contact with colleagues is complicated.
+  - **Missing:** a clear personal preference **"Ich bevorzuge das Homeoffice, weil …"** (the prompt asks for Homeoffice vs. office + `weil`); the `weil` sentence about "work is easy" is garbled and not a preference.
+  - **Main fixes:**
+    - "ein man mit ihren laptop" → **einen Mann mit seinem Laptop** (Akkusativ mask.; possessive *sein*).
+    - "ihren tragen ein grun Hemd und eine Denin" → **Er trägt ein grünes Hemd und eine Jeans.** (*trägt* er-form; *grünes*; *Jeans*).
+    - "trotzden der man is in a wartezimmer ihenen sights aus arbeiten" → **Er sitzt in einem Wartezimmer und arbeitet.** (English *a*; *trotzdem ist der Mann …* if used).
+    - "das ist klar nicht in Haus other in eine Büro" → **Er ist also nicht zu Hause oder in einem Büro.** (*zu Hause*; *oder*, not *other*; *in einem Büro*).
+    - "weil ihnen arbeit und jetzt arbeit aus von Büro ist sehre eifach mit internet" → **Mit dem Internet kann er seine Arbeit überall machen.** (English *easy* → *einfach*: "Seine Arbeit ist mit dem Internet sehr einfach.")
+    - "das hilfe uns mit unser personalisch zeug zu machen" → **Das hilft uns, unsere persönlichen Dinge zu erledigen.** (no English *personal* / *stuff*).
+    - "aber Außeder nich arbeite in der nehe aus kollegen ist kopliciert wie wir kann nich eifach socializiert" → **Aber die Arbeit in der Nähe von Kollegen ist kompliziert, weil man sich nicht einfach austauschen kann.** (English *socialize*; *in der Nähe von*; *weil* + verb at the end: *kann*).
+  - **Model (4 sentences):**
+    > Auf dem Foto sehe ich einen Mann mit seinem Laptop.
+    > Er trägt ein grünes Hemd und eine Jeans und sitzt in einem Wartezimmer.
+    > Mit dem Internet kann er seine Arbeit überall machen.
+    > Ich bevorzuge das Homeoffice, weil ich zu Hause ruhiger arbeite und Zeit spare.
+- **Q4 (Sprechen Teil 7 — Online-Kurs vs. Präsenzkurs an der VHS):**
+  > von Vorteile Online-Kurs sind praticher, weil man kann irgendei Ortz Ein kurz machen
+  > Von Vorteile Online-Kurz sind sehr gemutlischer when winter ist
+  > Von Naschteile in Online-Kurz haben wir keine sprachen mit kollegien
+  > Von Naschteile in Online-Kurz est ist schiwerier zur leherer fragen
+  > Und Sie, mochten Sie Online-kurz oder Präsenzkurs
+  - **Score:** `2 / 4`
+  - **Checklist:** 2 advantages ⚠️ (practical/any place; cozier in winter — present) · 2 disadvantages ⚠️ (no speaking with colleagues; harder to ask teacher — present) · question to examiner ⚠️ (asked, but not "Wie sehen Sie das?") · **final decision ❌ MISSING** · `sparen Zeit` ❌ missing · `Kontakt` ❌ only attempted as "sprachen mit kollegien" · `gemütlich/praktisch` ⚠️ misspelled · **zero English ❌** ("when") · 6–8 clean sentences ❌ (5 run-on lines) · frames: "Von Vorteile/Von Naschteile" is not German.
+  - **Exact fixes:**
+    - "von Vorteile Online-Kurs sind praticher, weil man kann irgendei Ortz Ein kurz machen" → **Ein Vorteil ist, dass Online-Kurse praktischer sind, weil man an jedem Ort einen Kurs machen kann.**
+    - "Von Vorteile Online-Kurz sind sehr gemutlischer when winter ist" → **Ein weiterer Vorteil ist, dass Online-Kurse im Winter gemütlicher sind.** (never *when*; *wenn* + verb at end: *wenn es Winter ist*).
+    - "Von Naschteile in Online-Kurz haben wir keine sprachen mit kollegien" → **Ein Nachteil ist, dass man im Online-Kurs weniger Kontakt zu anderen Teilnehmern hat.**
+    - "Von Naschteile in Online-Kurz est ist schiwerier zur leherer fragen" → **Ein weiterer Nachteil ist, dass es schwieriger ist, den Lehrer zu fragen.** (*den Lehrer*, Akkusativ).
+    - "Und Sie, mochten Sie Online-kurz oder Präsenzkurs" → **Wie sehen Sie das? Bevorzugen Sie Online-Kurse oder Präsenzkurse?**
+    - Missing decision: **Alles in allem würde ich den Online-Kurs wählen, weil ich nur wenig Zeit habe. Deshalb spare ich mit dem Online-Kurs jeden Tag viel Fahrtzeit.**
+    - Spelling: **Kurs** (not "Kurz"), **Vorteil / Nachteil** (not "Naschteile"), **schwieriger**, **Lehrer**, **möchten** (with ö), **gemütlicher**, **praktischer**.
+  - **Model (8 sentences):**
+    > Das ist eine schwierige Situation.
+    > Ein Vorteil ist, dass Online-Kurse praktisch sind, weil man zu Hause lernen kann und viel Zeit spart.
+    > Außerdem ist es im Winter zu Hause viel gemütlicher als in der VHS.
+    > Auf der anderen Seite ist ein Nachteil, dass man weniger Kontakt zu anderen Teilnehmern hat.
+    > Ein weiterer Nachteil ist, dass man den Lehrer nicht so einfach fragen kann.
+    > Wie sehen Sie das?
+    > Alles in allem würde ich den Online-Kurs wählen, weil ich nur wenig Zeit habe.
+    > Deshalb spare ich mit dem Online-Kurs jeden Tag viel Fahrtzeit.
+- **Hour 12 result:** **not signed off yet** — auto 3/3 ✅, but the spoken photo is below pass-level (2.5/6) and Q4 (2/4) still misses the final decision, `sparen Zeit`, and has English + wrong frame wording. Resubmit: Q4 rewritten with the 8-sentence frame + photo rewritten as 4 clean sentences.
+- **Still pending:** Hour 10 email rewrite; Hour 11 Q2 (`Seite`) + Q4 with final decision + "Wie sehen Sie das?".
