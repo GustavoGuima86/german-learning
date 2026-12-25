@@ -307,3 +307,38 @@
     > Trotzdem würde ich vorher den Weg zur Arbeit mit der S-Bahn testen.
 - **Hour 11 result:** **not signed off yet** — auto 1/3 (both target debate-frame words wrong), photo is pass-level (3.5/6), but the Teil 7 dialogue misses the final decision and the required frame. Resubmit: (1) Q1/Q2 corrected (`dass`, `Seite`), (2) rewritten 6–8 sentence Teil 7 answer with 2 advantages, 2 disadvantages, "Wie sehen Sie das?" and final decision. Photo rewrite optional.
 - **Still pending from Hour 10:** Teil 4 volunteer email rewrite (exact "Sehr geehrte Damen und Herren,", bullet 3 weekend availability, "Mit freundlichen Grüßen"). Send both rewrites together to sign off Hours 10 and 11, then open `hour-12.html`.
+
+## 16. Hour 11 — Resubmission (2026-12-25 10:48)
+- **Auto-Graded Score:** `2 / 3 (67%)`
+  - Q1: `dass` ✅
+  - Q2: `Seit` → expected `Seite` ❌ (spelling/capitalization; *seit* = since; the frame is *Auf der anderen **Seite***)
+  - Q3: `a` ✅
+- **Photo Practice (Teil 6 — Brandenburg lake & forest, resubmitted):**
+  > Auf dem Foto sehe ich einen großen see, in verderngrund sehe ich einen Baum und einege planzen im wasser, in hintergrund sehe ich einen Wald, Ich mochet in der near aus ein see wohne, weil das luft is sehr freisch und in der natur ruhige sein, obwohl zur arbeit gehen est ist waitweg.
+  - **Score (spoken, pass-focused):** `3.5 / 6` — **pass-level** (unchanged overall; now correct: *einen großen See*, *einen Baum*, *einen Wald*, *im Wasser*)
+  - **Remaining fixes:** "in verderngrund" → **Im Vordergrund**; "einege planzen" → **einige Pflanzen**; "in hintergrund" → **Im Hintergrund**; "mochet" → **möchte**; "in der near aus ein see wohne" → **in der Nähe von einem See wohnen**; "weil das luft is sehr freisch" → **weil die Luft sehr frisch ist**; "in der natur ruhige sein" → **in der Natur ruhig ist**; "obwohl zur arbeit gehen est ist waitweg" → **obwohl der Weg zur Arbeit sehr weit ist**.
+  - **Model:** unchanged from §15.
+- **Q4 (Sprechen Teil 7 — Modelltest dialogue, resubmitted):**
+  > eine vorteil is Wohnungen aus die berliner ring billiger sein, und near natur sind, gut fur die gesundheit, auf die andern seit es ist weit weg fur die stadt und mehr zeit in de s-bahn bleibe, Deshalb Ich lieb natur ich brauch in der nehe von stadt lebe, aber in zunkuft, wohnen sie in die stadt oder in die lander?
+  - **Score:** `2.5 / 4` (up from 2 — now attempts "Ein Vorteil ist", "Auf der anderen Seite" and "Deshalb")
+  - **Still missing/incorrect:**
+    - Final decision still **unclear/missing** ("Deshalb Ich lieb natur ich brauch in der nehe von stadt lebe, aber in zunkuft" is not a clear decision sentence).
+    - "Wie sehen Sie das?" still not used; question remains "wohnen sie in die stadt oder in die lander?" → **Wie sehen Sie das? Wohnen Sie lieber in der Stadt oder auf dem Land?**
+    - "eine vorteil is" → **Ein Vorteil ist, dass …** (der Vorteil; *ist*, not *is*; add *dass* + verb at the end).
+    - "aus die berliner ring" → **außerhalb des Berliner Rings**; "near natur" → **nah an der Natur**; "gut fur die gesundheit" → **Das ist gut für die Gesundheit.**
+    - "auf die andern seit" → **Auf der anderen Seite**; "es ist" after the phrase → **ist es** / use the frame **Auf der anderen Seite ist ein Nachteil, dass …**
+    - "mehr zeit in de s-bahn bleibe" → **man verbringt mehr Zeit in der S-Bahn**.
+    - "Deshalb Ich lieb natur" → **Deshalb liebe ich die Natur** (verb immediately after *Deshalb*).
+    - "ich brauch in der nehe von stadt lebe" → **ich brauche die Nähe zur Stadt**; "in zunkuft" → **in der Zukunft**.
+    - Still 2–3 run-ons, not 6–8 sentences (final decision + "Wie sehen Sie das?" must be their own sentences).
+  - **Corrected 8-sentence version (uses your ideas):**
+    > Das ist eine schwierige Situation.
+    > Ein Vorteil ist, dass die Wohnungen außerhalb des Berliner Rings billiger sind.
+    > Außerdem sind wir dort nah an der Natur, und das ist gut für die Gesundheit.
+    > Auf der anderen Seite ist ein Nachteil, dass es weit weg von der Stadt ist.
+    > Man verbringt mehr Zeit in der S-Bahn.
+    > Deshalb liebe ich die Natur, aber ich brauche auch die Nähe zur Stadt.
+    > Wie sehen Sie das? Wohnen Sie lieber in der Stadt oder auf dem Land?
+    > Alles in allem würde ich in der Nähe von Berlin auf dem Land wohnen, weil wir als Familie mehr Platz und Ruhe brauchen.
+- **Hour 11 result:** **not signed off yet** — auto 2/3 (Q2 "Seite" wrong twice: "teil" → "Seit"), photo pass-level (3.5/6), Q4 improved to 2.5/4 but still missing a clear final decision and "Wie sehen Sie das?". Resubmit: Q2 `Seite` + Q4 rewritten with all 5 frame parts (8-sentence version above is ready to adapt).
+- **Still pending from Hour 10:** volunteer email rewrite (Anrede, weekend availability bullet, Gruß).

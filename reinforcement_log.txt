@@ -151,3 +151,18 @@ BERLINER SPRACHTEST 20H — PERSONAL REINFORCEMENT LOG
 - Rule: Teil 7 always needs all 5 parts: intro → 2 advantages with "Ein Vorteil ist, dass …" → 2 disadvantages with "Auf der anderen Seite ist ein Nachteil, dass …" → "Wie sehen Sie das?" → final decision with "Alles in allem würde ich …". After "trotzdem" the conjugated verb comes immediately: "Trotzdem ist es weit …". Place phrases: "in der Stadt" (Dativ), "auf dem Land" (Dativ), "außerhalb des Berliner Rings".
 - Your error: no final decision; "Wohnungen aus die berliner ring billiger sein, und near natur sind", "gut fur die gesundheit", "trotzdem es ist weit weg fur die stadt", "mehr zeit in de s-bahn bleibe", "wohnen sie in die stadt oder in die lander?", English "near".
 - Fix: "Ein Vorteil ist, dass die Wohnungen außerhalb Berlins billiger und größer sind. Außerdem ist man dort nah an der Natur, und das ist gut für die Gesundheit. Auf der anderen Seite ist ein Nachteil, dass der Weg in die Stadt sehr weit ist. Deshalb verbringt man mehr Zeit in der S-Bahn. Wie sehen Sie das? Alles in allem würde ich auf dem Land wohnen, weil wir als Familie mehr Platz brauchen. Trotzdem würde ich vorher den Weg zur Arbeit testen."
+
+[32] HOUR 11 RESUBMISSION — "SEITE" SPELLING AGAIN (TWICE IN ONE SUBMISSION)
+- Rule: die **Seite** = side (capital S, ends in -e). "seit" = since (time). "das Seit" does not exist. The fixed frame is "Auf der anderen **Seite** …" — memorize it as one block.
+- Your error: Q2 "Seit" (after "teil" in the first attempt); Q4 "auf die andern seit".
+- Fix: "Auf der anderen Seite gibt es weniger Geschäfte und Kinos." · "Auf der anderen Seite ist ein Nachteil, dass es weit weg von der Stadt ist."
+
+[33] HOUR 11 Q4 — FINAL DECISION STILL MISSING + "WIE SEHEN SIE DAS?" NOT USED
+- Rule: Teil 7 = 5 parts, each in its own sentence: intro → 2 advantages ("Ein Vorteil ist, dass …") → 2 disadvantages ("Auf der anderen Seite ist ein Nachteil, dass …") → question ("Wie sehen Sie das?") → final decision ("Alles in allem würde ich …"). A vague "aber in Zukunft" is not a decision.
+- Your error: "eine vorteil is", "auf die andern seit es ist", "Deshalb Ich lieb natur ich brauch in der nehe von stadt lebe, aber in zunkuft", "wohnen sie in die stadt oder in die lander?"; no "Alles in allem …".
+- Fix: "Ein Vorteil ist, dass die Wohnungen außerhalb des Berliner Rings billiger sind." · "Auf der anderen Seite ist ein Nachteil, dass es weit weg von der Stadt ist." · "Wie sehen Sie das? Wohnen Sie lieber in der Stadt oder auf dem Land?" · "Alles in allem würde ich in der Nähe von Berlin auf dem Land wohnen, weil wir als Familie mehr Platz brauchen."
+
+[34] HOUR 11 RESUBMISSION — PHOTO: "IM VORDERGRUND / IM HINTERGRUND", "MÖCHTE", ENGLISH "NEAR" (AGAIN)
+- Rule: location adverbs: "Im Vordergrund" / "Im Hintergrund" (im = in dem; no "in verderngrund / in hintergrund"). "ich möchte wohnen" (möchte + infinitive at the end, not "mochet … wohne"). English "near" must never appear: "in der Nähe von einem See", "nah an der Natur". "Pflanzen" (capital P, no t after n), "die Luft" → "weil die Luft sehr frisch ist".
+- Your error: "in verderngrund", "in hintergrund", "einege planzen", "Ich mochet in der near aus ein see wohne", "weil das luft is sehr freisch", "in der natur ruhige sein", "obwohl zur arbeit gehen est ist waitweg".
+- Fix: "Im Vordergrund sehe ich einen Baum und einige Pflanzen im Wasser. Im Hintergrund sehe ich einen Wald." · "Ich möchte in der Nähe von einem See wohnen, weil die Luft sehr frisch ist und es in der Natur ruhig ist." · "Obwohl der Weg zur Arbeit sehr weit ist, gefällt mir das Leben dort."
