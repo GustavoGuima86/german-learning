@@ -266,3 +266,44 @@
     > Gustavo Guimarães
 - **Hour 10 result:** auto 2/2 ✅, photo pass-level ✅, **email not signed off** — one rewrite needed: exact `Sehr geehrte Damen und Herren,`, add bullet 3 (weekend availability), exact `Mit freundlichen Grüßen`.
 - **Next:** rewrite the email, then open `hour-11.html`.
+
+## 15. Hour 11 — Sprechen Teil 7: Debate Frame & City vs. Countryside (2026-12-25)
+- **Auto-Graded Score:** `1 / 3 (33%)`
+  - Q1: `weil` → expected `dass` ❌ — frame is "Ein großer Vorteil ist, **dass** die Mieten auf dem Land günstiger **sind**." (`weil` needs its own main clause and would mean "because" here).
+  - Q2: `teil` → expected `Seite` ❌ — "Auf der anderen **Seite** gibt es weniger Geschäfte und Kinos." (`Seite` = side; capitalize the noun).
+  - Q3: `a` ✅ — Teil 7 is a conversation with the examiner, so ask "Wie sehen Sie das?".
+- **Photo Practice (Teil 6 — Brandenburg lake & forest):**
+  > Auf dem Foto sehe ich eine groß see, in vorgrunder sehe ich ein baum und eineger planzen in das wasser, in der hintergrunder sehe ich eine wald, Ich mochet in der near aus ein see wohne, weil das luft is sehr freisch und in der natur ruhige sein, obwohl zur arbeit gehen est ist waitweg.
+  - **Score (spoken, pass-focused):** `3.5 / 6` — **pass-level**
+  - **Covered:** lake, tree + plants in the water, forest in the background; would like to live near a lake with reasons (fresh air, quiet nature) and a drawback (long commute to work); uses both `weil` and `obwohl` attempts.
+  - **Main fixes:**
+    - Cases/genders: "eine groß see" → **einen großen See** (der See; Akkusativ); "in vorgrunder … ein baum" → **Im Vordergrund … einen Baum**; "eineger planzen in das wasser" → **einige Pflanzen im Wasser**; "in der hintergrunder … eine wald" → **Im Hintergrund … einen Wald**; "das luft" → **die Luft**.
+    - Verb at the end after `weil` / `obwohl`: "weil das luft is sehr freisch" → **weil die Luft sehr frisch ist**; "und in der natur ruhige sein" → **und weil es in der Natur ruhig ist**; "obwohl zur arbeit gehen est ist waitweg" → **obwohl der Weg zur Arbeit sehr weit ist**.
+    - English/spelling: **near** → *in der Nähe von / an*; *mochet* → **möchte**; *wohnen* (not "wohne" after möchte); *freisch* → **frisch**; *waitweg* → **weit**; *planzen* → **Pflanzen**.
+  - **Model (4–5 sentences):**
+    > Auf dem Foto sehe ich einen großen See, einen Baum und einige Pflanzen im Wasser.
+    > Im Hintergrund sehe ich einen Wald.
+    > Ich möchte in der Nähe von einem See wohnen, weil die Luft sehr frisch ist und es in der Natur ruhig ist.
+    > Obwohl der Weg zur Arbeit weit ist, gefällt mir das Leben dort.
+- **Q4 (Sprechen Teil 7 — Modelltest dialogue: family apartment / moving to the countryside):**
+  > Wohnungen aus die berliner ring billiger sein, und near natur sind, gut fur die gesundheit, trotzdem es ist weit weg fur die stadt und mehr zeit in de s-bahn bleibe, wohnen sie in die stadt oder in die lander?
+  - **Score:** `2 / 4`
+  - **Checklist:** 2 advantages ⚠️ (cheaper apartments; near nature/good for health — content there, but no "Ein Vorteil ist, dass…" frame) · 2 disadvantages ⚠️ (far from the city; more time in the S-Bahn — content there) · question to examiner ⚠️ (asked, but malformed and not the target "Wie sehen Sie das?") · **final decision ❌ MISSING** · required frames (`Ein Vorteil ist, dass…`, `Auf der anderen Seite…`, `Wie sehen Sie das?`, `Deshalb…`) ❌ mostly absent · length ❌ (2–3 run-ons, not 6–8 sentences).
+  - **Main fixes:**
+    - "Wohnungen aus die berliner ring billiger sein, und near natur sind" → **Außerhalb des Berliner Rings sind die Wohnungen billiger, und man ist nah an der Natur.**
+    - "gut fur die gesundheit" → **Das ist gut für die Gesundheit.**
+    - "trotzdem es ist weit weg fur die stadt" → **Trotzdem ist es weit von der Stadt entfernt.** (verb immediately after *trotzdem*)
+    - "mehr zeit in de s-bahn bleibe" → **Außerdem verbringt man mehr Zeit in der S-Bahn.**
+    - "wohnen sie in die stadt oder in die lander?" → **Wie sehen Sie das? Wohnen Sie lieber in der Stadt oder auf dem Land?** (*in der Stadt*, *auf dem Land*)
+    - English **near**; "fur" → **für**; "gesundheit" → **Gesundheit**; add the decision.
+  - **Model (8 sentences):**
+    > Das ist eine schwierige Situation.
+    > Ein Vorteil ist, dass die Wohnungen außerhalb Berlins billiger und größer sind.
+    > Außerdem ist man dort nah an der Natur, und das ist gut für die Gesundheit.
+    > Auf der anderen Seite ist ein Nachteil, dass der Weg in die Stadt sehr weit ist.
+    > Deshalb verbringt man mehr Zeit in der S-Bahn und hat weniger Freizeitangebote.
+    > Wie sehen Sie das?
+    > Alles in allem würde ich auf dem Land wohnen, weil wir als Familie mehr Platz brauchen.
+    > Trotzdem würde ich vorher den Weg zur Arbeit mit der S-Bahn testen.
+- **Hour 11 result:** **not signed off yet** — auto 1/3 (both target debate-frame words wrong), photo is pass-level (3.5/6), but the Teil 7 dialogue misses the final decision and the required frame. Resubmit: (1) Q1/Q2 corrected (`dass`, `Seite`), (2) rewritten 6–8 sentence Teil 7 answer with 2 advantages, 2 disadvantages, "Wie sehen Sie das?" and final decision. Photo rewrite optional.
+- **Still pending from Hour 10:** Teil 4 volunteer email rewrite (exact "Sehr geehrte Damen und Herren,", bullet 3 weekend availability, "Mit freundlichen Grüßen"). Send both rewrites together to sign off Hours 10 and 11, then open `hour-12.html`.
