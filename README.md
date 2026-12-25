@@ -16,6 +16,7 @@ Open the link on your phone, add it to your home screen, and use it like an app.
 - `connectors.html` + `connectors-01..03.html` — connectors & B1 special cases (reference + 44 auto-graded exercises)
 - `vocabulary.html` + `vocabulary-01..03.html` — must-know test vocabulary (tables, flashcards + 66 auto-graded exercises)
 - `strategies.html` — Teil 4 writing, Teil 5 intro, Teil 6 photo strategies (+ 16 exercises)
+- `exam-words.html` — speaking-first exam word bank: 315 words in 14 topics + 36 speaking frames (Teil 5/6/7). Every word has an English meaning, a 🔊 audio button, and an example phrase; searchable, topic-filterable, with a hide-English self-test. Built by `tools/build_exam_words.py` from `tools/exam_words_data.py`
 - `writing.html` — Teil 4 *Nachricht* playbook: formal (Sie) vs. informal (du), 6-block frame, phrase bank, 10 model messages, all 22 course themes, plus 6 real/reported exam themes (official 2025 & 2007 model-test tasks + typical Berlin prep tasks) with the task always visible and idea/template/model-answer panels that open on click (+ 20 exercises)
 - `exercises-connectors.html` (36 Q), `exercises-verbs.html` (40 Q), `exercises-mixed.html` (36 Q) — auto-graded quiz sets with wrong-answer explanations
 - `assets/` — shared styles, progress tracking, speech synthesis, exercise engine, and generated `progress-meta.js` (makes exported answers readable)

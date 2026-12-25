@@ -572,3 +572,102 @@ th {
 @media (max-width: 600px) {
   .idea-head { align-items: flex-start; }
 }
+
+/* Exam Words page (exam-words.html): filterable speaking-first word bank */
+.wordbank-tools {
+  background: #fafafa;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 14px 10px;
+  margin: 12px 0 8px;
+}
+.bank-search-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.bank-search {
+  flex: 1 1 260px;
+  min-width: 0;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  background: #fafafa;
+}
+.bank-search:focus {
+  outline: 2px solid var(--blue);
+  outline-offset: 1px;
+  background: #fff;
+}
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+.chip {
+  border: 1px solid var(--border);
+  background: #fff;
+  border-radius: 999px;
+  padding: 5px 11px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  color: #3f3f46;
+}
+.chip:hover { border-color: var(--blue); background: var(--blue-soft); }
+.chip.active { background: var(--blue); border-color: var(--blue); color: #fff; }
+.chip-n { opacity: 0.7; font-weight: 500; }
+.bank-count {
+  margin: 8px 0 0;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+.cat-section { margin: 22px 0 6px; }
+.cat-head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 2px;
+}
+.cat-head h3 { margin: 0; }
+.cat-sub { margin: 0 0 8px; font-size: 0.88rem; }
+.table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.word-table { min-width: 680px; }
+.word-table th:nth-child(1), .word-table td:nth-child(1) { width: 27%; }
+.word-table th:nth-child(2), .word-table td:nth-child(2) { width: 21%; }
+.word-table td { vertical-align: top; }
+.word-cell strong { font-size: 0.95rem; }
+.example-cell .ex-de { font-weight: 500; }
+.ex-en {
+  display: block;
+  margin-top: 3px;
+  font-size: 0.83rem;
+  color: var(--muted);
+}
+.bank-speak {
+  padding: 2px 6px;
+  font-size: 0.78rem;
+  line-height: 1.25;
+  vertical-align: middle;
+  margin-right: 3px;
+  border-radius: 7px;
+}
+.frame-table th:nth-child(1), .frame-table td:nth-child(1) { width: 34%; }
+.en-hidden .en-cell:not(.revealed) {
+  color: transparent;
+  text-shadow: 0 0 7px rgba(24, 24, 27, 0.55);
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.en-hidden .en-cell:not(.revealed):hover { text-shadow: 0 0 5px rgba(37, 99, 235, 0.8); }
