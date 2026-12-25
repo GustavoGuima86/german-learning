@@ -442,3 +442,47 @@
     > Deshalb spare ich mit dem Online-Kurs jeden Tag viel Fahrtzeit.
 - **Hour 12 result:** **not signed off yet** — auto 3/3 ✅; photo 3/6 pass-level; Q4 unchanged at 2.5/4. Next step: copy/adapt the 8-sentence model exactly and resubmit Q4 only.
 - **Still pending:** Hour 10 email rewrite; Hour 11 Q2 (`Seite`) + Q4 with final decision + "Wie sehen Sie das?".
+
+## 20. Hour 13 — Sprechen Teil 7: Public Transport (BVG) vs. Own Car (2026-12-25 16:18)
+- **Auto-Graded Score:** `3 / 3 (100%)` — Q1 `verspätung` ✅ · Q2 `Umwelt` ✅ · Q3 `a` ✅
+- **Photo Practice (Teil 6 — Berlin Hauptbahnhof S-Bahn):**
+  > Auf dem Foto sehe ich die Berlin Hauptbanhof, einiger große U-bahn, S-bahn, RE und ICE station, von hier man kann zur einige Ort in Deutschland gehen, Ich oft nutze die öffenliche Nahvehrker, Deshalb es villeich spatung sein wir mussten nicht parkplatz suchen oder ein auto kaufe, trozten est ist billiger mit der Deutschland ticket mann kann fahren in mainsten öffenliche Nahvehrker.
+  - **Score (spoken, pass-focused):** `3 / 6` — **pass-level, borderline**
+  - **Covered:** Hauptbahnhof + U-Bahn/S-Bahn/RE/ICE, travel from here to places in Germany, uses public transport often, advantage = cheaper with Deutschlandticket + no parking search / no car purchase, mentions possible delays (`Deshalb` + `trotzdem` attempted).
+  - **Main fixes:**
+    - "die Berlin Hauptbanhof, einiger große U-bahn, S-bahn, RE und ICE station" → **den Berliner Hauptbahnhof mit U-Bahn, S-Bahn, RE und ICE** (der Hauptbahnhof; Akkusativ *den*; *Hauptbahnhof* with h).
+    - "von hier man kann zur einige Ort in Deutschland gehen" → **Von hier kann man an viele Orte in Deutschland fahren.** (verb in 2nd position after *Von hier*; *an viele Orte*; *fahren*).
+    - "Ich oft nutze die öffenliche Nahvehrker" → **Ich nutze oft die öffentlichen Verkehrsmittel.** (*öffentlichen* Akkusativ plural; *Verkehrsmittel*, not "Nahvehrker").
+    - "Deshalb es villeich spatung sein wir mussten nicht parkplatz suchen oder ein auto kaufe" → **Deshalb gibt es vielleicht Verspätungen, aber wir müssen keinen Parkplatz suchen oder ein Auto kaufen.** (after *Deshalb*: verb 2nd *gibt es*; *vielleicht*; *Verspätung*; present *müssen*; *keinen Parkplatz*; *ein Auto kaufen*).
+    - "trotzen est ist billiger mit der Deutschland ticket mann kann fahren in mainsten öffenliche Nahvehrker" → **Außerdem ist es mit dem Deutschlandticket billiger, und man kann mit den meisten öffentlichen Verkehrsmitteln fahren.** (*außerdem/trotzdem*; *ist es*; *mit dem Deutschlandticket*; *man*; *den meisten öffentlichen Verkehrsmitteln*).
+  - **Model (4 sentences):**
+    > Auf dem Foto sehe ich den Berliner Hauptbahnhof mit U-Bahn, S-Bahn, RE und ICE.
+    > Von hier kann man an viele Orte in Deutschland fahren.
+    > Ich nutze oft die öffentlichen Verkehrsmittel, weil ich kein Auto brauche.
+    > Deshalb gibt es vielleicht Verspätungen, aber mit dem Deutschlandticket ist es billiger und wir müssen keinen Parkplatz suchen.
+- **Q4 (Sprechen Teil 7 — eigenes Auto vs. Bus & Bahn):**
+  > Ein vorteil ist, dass man brauche nicht ein auto wenn Offenliche Nahverker benutze
+  > Ein Nachtail ist, wenn ein auto haben, man kann große zeug brigen oder viele leute fahren zuzamen
+  > Andere vorteil von Offenlich Nahverker benutze is das preis, meinsten das is billiger aus habe ein auto
+  > Und Sie, was ist ihnen meinung fur diese
+  > Meine Meinung ist dass die Offenliche Nahverker ist das best optionen wenn in ein große stadt wie aus Berlin wohnen, das is practishe
+  - **Score:** `2 / 4`
+  - **Checklist:** **Parkplatz ❌ missing** · Kosten/Benzin ⚠️ (price cheaper; Benzin not mentioned) · **Umwelt ❌ missing** · **Verspätung ❌ missing** · question to examiner ⚠️ (asked "Und Sie, was ist ihnen meinung fur diese"; target "Wie sehen Sie das?" not used) · final choice ⚠️ ("öffentliche Verkehrsmittel sind die beste Option") present but no "Alles in allem würde ich …" + `weil/deshalb` decision · 2 pros ⚠️ (no car needed; cheaper) · 2 cons ❌ (the "Nachteil" line describes a car *advantage* — bringing big things / driving many people together; no clear disadvantages of BVG or car) · length ❌ (5 run-on lines, not 6–8 sentences) · English/spelling ❌ ("best", "practishe", "Nahverker", "Nachtail", "brigen", "zuzamen", "meinsten", "aus" = als, "is" = ist).
+  - **Exact fixes:**
+    - "Ein vorteil ist, dass man brauche nicht ein auto wenn Offenliche Nahverker benutze" → **Ein Vorteil der BVG ist, dass man kein Auto braucht, wenn man öffentliche Verkehrsmittel benutzt.** (verb at the END in *dass* and *wenn* clauses; *kein Auto*, not *nicht ein*).
+    - "Ein Nachtail ist, wenn ein auto haben, man kann große zeug brigen oder viele leute fahren zuzamen" → label mismatch: this is a **car advantage** (big things, many people), not a disadvantage. Say: **Mit einem Auto kann man große Einkäufe machen und viele Leute mitnehmen.** Then add a real disadvantage: **Ein Nachteil ist, dass ein Auto viel Geld für Benzin und Versicherung kostet.** / **Auf der anderen Seite muss man mit dem Auto oft einen Parkplatz suchen.**
+    - "Andere vorteil von Offenlich Nahverker benutze is das preis, meinsten das is billiger aus habe ein auto" → **Ein weiterer Vorteil der öffentlichen Verkehrsmittel ist der Preis: Meistens ist es billiger, als ein eigenes Auto zu haben.**
+    - "Und Sie, was ist ihnen meinung fur diese" → **Wie sehen Sie das? Was ist Ihre Meinung dazu?**
+    - "Meine Meinung ist dass die Offenliche Nahverker ist das best optionen wenn in ein große stadt wie aus Berlin wohnen, das is practishe" → **Meiner Meinung nach sind öffentliche Verkehrsmittel die beste Option, wenn man in einer großen Stadt wie Berlin wohnt. Das ist praktisch.**
+    - Add missing points: **Parkplatz**, **Umwelt**, **Verspätung**; write 6–8 separate sentences with "Ein Vorteil ist, dass …", "Auf der anderen Seite …", "Wie sehen Sie das?", "Alles in allem …".
+  - **Model (8 sentences):**
+    > Das ist eine schwierige Situation.
+    > Ein Vorteil der BVG ist, dass man keinen Parkplatz suchen muss.
+    > Außerdem ist die S-Bahn besser für die Umwelt, weil weniger Autos fahren.
+    > Auf der anderen Seite kostet ein eigenes Auto viel Geld für Benzin und Versicherung.
+    > Ein Nachteil ist auch, dass man mit dem Auto oft im Stau steht und Busse manchmal Verspätung haben.
+    > Wie sehen Sie das?
+    > Alles in allem fahre ich weiter mit Bus und Bahn, weil das günstiger ist und der Umwelt hilft.
+    > Deshalb kaufe ich kein eigenes Auto.
+- **Hour 13 result:** **not signed off yet** — auto 3/3 ✅; photo pass-level (3/6, borderline); Q4 2/4 (missing disadvantages, Parkplatz, Umwelt, Verspätung and a clean decision frame). Rewrite Q4 with the 8-sentence model.
+- **Still pending:** Hour 10 email rewrite; Hour 11 Q2 (`Seite`) + Q4; Hour 12 Q4 (8-sentence model from §19).
