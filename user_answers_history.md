@@ -390,3 +390,32 @@
     > Deshalb spare ich mit dem Online-Kurs jeden Tag viel Fahrtzeit.
 - **Hour 12 result:** **not signed off yet** — auto 3/3 ✅, but the spoken photo is below pass-level (2.5/6) and Q4 (2/4) still misses the final decision, `sparen Zeit`, and has English + wrong frame wording. Resubmit: Q4 rewritten with the 8-sentence frame + photo rewritten as 4 clean sentences.
 - **Still pending:** Hour 10 email rewrite; Hour 11 Q2 (`Seite`) + Q4 with final decision + "Wie sehen Sie das?".
+
+## 18. Hour 12 — Resubmission (2026-12-25 15:53)
+- **Auto-Graded Score:** `3 / 3 (100%)` — Q1 `gemütlich` ✅ · Q2 `kann` ✅ · Q3 `b` ✅
+- **Photo Practice (Teil 6 — laptop / remote work, resubmitted):**
+  > Auf dem Foto sehe ich ein man mit ihren laptop, ihren tragen ein grun Hemd und eine Denin, trotzden der man is in eine wartezimmer ihenen sights aus arbeiten, das ist klar nicht in Haus oder in eine Büro, weil ihnen arbeit und jetzt arbeit aus von Büro ist sehre eifach mit internet, das hilfe uns mit unser personalisch zeug zu machen aber Außeder nich arbeite in der nehe aus kollegen ist kopliciert wie wir kann nich eifach socializiert. Fur mich Homeoffice ist das best optionen weil kann ich von zuhause arbeit und mehr ziet fur mich haben.
+  - **Score (spoken, pass-focused):** `3 / 6` — **pass-level, borderline** (up from 2.5; "oder" fixed and a preference + `weil` reason now added)
+  - **Covered:** man + laptop, green shirt + jeans, working in a waiting room, not home/office, internet makes work easy, personal things, colleague contact complicated, preference for Homeoffice + reason (work from home, more time).
+  - **Remaining fixes:** "ein man mit ihren laptop" → **einen Mann mit seinem Laptop**; "ihren tragen ein grun Hemd und eine Denin" → **Er trägt ein grünes Hemd und eine Jeans**; "in eine wartezimmer ihenen sights aus arbeiten" → **in einem Wartezimmer und arbeitet**; "in eine Büro" → **in einem Büro**; "personalisch zeug" → **persönliche Dinge**; "socializiert" → **sich austauschen**; "Fur mich Homeoffice ist das best optionen weil kann ich von zuhause arbeit und mehr ziet fur mich haben" → **Für mich ist das Homeoffice die beste Option, weil ich von zu Hause arbeiten kann und mehr Zeit für mich habe.** (English *best* → *beste*; *weil* + verb at the end; *ich habe*, not *haben*).
+  - **Clean model (4 sentences):** unchanged from §17.
+- **Q4 (Sprechen Teil 7 — Online-Kurs vs. Präsenzkurs, resubmitted):**
+  > Ein Vorteileist, dass Online-Kurs sind praticher, weil man kann irgendei Ortz Ein kurz machen
+  > Ein Vorteileist, dass Online-Kurz sind sehr gemutlischer when winter ist
+  > Ein Naschteile, dass Online-Kurz haben wir keine sprachen mit kollegien
+  > Ein Naschteile, dass Online-Kurz est ist schiwerier zur leherer fragen
+  > Und Sie, mochten Sie Online-kurz oder Präsenzkurs
+  > Meine Meinung fur das ist, wenn man weiniger zeit habben online-kurz sind toll, weil wenn ein kurz zeit habben man kann studiert.
+  - **Score:** `2.5 / 4` (up from 2 — the "Ein Vorteil/Nachteil, dass…" frame is now attempted, and a closing opinion sentence was added)
+  - **Still failing checklist points:** **zero English ❌** ("when" still in sentence 2); **"sparen Zeit" ❌ still missing**; "Kontakt" only as "sprachen mit kollegien"; **clear decision ⚠️** (the last sentence is a conditional opinion, not "Alles in allem würde ich den Online-Kurs wählen, weil …"); spelling/verb forms.
+  - **Exact fixes:**
+    - "Ein Vorteileist, dass Online-Kurs sind praticher, weil man kann irgendei Ortz Ein kurz machen" → **Ein Vorteil ist, dass Online-Kurse praktisch sind, weil man an jedem Ort einen Kurs machen kann und viel Zeit spart.**
+    - "Ein Vorteileist, dass Online-Kurz sind sehr gemutlischer when winter ist" → **Ein weiterer Vorteil ist, dass Online-Kurse im Winter gemütlicher sind.** (*wenn es Winter ist* — never "when")
+    - "Ein Naschteile, dass Online-Kurz haben wir keine sprachen mit kollegien" → **Ein Nachteil ist, dass man im Online-Kurs weniger Kontakt zu anderen Teilnehmern hat.**
+    - "Ein Naschteile, dass Online-Kurz est ist schiwerier zur leherer fragen" → **Ein weiterer Nachteil ist, dass es schwieriger ist, den Lehrer zu fragen.**
+    - "Und Sie, mochten Sie Online-kurz oder Präsenzkurs" → **Wie sehen Sie das? Bevorzugen Sie Online-Kurse oder Präsenzkurse?**
+    - "Meine Meinung fur das ist, wenn man weiniger zeit habben online-kurz sind toll, weil wenn ein kurz zeit habben man kann studiert." → **Alles in allem würde ich den Online-Kurs wählen, weil ich nur wenig Zeit habe. Deshalb spare ich mit dem Online-Kurs jeden Tag viel Fahrtzeit.**
+    - Spelling: **Vorteil ist** (two words, not *Vorteileist*), **Nachteil** (not *Naschteile*), **Kurs** (not *Kurz*), **schwieriger**, **Lehrer**, **genug/richtig**, **möchten** (ö), **weniger**, **haben**, **Zeit**.
+  - **Model (8 sentences):** unchanged from §17.
+- **Hour 12 result:** **not signed off yet** — auto 3/3 ✅, photo now pass-level (3/6, borderline), Q4 improved to 2.5/4 but still has English "when", no "Zeit sparen", and no clean decision. Resubmit Q4 only with the clean 8-sentence model (photo optional).
+- **Still pending:** Hour 10 email rewrite; Hour 11 Q2 (`Seite`) + Q4 with final decision + "Wie sehen Sie das?".
