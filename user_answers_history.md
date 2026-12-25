@@ -419,3 +419,26 @@
   - **Model (8 sentences):** unchanged from §17.
 - **Hour 12 result:** **not signed off yet** — auto 3/3 ✅, photo now pass-level (3/6, borderline), Q4 improved to 2.5/4 but still has English "when", no "Zeit sparen", and no clean decision. Resubmit Q4 only with the clean 8-sentence model (photo optional).
 - **Still pending:** Hour 10 email rewrite; Hour 11 Q2 (`Seite`) + Q4 with final decision + "Wie sehen Sie das?".
+
+## 19. Hour 12 — Third Submission (2026-12-25 15:55)
+- **Auto-Graded Score:** `3 / 3 (100%)` — Q1 `gemütlich` ✅ · Q2 `kann` ✅ · Q3 `b` ✅
+- **Photo Practice (Teil 6 — laptop / remote work):**
+  - Last sentence changed to "... weil kann ich von zuhause arbeit und zeit sparer." — still: "best" English, "weil kann ich" word order, "zuhause" → "zu Hause", "zeit" → "Zeit", "optionen" → "Option"; "sparer" → **spare** / **sparen kann**. Rest of the photo text unchanged from §18.
+  - **Score (spoken, pass-focused):** `3 / 6` — **pass-level, borderline** (unchanged; preference + `weil` + "Zeit sparen" attempt are there)
+  - **Correct last sentence:** "Für mich ist das Homeoffice die beste Option, weil ich von zu Hause arbeiten kann und Zeit spare."
+  - **Other remaining fixes:** see §18.
+- **Q4 (Sprechen Teil 7 — Online-Kurs vs. Präsenzkurs):**
+  - Text unchanged from §18 except "when" → "ween" ("… ween winter ist"). No structural fix applied: "Vorteileist/Naschteile", "Online-Kurz", "weil man kann", "est ist", "zur leherer fragen", "mochten", "weiniger zeit habben", "man kann studiert"; no "sparen Zeit"; no clean decision; no "Kontakt"; no "Wie sehen Sie das?".
+  - **Score:** `2.5 / 4` (unchanged)
+  - **Required resubmission:** use the clean 8-sentence model below (or adapt it with one or two details). "ween" is still not **wenn**; the easiest fix is to avoid `wenn` in sentence 2 entirely: "Ein weiterer Vorteil ist, dass Online-Kurse im Winter gemütlicher sind."
+  - **Model (8 sentences):**
+    > Das ist eine schwierige Situation.
+    > Ein Vorteil ist, dass Online-Kurse praktisch sind, weil man zu Hause lernen kann und viel Zeit spart.
+    > Außerdem ist es im Winter zu Hause viel gemütlicher als in der VHS.
+    > Auf der anderen Seite ist ein Nachteil, dass man weniger Kontakt zu anderen Teilnehmern hat.
+    > Ein weiterer Nachteil ist, dass man den Lehrer nicht so einfach fragen kann.
+    > Wie sehen Sie das?
+    > Alles in allem würde ich den Online-Kurs wählen, weil ich nur wenig Zeit habe.
+    > Deshalb spare ich mit dem Online-Kurs jeden Tag viel Fahrtzeit.
+- **Hour 12 result:** **not signed off yet** — auto 3/3 ✅; photo 3/6 pass-level; Q4 unchanged at 2.5/4. Next step: copy/adapt the 8-sentence model exactly and resubmit Q4 only.
+- **Still pending:** Hour 10 email rewrite; Hour 11 Q2 (`Seite`) + Q4 with final decision + "Wie sehen Sie das?".
